@@ -1,0 +1,200 @@
+{
+ "rules": {
+  "squash": "仅保留标题/表格/含{{}}或红线词的段落",
+  "no_new_text": true
+ },
+ "files": [
+  {
+   "file": "11-局限与后续.md",
+   "orig_lines": 1351,
+   "new_lines": 1008,
+   "orig_chars": 89473,
+   "new_chars": 61259,
+   "removed_lines": 287,
+   "removed_chars": 28158,
+   "squashed_sections": 15,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "A3-指标定义.md",
+   "orig_lines": 725,
+   "new_lines": 531,
+   "orig_chars": 42414,
+   "new_chars": 29756,
+   "removed_lines": 153,
+   "removed_chars": 12617,
+   "squashed_sections": 13,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "A5-提交与影子台账.md",
+   "orig_lines": 610,
+   "new_lines": 446,
+   "orig_chars": 35204,
+   "new_chars": 24066,
+   "removed_lines": 131,
+   "removed_chars": 11105,
+   "squashed_sections": 8,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "10-实验与结果.md",
+   "orig_lines": 498,
+   "new_lines": 412,
+   "orig_chars": 27796,
+   "new_chars": 21557,
+   "removed_lines": 76,
+   "removed_chars": 6229,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "09-运维纪律与质量保证.md",
+   "orig_lines": 151,
+   "new_lines": 146,
+   "orig_chars": 16196,
+   "new_chars": 15769,
+   "removed_lines": 3,
+   "removed_chars": 425,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "01-摘要.md",
+   "orig_lines": 114,
+   "new_lines": 111,
+   "orig_chars": 13341,
+   "new_chars": 13142,
+   "removed_lines": 1,
+   "removed_chars": 197,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "12-结论.md",
+   "orig_lines": 49,
+   "new_lines": 44,
+   "orig_chars": 3713,
+   "new_chars": 3490,
+   "removed_lines": 4,
+   "removed_chars": 222,
+   "squashed_sections": 0,
+   "dropped_blocks": 1,
+   "invention_lines": 0
+  },
+  {
+   "file": "02-赛题理解与提交口径.md",
+   "orig_lines": 104,
+   "new_lines": 101,
+   "orig_chars": 8783,
+   "new_chars": 8490,
+   "removed_lines": 2,
+   "removed_chars": 292,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "03-得分函数逆向工程.md",
+   "orig_lines": 209,
+   "new_lines": 206,
+   "orig_chars": 14942,
+   "new_chars": 14939,
+   "removed_lines": 0,
+   "removed_chars": 0,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "04-数据方案与合规.md",
+   "orig_lines": 76,
+   "new_lines": 75,
+   "orig_chars": 5980,
+   "new_chars": 5979,
+   "removed_lines": 0,
+   "removed_chars": 0,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "06-模型.md",
+   "orig_lines": 122,
+   "new_lines": 106,
+   "orig_chars": 7696,
+   "new_chars": 6067,
+   "removed_lines": 11,
+   "removed_chars": 1624,
+   "squashed_sections": 4,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "07-仓位与风控.md",
+   "orig_lines": 216,
+   "new_lines": 205,
+   "orig_chars": 17064,
+   "new_chars": 15335,
+   "removed_lines": 5,
+   "removed_chars": 1723,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "08-多智能体架构与提示词.md",
+   "orig_lines": 121,
+   "new_lines": 106,
+   "orig_chars": 8200,
+   "new_chars": 6753,
+   "removed_lines": 8,
+   "removed_chars": 1440,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "A2-提示词与上下文.md",
+   "orig_lines": 133,
+   "new_lines": 123,
+   "orig_chars": 5544,
+   "new_chars": 5128,
+   "removed_lines": 6,
+   "removed_chars": 412,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "A6-代码清单与复现.md",
+   "orig_lines": 413,
+   "new_lines": 412,
+   "orig_chars": 36954,
+   "new_chars": 36953,
+   "removed_lines": 0,
+   "removed_chars": 0,
+   "squashed_sections": 2,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  },
+  {
+   "file": "A7-术语与符号.md",
+   "orig_lines": 143,
+   "new_lines": 142,
+   "orig_chars": 10998,
+   "new_chars": 10997,
+   "removed_lines": 0,
+   "removed_chars": 0,
+   "squashed_sections": 1,
+   "dropped_blocks": 0,
+   "invention_lines": 0
+  }
+ ]
+}

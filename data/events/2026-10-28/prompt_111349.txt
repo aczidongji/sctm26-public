@@ -1,0 +1,36 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-28 11:13（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 14 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-26，收盘序列（最近 6 根）：2026-10-19 109.55 → 2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72 → 2026-10-26 115.81；1 日 -0.78%，区间 +5.71%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[46328f1a6a1d] (2026-10-27T19:00:00-05:00, oilprice_main, en) America Produces Less Than 1% of the Rare Earth Magnets It Needs || China’s ongoing weaponization of rare earths, which has now been bolstered to include measures to keep individuals with sensitive technological knowledge from leaving the country, gives it leverage over a $1.5 trillion U.S. civilian economy
+[068c370f70b5] (2026-10-27T18:00:00-05:00, oilprice_main, en) Americans Hit Hardest by War-Driven Oil Price Surge || Americans are paying the biggest portion of global energy price inflation resulting from the war in the Middle East, a Finnish energy and climate outlet has reported. Estimating the global total in fuel inflation at $468 billion, the Centre
+[fc6ed4830c64] (2026-10-27T17:00:00-05:00, oilprice_main, en) Will Rubio’s Jamnagar Move Permanently Break The Russia-India Oil Axis? || The announcement by India’s largest private refiner Reliance Industries Ltd that it is open to collaborating with U.S. companies across oil, gas and clean energy, including in Venezuela, is a welcome signal to Washington that all is not los
+[6f7781fe3be1] (2026-10-27T16:00:00-05:00, oilprice_main, en) Turkey’s Libya Deal Puts Oil Majors in a Bind || Turkey has finally gotten both sides of a divided Libya to sign the maritime map it has pushed for seven years. Ankara signed the boundary deal with Libya’s Tripoli government in 2019, and the rival parliament in the east rejected it in 202
+[1cdf5ccaf64f] (2026-10-27T15:56:11-05:00, oilprice_main, en) US Crude Oil Inventories Buck Analyst Expectations || The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 2.031 million barrels in the week ending October 23. In the week prior, US crude oil inventories fell by a staggering 4.93 million barr
+[39a8586c80b4] (2026-10-27T14:00:00-05:00, oilprice_main, en) The Diesel Crisis Is Here To Stay || The diesel crunch is set to persist well into 2027 as supply remains limited by the Middle East conflict and the damaged Russian refineries, analysts say. Attempts at transient small supply-side solutions like the Trump-Putin diesel deal ar
+[2f7a0174429a] (2026-10-27T13:30:00-05:00, oilprice_main, en) Russia’s Crude Exports Set to Fall as Diesel Production Rises || Russia's crude exports from its western ports could fall by as much as 200,000 barrels per day in November as refiners increase diesel production under Moscow's new agreement with Washington, according to preliminary loading schedules cited
+[33dad2af7e21] (2026-10-27T13:00:00-05:00, oilprice_main, en) What Happens When America's Power Grid Becomes a Last Resort? || Good news. Electric grid reliability was a lot better in 2025 than in 2024. But one swallow does not make a spring, as Aristotle noted, a number of years ago. Grid reliability, we believe, has been trending downward since the turn of the ce
+[caeb119f87c5] (2026-10-27T12:40:00-05:00, oilprice_main, en) Saudi Aramco Offers Discounted Oil to Europe as Exports Recover || Saudi Aramco is offering additional crude to European refiners for October and November loading, just weeks after telling customers they would receive no oil under their October contracts following an attack on the kingdom's East-West pipel
+[e7d4c9c1c72b] (2026-10-27T12:00:00-05:00, oilprice_main, en) 45,000 Nvidia Blackwell GPUs Cleared for Kazakhstan Data Center || Kazakhstan marked perhaps the high point of its presidentially proclaimed “year of artificial intelligence” with a visit by technology titan, Jensen Huang, CEO of Nvidia, who said the Central Asian state has the potential to become “a globa
+[62ddfa1a8d3c] (2026-10-27T11:37:35-05:00, oilprice_main, en) Oil Markets Brace for a New Iran Escalation After U.S. Midterms || Brent holds near $115 as Iran war tensions and escalating Saudi-Houthi hostilities keep oil markets on edge ahead of U.S. midterms. Hormuz Becomes Even More Dangerous — and More Expensive - October has seen the most acute escalation in mari
+[7c800f924d51] (2026-10-27T11:00:00-05:00, oilprice_main, en) U.S. Military Eyes Nuclear Reactors to Survive 90 Days Without the Grid || The Department of Defense is preparing for a potential "doomsday" scenario in which America's power grid collapses, supply chains grind to a halt, and military installations are forced to operate for three months without outside support, ac
+[3187c2a53eb8] (2026-10-27T10:30:00-05:00, oilprice_main, en) 18.4 TW by 2035: IRENA Raises Renewables Goal as Power Demand Climbs || While the world moves increasingly closer to reaching its target to triple renewable energy capacity by 2030, this may not be sufficient to meet global climate goals as energy demand is now rising faster than previously expected, the head o
+[5ad0bfbbbcaa] (2026-10-27T09:30:00-05:00, oilprice_main, en) OPEC+ Set to Keep Oil Quotas Unchanged || The key OPEC+ producers managing their collective oil production are expected to keep quotas unchanged for December when they meet on Sunday, sources familiar with the plans told Reuters on Tuesday. Saudi Arabia, Russia, Iraq, Kuwait, Kazak
+
+请按系统规则输出 JSON。

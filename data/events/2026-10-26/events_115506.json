@@ -1,0 +1,195 @@
+{
+ "date": "2026-10-26",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 49,
+ "n_events": 14,
+ "event_score": 1.0,
+ "run_at_utc": "2026-10-26T03:55:11.848003+00:00",
+ "prompt_sha16": "272fade5a2f635ef",
+ "raw_sha16": "315f92352a0d8b0a",
+ "events": [
+  {
+   "event": "IEA称伊朗战争导致全球石油供应短缺加剧，2026年供需将收缩，霍尔木兹重开无望，下调供应预测",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "9299ce1f467e",
+    "f45a1bbce70b",
+    "059d6c5fce0e",
+    "4e7465fc081c"
+   ],
+   "evidence_quote": "Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War"
+  },
+  {
+   "event": "特朗普与伊朗均示意战争不会很快结束，伊拉克水域油轮起火",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "940a5305e312"
+   ],
+   "evidence_quote": "Trump and Iran Signal No Quick End to War as Oil Tankers Burn in Iraqi Waters"
+  },
+  {
+   "event": "胡塞武装袭击后沙特石油供应降至三十余年低位",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "5884e05fffc6"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks"
+  },
+  {
+   "event": "美国不打算再次动用战略石油储备，储备已降至43年低位，并贷款释放4520万桶及授权释放40万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 48,
+   "source_ids": [
+    "5fc4971d5083",
+    "3a1257469fc6",
+    "ccd4bf8e45a8",
+    "686b7b3893d8",
+    "6f9b4a3a5b15",
+    "420d657692fe"
+   ],
+   "evidence_quote": "US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates"
+  },
+  {
+   "event": "IEA称应急储备石油即将投放受伊朗战争冲击的市场",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "e3f59d553e79"
+   ],
+   "evidence_quote": "Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says"
+  },
+  {
+   "event": "OPEC下调二季度全球石油需求预测，因伊朗战争；并第五次下调2026年需求增长",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c7019ae9df14",
+    "7e8cbcd563a5"
+   ],
+   "evidence_quote": "OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War"
+  },
+  {
+   "event": "OPEC+维持10月产量政策不变",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8bf625dbab15"
+   ],
+   "evidence_quote": "OPEC+ Keeps Oil Output Policy Unchanged for October"
+  },
+  {
+   "event": "阿联酋退出OPEC后原油产量接近纪录，明年拟超500万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "815277dbc132",
+    "91c7b80fc0a1",
+    "13ac346b0809"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit, Sources Say"
+  },
+  {
+   "event": "伊朗战争令油轮运费创纪录，美国墨西哥湾至亚洲原油流量受抑",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "21b7a2af885f",
+    "da13228a47a8"
+   ],
+   "evidence_quote": "Record Tanker Rates Cripple U.S. Crude Oil Flows to Asia"
+  },
+  {
+   "event": "委内瑞拉石油出口六个月来首次突破100万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8c58a76de46a"
+   ],
+   "evidence_quote": "Venezuela’s Oil Exports Surpassed 1 Million Bpd for the First in 6 months"
+  },
+  {
+   "event": "伊拉克以折价售出1000万桶石油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.45,
+   "horizon_hours": 24,
+   "source_ids": [
+    "395d89c12f36"
+   ],
+   "evidence_quote": "Iraq sells 10M oil barrels at discounted prices"
+  },
+  {
+   "event": "美国拟出借约三分之一取暖油储备以平抑价格",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8d9bd00aee2d",
+    "b94ce400e7c5"
+   ],
+   "evidence_quote": "US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices"
+  },
+  {
+   "event": "黑海成为全球最致命航运路线，俄乌冲突致商船船员死亡",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "fe34e2096207"
+   ],
+   "evidence_quote": "Black Sea is now the world’s deadliest shipping route"
+  },
+  {
+   "event": "Mercuria就霍尔木兹战争期间运价指数起诉波罗的海交易所",
+   "category": "其他",
+   "direction": 0,
+   "strength": 0.1,
+   "confidence": 0.4,
+   "horizon_hours": 24,
+   "source_ids": [
+    "239aca7f8718"
+   ],
+   "evidence_quote": "Mercuria challenging the ‘Dow Jones of shipping’ in court after Hormuz losses"
+  }
+ ],
+ "dropped": []
+}

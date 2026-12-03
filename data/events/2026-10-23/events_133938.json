@@ -1,0 +1,177 @@
+{
+ "date": "2026-10-23",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 12,
+ "event_score": 0.915,
+ "run_at_utc": "2026-10-23T05:39:44.175065+00:00",
+ "prompt_sha16": "65358f39d8aa2004",
+ "raw_sha16": "3d40d053ced82a4d",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特，沙特原油供应降至三十余年低点，布伦特原油升至五个月高位",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.8,
+   "confidence": 0.85,
+   "horizon_hours": 24,
+   "source_ids": [
+    "cff3d1a43632",
+    "8132315c4870",
+    "c01f9ddbea5c",
+    "1e623560b712",
+    "d902d3ff0d39",
+    "73c3782b31eb",
+    "adbe623aa966",
+    "5884e05fffc6",
+    "1322d55079d4",
+    "40cd65c03a32"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks"
+  },
+  {
+   "event": "伊朗警告对中东邻国发动入侵，美伊风险上升",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "b8a8b0b28542",
+    "859137808553",
+    "338bfb317fa2"
+   ],
+   "evidence_quote": "Crude Oil Jumps as Iran Warns of Invasion"
+  },
+  {
+   "event": "霍尔木兹海峡重开仍无进展，IEA下调2026年供应预测",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a86b34545a18",
+    "8f336529d7b3",
+    "e73620c45cee",
+    "29ab23882278"
+   ],
+   "evidence_quote": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive"
+  },
+  {
+   "event": "美国拟借出约三分之一取暖油储备以平抑价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "bc5cdfcd869f",
+    "a0188eaf45f7",
+    "ec973fa865ac"
+   ],
+   "evidence_quote": "US aims to loan about a third of heating oil reserve in bid to tame prices"
+  },
+  {
+   "event": "IEA称必要时可进一步释放全球石油储备",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "198db5cdf9d4"
+   ],
+   "evidence_quote": "IEA is Ready to Further Tap Global Oil Reserves if Needed"
+  },
+  {
+   "event": "美国战略原油储备降至1983年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "阿联酋退出OPEC后产量接近纪录，IEA预计明年超500万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "b223eade181e",
+    "91c7b80fc0a1",
+    "487bb14489ac"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit"
+  },
+  {
+   "event": "伊拉克寻求提高OPEC配额",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "352c78994d79"
+   ],
+   "evidence_quote": "Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures"
+  },
+  {
+   "event": "美国封锁见效，伊朗对华浮动石油库存耗尽",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0519ca6f6ec3"
+   ],
+   "evidence_quote": "美封鎖見效 伊朗對華浮動石油庫存耗盡"
+  },
+  {
+   "event": "中国因进口上升减少动用原油库存",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.45,
+   "horizon_hours": 48,
+   "source_ids": [
+    "05f259441b2d"
+   ],
+   "evidence_quote": "Rising Crude Oil Imports Reduce China’s Need to Draw from Stocks"
+  },
+  {
+   "event": "阿根廷油气矿业投资在政策支持下加速",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "b1d0c4415268"
+   ],
+   "evidence_quote": "Investment is surging in the oil and gas and mining sectors"
+  },
+  {
+   "event": "欧盟新北极战略排除北极油气",
+   "category": "政策",
+   "direction": 1,
+   "strength": 0.15,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "88811b053b91"
+   ],
+   "evidence_quote": "EU’s Arctic Strategy Excludes Oil and Gas"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,181 @@
+{
+ "date": "2026-10-28",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 13,
+ "event_score": -0.545,
+ "run_at_utc": "2026-10-28T03:45:29.031896+00:00",
+ "prompt_sha16": "29050bc3be8e056e",
+ "raw_sha16": "fc7781c85ad7140d",
+ "events": [
+  {
+   "event": "沙特阿拉伯炼厂遭袭，重燃供应担忧，油价上涨",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "020bf78fa12f"
+   ],
+   "evidence_quote": "Oil prices rise after attack on Saudi Arabian refinery reignites supply concerns"
+  },
+  {
+   "event": "中东外交谈判推进，缓解供应担忧，油价下跌近2美元",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "ee9adc615695",
+    "69f809e3c134",
+    "643637ce44ab",
+    "bcbfbd1e7420",
+    "c18bab76bd6a"
+   ],
+   "evidence_quote": "Oil falls almost $2 as Middle East talks help ease supply worries"
+  },
+  {
+   "event": "伊朗最高领袖重申协议条件，油价回落",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "9dad41ae1ad8"
+   ],
+   "evidence_quote": "Crude Oil Prices Fall Back As Iran’s Supreme Leader Reiterates Deal Terms"
+  },
+  {
+   "event": "API数据显示美国原油库存减少203万桶，降幅不及预期",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "1cdf5ccaf64f",
+    "d0d2df76c6a5",
+    "addcf036aa9b"
+   ],
+   "evidence_quote": "crude oil inventories in the United States fell by 2.031 million barrels"
+  },
+  {
+   "event": "波斯湾石油出口量已高于伊朗战争前水平",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "1fb5f35e0895"
+   ],
+   "evidence_quote": "More Oil Is Now Coming Out of the Persian Gulf Than Before the Iran War"
+  },
+  {
+   "event": "阿联酋退出OPEC后原油产量接近纪录高位",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "815277dbc132"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit"
+  },
+  {
+   "event": "OPEC下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d6f7c1e2eea6"
+   ],
+   "evidence_quote": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "IEA警告若霍尔木兹海峡数周内不开放，全球能源安全面临风险",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8f336529d7b3",
+    "ced326063179"
+   ],
+   "evidence_quote": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks"
+  },
+  {
+   "event": "伊朗就霍尔木兹通行问题威胁韩国航运集团",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "383ac0130b68"
+   ],
+   "evidence_quote": "Iran threatens South Korean shipping group over Hormuz transits"
+  },
+  {
+   "event": "美国讨论乌克兰和平谈判中允许美油企参与俄罗斯交易",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 48,
+   "source_ids": [
+    "2a71e30cae17"
+   ],
+   "evidence_quote": "Washington discusses Russian deals for US oil majors in Ukraine peace talks"
+  },
+  {
+   "event": "委内瑞拉石油经美委协议运抵得州",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8533019b6d9c",
+    "b9b6d001b52e",
+    "6994a70a077a",
+    "003094dc7086"
+   ],
+   "evidence_quote": "First Venezuelan oil from US-NABEP deal arrives in Texas"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "6f9b4a3a5b15"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "波兰将于11月底前制定石油储备释放计划",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.45,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d335eb9e0fc9",
+    "29be4138de19"
+   ],
+   "evidence_quote": "Poland to create oil reserve release plan by November end"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-27 11:42（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-23，收盘序列（最近 6 根）：2026-10-16 109.86 → 2026-10-19 109.55 → 2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72；1 日 +3.14%，区间 +6.24%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[12a024e7953f] (2026-10-27T02:21:41+00:00, gnews_supply, en) IEA to Accelerate Oil Reserve Release, Says 100 Million Barrels Still to Come - EnergyNow.com || IEA to Accelerate Oil Reserve Release, Says 100 Million Barrels Still to Come EnergyNow.com
+[248d192ef9e7] (2026-10-27T00:23:11+00:00, gnews_supply, en) US Solicits Exchange of Up to 17 Million Barrels of Oil From Strategic Reserve - EnergyNow.com || US Solicits Exchange of Up to 17 Million Barrels of Oil From Strategic Reserve EnergyNow.com
+[a0cc6eb17197] (2026-10-26T22:28:40+00:00, gnews_supply, en) OPEC Meets November 1 With Saudi Quota at 10.5 mb/d and Hormuz Closed - https://houseofsaud.com/ || OPEC Meets November 1 With Saudi Quota at 10.5 mb/d and Hormuz Closed https://houseofsaud.com/
+[a117f9fa9256] (2026-10-26T22:26:37+00:00, gnews_supply, en) COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow || COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso EnergyNow
+[e4286e77d618] (2026-10-26T21:24:26+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow.com || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow.com
+[ddcfde2071c7] (2026-10-26T21:16:52+00:00, gnews_supply, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[da05947045b2] (2026-10-26T20:48:43+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[3f98dd1f56fa] (2026-10-26T20:41:34+00:00, gnews_supply, en) Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com || Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com
+[100f1c74ef20] (2026-10-26T20:39:29+00:00, gnews_supply, en) Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com || Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says EnergyNow.com
+[42dc13b7f198] (2026-10-26T20:28:50+00:00, gnews_supply, en) IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision - EnergyNow.com || IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision EnergyNow.com
+[918530a695fe] (2026-10-26T19:17:07+00:00, gnews_supply, en) IEA urges nations to 'redesign' energy strategies; flags risks to food prices - ABS-CBN || IEA urges nations to 'redesign' energy strategies; flags risks to food prices ABS-CBN
+[a2ed10463eb3] (2026-10-26T19:00:00-05:00, oilprice_main, en) UK Weighs Scrapping Its Largest Untapped Oilfield With Oil Over $100 || Britain is deciding whether to drill its largest untapped oilfield in the middle of an oil shock, with Brent above 100 and more than 70% of its oil already coming from abroad. Rosebank, west of Shetland, is an £8.7 billion (~11.6 billion) d
+[7c8bd824c8da] (2026-10-26T18:20:10+00:00, gnews_supply, en) Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says - EnergyNow.com || Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says EnergyNow.com
+[5ca1362b6bd7] (2026-10-26T18:01:37+00:00, gnews_supply, en) Diesel Shortages Could Persist Well into 2027, IEA Says - EnergyNow || Diesel Shortages Could Persist Well into 2027, IEA Says EnergyNow
+[fbe8d3ce3ae3] (2026-10-26T18:00:00-05:00, oilprice_main, en) Beijing Pushes Domestic Oil Production as Iranian Supply Dries Up || China needs its biggest oil and gas producers to drill more, explore more, and build strategic supply bases as the Iran war forces Beijing to confront an uncomfortable reality: even the world's largest crude stockpile cannot replace a depen
+[f03eb158b007] (2026-10-26T17:00:00-05:00, oilprice_main, en) Alleged Russian Funding Prompts Executive Exodus at U.S. LNG Firm || The top executives of U.S. energy startup Polar LNG have all resigned in recent weeks, just six months after the company was launched, amid a controversy over alleged funding and control of the venture’s strategy by Russia’s biggest LNG dev
+[3a1257469fc6] (2026-10-26T16:32:56+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[68e072c072cf] (2026-10-26T16:29:41+00:00, gnews_supply, en) OPEC Further Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow || OPEC Further Lowers 2026 Global Oil Demand Growth Forecast EnergyNow
+[198db5cdf9d4] (2026-10-26T16:26:37+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[3dc25cf5b844] (2026-10-26T16:22:46+00:00, gnews_supply, en) IEA Meeting Ends Without Unity as US Pushes to Scrap Net Zero - EnergyNow || IEA Meeting Ends Without Unity as US Pushes to Scrap Net Zero EnergyNow
+[f8d867c9e8ca] (2026-10-26T16:19:11+00:00, gnews_supply, en) Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow.com || Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow.com
+[ccd4bf8e45a8] (2026-10-26T16:19:03+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[815277dbc132] (2026-10-26T16:16:12+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow.com || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow.com
+[8f336529d7b3] (2026-10-26T16:03:15+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com
+[f9e0b5661e66] (2026-10-26T16:02:57+00:00, gnews_supply, en) DOE Authorizes Oil Reserve Exchange - Biz New Orleans || DOE Authorizes Oil Reserve Exchange Biz New Orleans
+[bbb38753b9cd] (2026-10-26T16:01:00+00:00, gnews_supply, en) Energy Technology Supply Chains in Southeast Asia - IEA - International Energy Agency || Energy Technology Supply Chains in Southeast Asia IEA - International Energy Agency
+[21021b41ddb6] (2026-10-26T16:00:00-05:00, oilprice_main, en) Asia Needs $1 Trillion a Year to Avoid the Next Energy Shock || Oil and gas may be flowing through the Strait of Hormuz again, but the impacts of its months-long closure will be felt for years to come. For Asia, in particular, regulating markets and shoring up energy security to avoid the next energy sh
+[14f449e8b255] (2026-10-26T15:56:53+00:00, gnews_supply, en) US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda - EnergyNow.com || US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda EnergyNow.com
+[ee28ac13b7f1] (2026-10-26T15:00:00-05:00, oilprice_main, en) Iran War Pushes Trump's Average Gasoline Prices Above Biden's || The average price Americans have paid for gasoline during President Donald Trump's second term has now surpassed the average recorded during Joe Biden's presidency, marking a politically significant milestone just days before the November 3
+[25553c101d71] (2026-10-26T14:00:00-05:00, oilprice_main, en) Brussels Takes Aim at Chinese Imports as Europe's Industrial Crisis Deepens || Europe's political elite is belatedly confronting the electoral cost of deindustrialization, as right-wing gains in local elections expose surging voter anger over globalist policies that have crushed the industrial base. The push to curb c
+[c393000cf1d7] (2026-10-26T13:30:00+00:00, gnews_supply, en) IEA's Birol Energy Prices Won't Return to Pre-War Levels in 2027 - Crude Oil Prices Today | OilPrice.com || IEA's Birol Energy Prices Won't Return to Pre-War Levels in 2027 Crude Oil Prices Today | OilPrice.com
+[cbe87003c88b] (2026-10-26T13:24:23+00:00, gnews_supply, en) CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow
+[89142d676edb] (2026-10-26T13:00:00-05:00, oilprice_main, en) The Iran War Just Added $39 Billion to the World's LNG Bill || The Middle East conflict has disrupted global energy flows, forcing countries to rethink supply routes and strengthen energy security. As more buyers turn to the spot market to replace disrupted volumes, Rystad Energy estimates that global 
+[57c595e64710] (2026-10-26T12:57:33+00:00, gnews_supply, en) IEA Chief: Energy Markets Will Not Return to Pre-War Levels by 2027 - صحيفة مال || IEA Chief: Energy Markets Will Not Return to Pre-War Levels by 2027 صحيفة مال
+[c2d4be250da1] (2026-10-26T12:41:41+00:00, gnews_supply, en) IEA Says Nuclear Power Making a Strong Comeback Amid Global Energy Security Concerns - Kiripost
+[0be55b18cf6e] (2026-10-26T12:30:00-05:00, oilprice_main, en) Egypt Votes to Defend Saudi Arabia, Risking Houthi Fire || Egypt’s parliament on Monday authorized military support to defend Saudi Arabia, the same day Yemen’s Houthis claimed unconfirmed attacks on pumping stations along the kingdom’s East-West crude pipeline and on Riyadh’s King Khalid Internati
+[71c19708e7d4] (2026-10-26T12:25:00+00:00, investing_commodities, en) Oil Prices Dip but Hold Above $100 as Middle East Supply Threats Mount
+[a86b34545a18] (2026-10-26T12:09:19+00:00, gnews_supply, en) IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com || IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com
+[560d672dbb5e] (2026-10-26T12:02:14+00:00, gnews_supply, en) IEA's Birol Does Not Expect Energy Markets to Return to Pre-War Conditions - energynews.pro || IEA's Birol Does Not Expect Energy Markets to Return to Pre-War Conditions energynews.pro
+[932ab57ed7f4] (2026-10-26T12:00:00-05:00, oilprice_main, en) Kazakhstan Faces $12 Billion Oil Setback as New Investment Plans Take Shape || Kazakhstan had reason to cheer after receiving a commitment from the International Finance Corporation to help develop infrastructure projects worth $3 billion. But that happy foreign investment news was offset by an international arbitrati
+[db3a4c353924] (2026-10-26T11:30:00-05:00, oilprice_main, en) EQT Bets on Record U.S. Gas Demand With $50 Billion Range Takeover || EQT Corp. (NYSE:EQT) will buy Range Resources (NYSE:RRC) in an all-stock deal valued at more than $50 billion, including debt. The combined company will produce more than 9 billion cubic feet equivalent a day of Appalachian gas, and the two
+[6057d039baa8] (2026-10-26T11:00:00-05:00, oilprice_main, en) Why Saudi Just Abandoned Its Core Oil Rule || Few could argue with U.S. President Donald Trump’s key objective in launching ‘Operation Epic Fury’ against Iran on 28 February -- to prevent Iran from ever being able to develop a nuclear weapon. All members of his Cabinet fully backed thi
+[1365eb2cd395] (2026-10-26T10:30:00-05:00, oilprice_main, en) Russian Refiners Ramp Up Diesel Output to Supply Trump Deal || Russian refiners have raised diesel output for October after Moscow issued export quotas under the Kremlin’s supply agreement with the United States, two industry sources told Reuters on Monday. Daily production fell to about 160,000 metric
+[aaec787aaf23] (2026-10-26T10:05:00+00:00, investing_commodities, en) Oil Futures Drop Following Last Week’s Extension
+[53bf1639fd88] (2026-10-26T10:02:46+00:00, gnews_supply, en) IEA: the latest developments in oil markets - Hydrocarbon Engineering || IEA: the latest developments in oil markets Hydrocarbon Engineering
+[efe813736a30] (2026-10-26T10:00:00-05:00, oilprice_main, en) Is Wall Street Getting It All Wrong About AI, Oil, and Bonds? || It seems that everywhere you look in the financial media these days, there is persistent hype about artificial intelligence (AI) and the companies developing it. Right alongside this great investment boom is doom and gloom about the future 
+[a727f799e8d7] (2026-10-26T09:41:52+00:00, gnews_supply, en) IEA: Global Energy Markets Unlikely to Return to Pre-War Levels in 2027 - Egypt Oil & Gas || IEA: Global Energy Markets Unlikely to Return to Pre-War Levels in 2027 Egypt Oil & Gas
+[35260213b2fd] (2026-10-26T09:35:00+00:00, gnews_supply, en) IEA's Birol Warns Energy Markets Won't Normalize in 2027 as Brent Nears $120 - BigGo Finance || IEA's Birol Warns Energy Markets Won't Normalize in 2027 as Brent Nears $120 BigGo Finance
+[662278c93955] (2026-10-26T09:30:00-05:00, oilprice_main, en) India’s BPCL to Cut Russian Oil Imports Due to Higher Prices || Bharat Petroleum Corporation Limited (BPCL), one of the biggest Indian state-owned refiners, will reduce its purchases of crude oil from Russia in November as high freight costs and premiums for Russia’s crude undermine the attractiveness o
+[55f6221afa9a] (2026-10-26T09:27:14+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+[30970654552a] (2026-10-26T09:04:11+00:00, gnews_zh, zh) 浮法玻璃 | 高库存压顶格局难改 行情回暖仍待冷修落地 - 新浪财经 || 浮法玻璃 | 高库存压顶格局难改 行情回暖仍待冷修落地 新浪财经
+[7c8264a4fccb] (2026-10-26T09:01:06+00:00, gnews_supply, en) The IEA’s view on hydrogen trade and infrastructure - gasworld || The IEA’s view on hydrogen trade and infrastructure gasworld
+[7c6bac534c02] (2026-10-26T09:00:00-05:00, oilprice_main, en) Super El Niño May Soften Winter Energy Squeeze || We extensively covered the unusually strong El Niño, its weather impacts by region, and the risks this adverse weather poses to crop production and global food inflation. UBS's energy team hosted a call Tuesday with meteorologist James Bloc
+[5b0fd81d227c] (2026-10-26T07:45:00+00:00, gnews_supply, en) Middle East conflict may end, but energy crisis will drag on: IEA chief explains - The Times of India
+[fb9a98b1bb5e] (2026-10-26T07:32:03+00:00, gnews_zh, zh) 伊朗麻烦来了！存放在外海的1.35亿桶浮仓原油全部耗尽，Kpler确认已经没有存货可以供给，对华原油出口直接暴露在美国封锁之下 - 搜狐网 || 伊朗麻烦来了！存放在外海的1.35亿桶浮仓原油全部耗尽，Kpler确认已经没有存货可以供给，对华原油出口直接暴露在美国封锁之下 搜狐网
+[16782e023e44] (2026-10-26T06:16:34+00:00, gnews_supply, en) IEA 'ready to act again' if necessary following oil stock release: Birol - CNBC || IEA 'ready to act again' if necessary following oil stock release: Birol CNBC
+[db3540b12998] (2026-10-26T06:14:00+00:00, investing_commodities, en) Gold Risks Deeper Losses as Iran War Fuels Energy Inflation Fears
+[82a99f36df73] (2026-10-26T06:04:59+00:00, gnews_supply, en) OPEC cuts oil demand forecast sharply as supply risks keep prices elevated - investingLive || OPEC cuts oil demand forecast sharply as supply risks keep prices elevated investingLive
+[6b632009a32f] (2026-10-26T06:01:00+00:00, investing_commodities, en) Oil Prices Rise Despite Middle East Export Recovery
+[e412e63f8d16] (2026-10-26T05:50:51+00:00, gnews_supply, en) IEA chief says energy markets won’t return to pre-Iran war levels - Investing.com || IEA chief says energy markets won’t return to pre-Iran war levels Investing.com
+
+请按系统规则输出 JSON。

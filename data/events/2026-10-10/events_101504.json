@@ -1,0 +1,218 @@
+{
+ "date": "2026-10-10",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 15,
+ "event_score": -0.91,
+ "run_at_utc": "2026-10-10T02:15:10.237700+00:00",
+ "prompt_sha16": "3a2e37aa8773e7c9",
+ "raw_sha16": "8906e8291b9c5ddf",
+ "events": [
+  {
+   "event": "特朗普宣布与普京达成协议，俄罗斯立即释放柴油供应全球市场",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "ef94135c1434",
+    "24bc08e7cd4e",
+    "57572d2dc5fd",
+    "76e7d6560faa"
+   ],
+   "evidence_quote": "Trump agrees deal with Putin for Russia to release diesel"
+  },
+  {
+   "event": "特朗普表态中期选举前不会打击伊朗，美伊谈判希望升温，供应担忧缓解",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.75,
+   "horizon_hours": 48,
+   "source_ids": [
+    "01e78ed81cbf",
+    "5430a2660964",
+    "93662550dd27",
+    "b3d993dbab4f",
+    "1fd273eabebe",
+    "be59ac6f238a"
+   ],
+   "evidence_quote": "Oil Prices Steady After Trump Appears to Rule Out Iran Strikes Before Midterms"
+  },
+  {
+   "event": "飓风Isaias导致美国墨西哥湾逾70%原油产量停产（约146万桶/日）",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.85,
+   "horizon_hours": 72,
+   "source_ids": [
+    "b82cafc510c4",
+    "00d74bc8b4c6",
+    "3a9f3338e1fa",
+    "210a1a10b7d3",
+    "dfa292f7edc3",
+    "2cc129a25ab6",
+    "f9c8a5baf9f4"
+   ],
+   "evidence_quote": "Hurricane Isaias has now knocked nearly 1.46 million barrels per day of U.S. Gulf oil production offline"
+  },
+  {
+   "event": "霍尔木兹海峡外油轮遇袭激增，伊朗试图扼制石油出口",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "e8c763d58155",
+    "0dd2cef80121",
+    "c70d9d6b5a50"
+   ],
+   "evidence_quote": "Tanker attacks in Strait of Hormuz surge to wartime high as Iran tries to choke off oil exports"
+  },
+  {
+   "event": "美国原油库存周环比下降逾300万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a4966cb6d8fb"
+   ],
+   "evidence_quote": "USA Crude Oil Stocks Drop Over 3MM Barrels Week on Week"
+  },
+  {
+   "event": "库欣原油库存持续增加",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b69a73e75961"
+   ],
+   "evidence_quote": "More steady gains of crude oil inventory at Cushing Hub in Oklahoma"
+  },
+  {
+   "event": "沙特阿美据报恢复11月对欧洲的全面原油供应",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "e353d6f46b1a",
+    "fd9e23dd3c12"
+   ],
+   "evidence_quote": "Saudi Aramco reportedly restores full crude oil supply to Europe for November"
+  },
+  {
+   "event": "OPEC+代表称可能继续按计划增产配额",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "23fc5ab7470c",
+    "bd93cf87a206",
+    "1ca5991252f4"
+   ],
+   "evidence_quote": "OPEC+ Likely to Stick With Plan for Quotas, Delegates Say"
+  },
+  {
+   "event": "德国将在G7计划下释放最多1500万桶石油",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "c49af46d4483"
+   ],
+   "evidence_quote": "Germany to release up to 15 million barrels of oil under G7 plan"
+  },
+  {
+   "event": "美国首次自伊朗战争以来出借4520万桶战略储备原油，SPR降至1983年以来最低",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "3a1257469fc6",
+    "e4542bd2d007",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "IEA署长称若需要准备进一步释放全球石油储备，但暂未讨论第二轮释放",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "198db5cdf9d4",
+    "3025286a4d30"
+   ],
+   "evidence_quote": "IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says"
+  },
+  {
+   "event": "伊拉克计划六年内将石油产量提升至800-1000万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "ee564147d329"
+   ],
+   "evidence_quote": "Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years"
+  },
+  {
+   "event": "中东供应上升，油价触及战前水平",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "111a8965ee31"
+   ],
+   "evidence_quote": "Oil Touches Pre-War Levels on Rising Middle East Supply"
+  },
+  {
+   "event": "全球柴油供应紧张加剧，特朗普威胁出口禁令",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "c8be0909ea68",
+    "f2021605f1a0",
+    "9c5c862d6e22"
+   ],
+   "evidence_quote": "Global diesel crunch in focus amid Trump’s export ban threat, strategic reserve release"
+  },
+  {
+   "event": "高盛称原油风险溢价升至22美元，创历史月度第二高",
+   "category": "宏观",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3bcd42025d97"
+   ],
+   "evidence_quote": "高盛：原油风险溢价升至22美元 创历史月度第二高"
+  }
+ ],
+ "dropped": []
+}

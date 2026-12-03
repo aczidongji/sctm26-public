@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-11 12:19（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-09，收盘序列（最近 6 根）：2026-10-02 102.25 → 2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72；1 日 +0.42%，区间 +2.42%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[40b68c1b60d9] (2026-10-11T02:48:13+00:00, gnews_brent, en) RAW: FILE: ISAIAS ENERGY DEPT EMERGENCY OIL RELEASE - KXLY.com || RAW: FILE: ISAIAS ENERGY DEPT EMERGENCY OIL RELEASE KXLY.com
+[be5059815b09] (2026-10-11T02:00:19+00:00, gnews_brent, en) Behind India’s Russia-Ukraine peace proposal: Grain, crude oil — and Trump - The Indian Express || Behind India’s Russia-Ukraine peace proposal: Grain, crude oil — and Trump The Indian Express
+[a139c897bbfb] (2026-10-11T01:51:58+00:00, gnews_brent, en) The 2026 oil shock - The News Pakistan || The 2026 oil shock The News Pakistan
+[c034c9a6409a] (2026-10-11T01:27:58+00:00, gnews_brent, en) 3 Oil Stocks With Direct Exposure To Tight Crude Supplies - Simply Wall Street || 3 Oil Stocks With Direct Exposure To Tight Crude Supplies Simply Wall Street
+[a9b1181f1615] (2026-10-10T23:47:31+00:00, gnews_supply, en) Oil Prices Have Not Climbed Enough to Cause Demand Destruction, US Energy Secretary Chris Wright Says - EnergyNow.com
+[7f57b0c8d5ed] (2026-10-10T23:45:03+00:00, gnews_brent, en) Saudi Arabia Slashes Crude Prices for Asia as Exports Recover - WSJ || Saudi Arabia Slashes Crude Prices for Asia as Exports Recover WSJ
+[9a371e18634c] (2026-10-10T23:37:11+00:00, gnews_brent, en) Rystad Energy projects Venezuela crude output at 1.6 million bpd by 2028 as international operators expand under new contracts - Energies Media
+[98b8ac9f5477] (2026-10-10T23:23:01+00:00, gnews_supply, en) Shafaq News..Civilian air traffic temporarily halted in Iraqi airspace - شفق نيوز || Shafaq News..Civilian air traffic temporarily halted in Iraqi airspace شفق نيوز
+[fd9c4e562e96] (2026-10-10T23:23:00+00:00, gnews_brent, en) Bessent outlines US plan to cut off Iran's remaining economic lifelines - Iran International || Bessent outlines US plan to cut off Iran's remaining economic lifelines Iran International
+[bdc1293795a1] (2026-10-10T23:10:34+00:00, gnews_brent, en) Feds allow companies to borrow from oil reserve to help with supply issues after Hurricane Isaias - WRAL
+[f4dd6a06ca42] (2026-10-10T22:24:36+00:00, gnews_supply, en) Shafaq News..10K+ Iraqis file gun registrations in one week - شفق نيوز || Shafaq News..10K+ Iraqis file gun registrations in one week شفق نيوز
+[4641a8beeb4f] (2026-10-10T21:44:17+00:00, gnews_brent, en) Oil Falls on Signs of Recovering Middle Eastern Flows, G-7 Stock Release - WSJ || Oil Falls on Signs of Recovering Middle Eastern Flows, G-7 Stock Release WSJ
+[f6dd9240f413] (2026-10-10T21:10:49+00:00, gnews_brent, en) Energy Minister Bowen firm in refusing Russian fuel imports but keeps options open for diesel imports from Russian dependent India - Crude Oil Peak
+[210a1a10b7d3] (2026-10-10T20:26:06+00:00, ft_commodities, en) Hurricane Isaias kills at least two and disrupts US oil and gas production || More than 800,000 left without power as first major Atlantic storm of the season sweeps Florida, Alabama and Georgia
+[24b95b5147e8] (2026-10-10T20:13:00+00:00, gnews_supply, en) U.S. to open strategic reserve to address supply disruptions due to hurricane - WLOX || U.S. to open strategic reserve to address supply disruptions due to hurricane WLOX
+[e30a22f629f7] (2026-10-10T20:13:00+00:00, gnews_supply, en) U.S. to open strategic reserve to address supply distribution due to hurricane - WLBT || U.S. to open strategic reserve to address supply distribution due to hurricane WLBT
+[bde9f6c645d5] (2026-10-10T20:06:28+00:00, gnews_supply, en) OPEC’s Warning: Time To Widen The Mecca Pact – OpEd - Eurasia Review || OPEC’s Warning: Time To Widen The Mecca Pact – OpEd Eurasia Review
+[47ad035fb751] (2026-10-10T18:52:02+00:00, gnews_supply, en) Shafaq News..Iraqi economists downplay broad price surge after dollar hike - شفق نيوز || Shafaq News..Iraqi economists downplay broad price surge after dollar hike شفق نيوز
+[36c54a1cfdc9] (2026-10-10T18:16:00+00:00, gnews_brent, en) Yen Falls Back in New York, Mid-158 Range as Rising U.S. Yields on Crude Oil Gains Weigh - BigGo Finance
+[28e4cbaf36d7] (2026-10-10T18:07:57+00:00, gnews_brent, en) Crude Oil Price Forecast: Trump Says He Won't Attack Iran Before Midterm Elections, Will Oil Prices Start a New Decline? - TradingKey
+[1c40e7b4933b] (2026-10-10T18:02:48+00:00, gnews_brent, en) The Oil Market That Sets Today’s Gas Prices was Invented in Western Pennsylvania - GantNews.com
+[d40a938774ab] (2026-10-10T18:00:00-05:00, oilprice_main, en) Tanker Rates Soar to Record as Oil Crisis Becomes Shipping Crisis || The cost of shipping crude oil soared to record highs last month as the Iran war reshuffled trade routes and patterns and tied up more tankers in inefficient and lengthy voyages. Supertanker rates soared in September to above $1 million per
+[1b588da5edd0] (2026-10-10T18:00:00-05:00, oilprice_main, en) Emergency Oil Releases Risk Draining the World’s Last Supply Cushion || Earlier this week, the International Energy Agency, after consulting with G7, said it would release another 100 million barrels of diesel, gasoline, and crude oil. The release is part of a plan announced in March to release 400 million barr
+[db25976eb84b] (2026-10-10T17:26:41+00:00, gnews_brent, en) Africa’s top oil producer admits crude supply limits behind Dangote’s imports as the continent's largest refinery expands - Business Insider Africa
+[bfa0d5cc5c91] (2026-10-10T16:06:17+00:00, gnews_brent, en) The Refinery War And The Vulnerability Of Modern Society – OpEd - Eurasia Review || The Refinery War And The Vulnerability Of Modern Society – OpEd Eurasia Review
+[21c9f69e0f0c] (2026-10-10T16:00:00-05:00, oilprice_main, en) Pemex Needs Nearly $110 Billion to Hit Mexico's Output Targets || Mexico is dependent on oil and gas imports for two-thirds of its energy consumption, despite the fact that the country has abundant domestic fossil fuel resources. But instead of exploiting its own producing power to the greatest potential,
+[0a5ba26e95ab] (2026-10-10T15:53:23+00:00, gnews_brent, en) Oil Settles Little Changed as Improved Flows Still Face Risks - WSJ || Oil Settles Little Changed as Improved Flows Still Face Risks WSJ
+[a117f9fa9256] (2026-10-10T15:37:45+00:00, gnews_supply, en) COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow || COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso EnergyNow
+[ad60514abbc1] (2026-10-10T15:33:19+00:00, gnews_brent, en) Who will the diesel crisis hit first? - DW.com || Who will the diesel crisis hit first? DW.com
+[e813cfca7587] (2026-10-10T15:28:23+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow
+[14b5074cc8ac] (2026-10-10T14:33:21+00:00, gnews_brent, en) Iran’s oil lifeline could run dry by mid-December, Kpler says - Iran International || Iran’s oil lifeline could run dry by mid-December, Kpler says Iran International
+[ef94135c1434] (2026-10-10T14:24:14+00:00, gnews_brent, en) Trump announces deal for Russian diesel as Zelensky calls it a 'gift to Putin' - BBC || Trump announces deal for Russian diesel as Zelensky calls it a 'gift to Putin' BBC
+[43e83c1dd4e6] (2026-10-10T14:20:51+00:00, gnews_brent, en) Tanker Shipping Freight Costs Exceed the Price of Launching a Rocket - eu.36kr.com || Tanker Shipping Freight Costs Exceed the Price of Launching a Rocket eu.36kr.com
+[785a7746c13a] (2026-10-10T14:00:00-05:00, oilprice_main, en) Southeast Asia Needs More Power, But Its Weak Grid Could Be a Problem || The war in Iran has exposed a critical vulnerability in Southeast Asia’s energy markets. The region is heavily dependent on fossil fuel imports, and demand is continuing its steep growth trajectory even as global crude oil prices remain pun
+[8a58b598d541] (2026-10-10T13:09:10+00:00, gnews_supply, en) Canada, Japan Top Contributors to IEA Emergency Oil Release - EnergyNow || Canada, Japan Top Contributors to IEA Emergency Oil Release EnergyNow
+[87f89a649269] (2026-10-10T13:00:05+00:00, gnews_brent, en) Germany to release up to 15 million barrels of oil and petroleum products from its emergency reserves - Ukrainian news
+[46931dfaa4b1] (2026-10-10T12:57:25+00:00, gnews_supply, en) Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com || Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
+[3f98dd1f56fa] (2026-10-10T12:55:44+00:00, gnews_supply, en) Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com || Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com
+[3025286a4d30] (2026-10-10T12:54:53+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[26ebb727b000] (2026-10-10T12:52:55+00:00, gnews_supply, en) INSIGHT: Oil Shock’s Bigger Problem is at the Refinery - EnergyNow.com || INSIGHT: Oil Shock’s Bigger Problem is at the Refinery EnergyNow.com
+[6562f6754fe1] (2026-10-10T12:52:21+00:00, gnews_supply, en) US-Iran War Spurs Europe, Asia to Boost Renewables - EnergyNow.com || US-Iran War Spurs Europe, Asia to Boost Renewables EnergyNow.com
+[5501b446c716] (2026-10-10T12:51:57+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow
+[dae8bcf19c31] (2026-10-10T12:46:30+00:00, gnews_supply, en) IEA to Decide on Details of Diesel Stocks Release Next Week, Sources Say, as Market Confusion Grows - EnergyNow.com
+[1685e5f3eba8] (2026-10-10T12:39:34+00:00, gnews_supply, en) Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com
+[3a1257469fc6] (2026-10-10T12:32:19+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[05a6783823d9] (2026-10-10T12:31:20+00:00, gnews_supply, en) Saudi June Crude Exports Climb From Record May Low, Data Shows - EnergyNow.com || Saudi June Crude Exports Climb From Record May Low, Data Shows EnergyNow.com
+[e4542bd2d007] (2026-10-10T12:31:18+00:00, gnews_supply, en) Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 - EnergyNow.com || Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 EnergyNow.com
+[bd93cf87a206] (2026-10-10T12:21:53+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say EnergyNow.com
+[1400f10e1bb5] (2026-10-10T12:19:01+00:00, gnews_supply, en) OPEC Consults Members on Saudi Call, No Decision Yet - Arab News || OPEC Consults Members on Saudi Call, No Decision Yet Arab News
+[7eb4e725a1d8] (2026-10-10T12:18:11+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[f72f2c7b5c6f] (2026-10-10T12:12:21+00:00, gnews_supply, en) OIL IN 2026 – Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside - EnergyNow.com
+[d22fa6fd3a88] (2026-10-10T12:04:39+00:00, gnews_supply, en) An Ex-Trump Buddy’s Exit Offers Clues on Venezuela’s Next Phase - EnergyNow.com || An Ex-Trump Buddy’s Exit Offers Clues on Venezuela’s Next Phase EnergyNow.com
+[ddcfde2071c7] (2026-10-10T12:04:07+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-10T12:00:25+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[487bb14489ac] (2026-10-10T11:58:55+00:00, gnews_supply, en) UAE Oil Head Says OPEC Exit Gives Ability to Speed Up Investment - EnergyNow.com || UAE Oil Head Says OPEC Exit Gives Ability to Speed Up Investment EnergyNow.com
+[84d30c86450a] (2026-10-10T11:54:15+00:00, gnews_supply, en) Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years - EnergyNow || Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years EnergyNow
+[ef9c69b71846] (2026-10-10T11:47:12+00:00, gnews_supply, en) Shafaq News..Iraqi PM to visit Saudi Arabia, Kuwait - شفق نيوز || Shafaq News..Iraqi PM to visit Saudi Arabia, Kuwait شفق نيوز
+[85285079b08c] (2026-10-10T11:32:15+00:00, gnews_brent, en) DEP: Conventional Well Fracking By Cline Oil Inc. Causes Uncontrolled Release Of Crude Oil From 2nd Abandoned Conventional Well In The City Of Bradford, McKean County - PA Environment Digest Blog
+[c9ecec6f1455] (2026-10-10T11:30:51+00:00, gnews_brent, en) Ukraine Strikes Samara Oil Blending Hub for Second Time - Kyiv Post || Ukraine Strikes Samara Oil Blending Hub for Second Time Kyiv Post
+[3ed0fc93ca30] (2026-10-10T10:41:34+00:00, gnews_brent, en) Hurricane Isaias threatens strained Gulf oil industry - wtwcfox || Hurricane Isaias threatens strained Gulf oil industry wtwcfox
+
+请按系统规则输出 JSON。

@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-06 08:00（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-05，收盘序列（最近 6 根）：2026-09-28 105.28 → 2026-09-29 102.59 → 2026-09-30 103.53 → 2026-10-01 102.31 → 2026-10-02 102.25 → 2026-10-05 100.21；1 日 -2.00%，区间 -4.82%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[5115152b101c] (2026-10-05T23:14:57+00:00, gnews_brent, en) Commodities market outlook: crude oil leads with the most two-way risk - Investing.com || Commodities market outlook: crude oil leads with the most two-way risk Investing.com
+[8d34a740af04] (2026-10-05T22:35:26+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Dives As Saudi Aramco Cuts Prices For Asian Buyers - FXEmpire
+[6d4955dcd1ef] (2026-10-05T22:17:32+00:00, gnews_zh, zh) 沙特阿美首席执行官：“全球原油库存恢复最多需两年” - 아시아경제 || 沙特阿美首席执行官：“全球原油库存恢复最多需两年” 아시아경제
+[2515345f5768] (2026-10-05T22:00:00+00:00, gnews_supply, en) Asean faces widening electricity security challenges amid rising demand: IEA report - The Business Times
+[bd5e7e613c93] (2026-10-05T21:48:00+00:00, gnews_brent, en) Why Ryan Lance Sees a Higher Oil Floor—and What it Means for International Investment - hartenergy.com
+[d719045298b1] (2026-10-05T20:32:34+00:00, gnews_supply, en) OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War - energynow.com || OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War energynow.com
+[ab0d16223991] (2026-10-05T20:26:01+00:00, gnews_brent, en) Valero reports crude leak at Texas City refinery - Quantum Commodity Intelligence || Valero reports crude leak at Texas City refinery Quantum Commodity Intelligence
+[15c2759f8112] (2026-10-05T20:21:44+00:00, gnews_brent, en) US Equity Markets End Higher as Crude Oil Prices Drop - Yahoo Finance || US Equity Markets End Higher as Crude Oil Prices Drop Yahoo Finance
+[5eab13ec0683] (2026-10-05T20:10:36+00:00, gnews_brent, en) Russian Oil Tracker – September 2026: Russia’s Crude Oil and Oil Product Export Volumes Fell to Their Lowest Level Since 2018, While Higher Prices Lifted Export Revenues by Just $0.3 Billion - Kyiv Sc
+[62c76b1523f5] (2026-10-05T20:10:00+00:00, gnews_brent, en) Oil Prices Fall as G-7 Plans Crude, Diesel Release But Hormuz Shipping Risks Persist - WSJ
+[2a52687cfcfe] (2026-10-05T19:51:04+00:00, gnews_brent, en) Update: US Equity Indexes Advance Amid Elevated Treasury Yields, Sliding Crude Oil - Yahoo! Finance Canada
+[5b9090b35a70] (2026-10-05T19:49:10+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - litefinance.org || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days litefinance.org
+[2c31acdd8569] (2026-10-05T19:45:56+00:00, gnews_supply, en) IEA says 325 million barrels of oil released amid Hormuz crisis - Energy Live News || IEA says 325 million barrels of oil released amid Hormuz crisis Energy Live News
+[8f6a8b091c00] (2026-10-05T19:37:34+00:00, gnews_brent, en) Crude oil prices and refinery margins generally increased throughout the third quarter - U.S. Energy Information Administration (EIA) (.gov)
+[631cac05c206] (2026-10-05T19:23:47+00:00, gnews_brent, en) Florida gas prices fall 29 cents in a week as crude costs retreat - Florida Politics || Florida gas prices fall 29 cents in a week as crude costs retreat Florida Politics
+[de1ad848a21b] (2026-10-05T19:21:58+00:00, gnews_brent, en) Brent Oil stuck in $95-$103 range: Live levels - Investing.com || Brent Oil stuck in $95-$103 range: Live levels Investing.com
+[d4ad2d455208] (2026-10-05T19:21:45+00:00, gnews_brent, en) Crude Oil Prices Fall on Dollar Strength and Saudi Price Cuts - Barchart.com || Crude Oil Prices Fall on Dollar Strength and Saudi Price Cuts Barchart.com
+[a2fccb047fb1] (2026-10-05T19:15:04+00:00, gnews_brent, en) Middle East oil exports surpass pre-war levels despite tensions, data shows - Al Jazeera || Middle East oil exports surpass pre-war levels despite tensions, data shows Al Jazeera
+[f748937f9e52] (2026-10-05T19:03:00+00:00, gnews_brent, en) Sailors reportedly offered $25K per trip to move oil out of the Persian Gulf amid strikes, drone attacks - New York Post
+[b05b50cde70a] (2026-10-05T18:37:59+00:00, gnews_supply, en) OPEC decries rising attacks on global energy infrastructure - Peoples Gazette Nigeria || OPEC decries rising attacks on global energy infrastructure Peoples Gazette Nigeria
+[bb06a7c56ecf] (2026-10-05T18:16:19+00:00, gnews_brent, en) Crude oil exports from the Middle East exceed previous levels - Inspenet || Crude oil exports from the Middle East exceed previous levels Inspenet
+[1cd329335e30] (2026-10-05T18:07:30+00:00, gnews_brent, en) Collins applauds G7 oil release, says it will help Mainers struggling with costs - Maine Morning Star
+[dede9943a09f] (2026-10-05T18:00:42+00:00, ft_commodities, en) Big Oil goes to US Supreme Court over pivotal climate damages claim || ExxonMobil and Suncor Energy look to the high court to block state action
+[2146acbf612d] (2026-10-05T18:00:00-05:00, oilprice_main, en) Europe Weighs Methane Rule Delay as Energy Supply Risks Mount || The European Union’s so-called methane rule is scheduled to enter into effect in January. The rule is massively unpopular among large energy exporters, and these exporters have a lot more options in terms of buyers than the EU has in terms 
+[936d79e24f2e] (2026-10-05T17:57:39+00:00, gnews_brent, en) COMMENTARY: Energy Watch: Has Iran's Hormuz control slipped? - Reuters || COMMENTARY: Energy Watch: Has Iran's Hormuz control slipped? Reuters
+[050638381cba] (2026-10-05T17:47:49+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow
+[aa7948315107] (2026-10-05T17:41:09+00:00, ft_commodities, en) Trump poised to ease red diesel limits in attempt to quell fuel inflation || US president expected to announce move during trip to agricultural state of Nebraska
+[492f52335116] (2026-10-05T17:37:57+00:00, gnews_supply, en) Saudi Arabia, six OPEC nations maintain oil output targets amid U.S.-Iran war - Peoples Gazette Nigeria || Saudi Arabia, six OPEC nations maintain oil output targets amid U.S.-Iran war Peoples Gazette Nigeria
+[e8b5fd665f88] (2026-10-05T17:34:00+00:00, investing_commodities, en) Gold Reprices a Longer US-Iran War as 1979-Style Risk Returns
+[21bfee79d231] (2026-10-05T17:33:36+00:00, ft_commodities, en) TotalEnergies boss hails ‘opportunities’ created by global market turmoil || Patrick Pouyanné says he prefers ‘disruption to the peaceful world’ despite French major being among those most affected by Middle East conflict
+[73df0ac694a5] (2026-10-05T17:17:11+00:00, gnews_brent, en) Update: US Equity Indexes Rise Amid Treasury Yields Touching Highest in Two Decades, Crude Oil Declining - Yahoo Finance
+[15e8c7486b23] (2026-10-05T17:06:37+00:00, gnews_supply, en) OPEC+ Hold Oil Output Steady in November Amid Middle East Tensions | - businesspost.ng || OPEC+ Hold Oil Output Steady in November Amid Middle East Tensions | businesspost.ng
+[91f1c8308afe] (2026-10-05T17:05:40+00:00, gnews_supply, en) Trump Welcomes United Arab Emirates Exit From OPEC - EnergyNow || Trump Welcomes United Arab Emirates Exit From OPEC EnergyNow
+[b9ead2af6e29] (2026-10-05T17:04:00+00:00, investing_commodities, en) Gold Rebounds, but Strong Dollar, Rising Yields Keep Downside Risks in Play
+[63e8de01f052] (2026-10-05T17:00:00-05:00, oilprice_main, en) G7 Oil Stocks Release Is A Band-Aid Fix in Broken Fuel Market || Crude oil prices and middle distillate cracks slumped at the end of last week as the G7 group of nations announced the release of 100 million barrels of oil stocks over four months, including a front-loaded substantial diesel release within
+[3a1257469fc6] (2026-10-05T16:54:13+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - energynow.com
+[b836026ffa90] (2026-10-05T16:39:53+00:00, gnews_brent, en) Oil futures: Brent rebounds after Saudi attacks, G7 stock release - Quantum Commodity Intelligence || Oil futures: Brent rebounds after Saudi attacks, G7 stock release Quantum Commodity Intelligence
+[8da5cd82dd84] (2026-10-05T16:27:24+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - energynow.com
+[49282df4bff2] (2026-10-05T16:27:14+00:00, gnews_supply, en) OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence - energynow.com || OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence energynow.com
+[fa114a004046] (2026-10-05T16:24:44+00:00, gnews_supply, en) OPEC+ Delays Oil Capacity Review After Iran War Disrupts Expansion Plans, Sources Say - energynow.com
+[3025286a4d30] (2026-10-05T16:22:44+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - energynow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves energynow.com
+[100f1c74ef20] (2026-10-05T16:11:57+00:00, gnews_supply, en) Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - energynow.com || Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says energynow.com
+[14f449e8b255] (2026-10-05T16:11:13+00:00, gnews_supply, en) US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda - energynow.com || US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda energynow.com
+[ccd4bf8e45a8] (2026-10-05T16:07:44+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - energynow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices energynow.com
+[e4286e77d618] (2026-10-05T16:01:24+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - energynow.com || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says energynow.com
+[d3564df29f08] (2026-10-05T16:00:00-05:00, oilprice_main, en) Singapore Eyes Nuclear Power as Iran War Exposes Its Import Problem || Singapore is in an energy pickle. The island nation is still reeling from high oil and gas prices driven by the war in Iran, and is scrambling to build up alternative and indigenous energy sources. The problem is that there’s almost nowhere
+[f0e70ee4db02] (2026-10-05T15:57:00+00:00, gnews_brent, en) Rising Crude Oil Flows Don’t Mean Safer Supply Yet - hartenergy.com || Rising Crude Oil Flows Don’t Mean Safer Supply Yet hartenergy.com
+[d5bac82ff3ab] (2026-10-05T15:41:45+00:00, gnews_brent, en) Oil market turmoil could last for years, executives say - Reuters || Oil market turmoil could last for years, executives say Reuters
+[a5e4bf1f7b89] (2026-10-05T15:04:24+00:00, gnews_supply, en) Japan rules out new oil reserve release despite G7 collective action - energynews.pro || Japan rules out new oil reserve release despite G7 collective action energynews.pro
+[2f99d975c3a5] (2026-10-05T15:00:00-05:00, oilprice_main, en) Germany Is Spending €2 Billion to Discover the Real Price of Clean Jet Fuel || Electric aviation is advancing faster than many critics expected. Batteries will not remain confined to tiny experimental aircraft, and short regional routes are a credible early market. But electric aircraft will not replace every jet. Lon
+[aec5febd2512] (2026-10-05T14:35:33+00:00, gnews_brent, en) US stocks hold relatively steady even as crude oil prices bounce around - WWAYTV3 || US stocks hold relatively steady even as crude oil prices bounce around WWAYTV3
+[afe6b88d7cde] (2026-10-05T14:33:00+00:00, investing_commodities, en) Why Gold and the US Dollar Are Rising Together
+[d18ac370ae1e] (2026-10-05T14:07:23+00:00, ft_commodities, en) Yemen launches push to retake territory captured by Houthis || Saudi Arabia sends 100 fighter jets to support Yemeni push to recapture Sana’a and the Bab el-Mandab Strait
+[a19422db2246] (2026-10-05T14:00:14+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[250cef5fe1e5] (2026-10-05T14:00:00-05:00, oilprice_main, en) Southeast Asia’s Oil and Gas M&A Market Is Heating Up || Southeast Asia's upstream merger and acquisition (M&A) conversation has moved from which international oil companies (IOCs) are leaving to who is buying their way in. Research from Rystad Energy shows a competitive cycle ahead, with $9.6 bi
+[3baf768b685e] (2026-10-05T13:52:00+00:00, gnews_brent, en) Canada Commodities: Oil Prices Fall on Higher Middle East Crude Exports - Yahoo Finance || Canada Commodities: Oil Prices Fall on Higher Middle East Crude Exports Yahoo Finance
+[bd93cf87a206] (2026-10-05T13:50:49+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - energynow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say energynow.com
+[91c7b80fc0a1] (2026-10-05T13:50:35+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow
+[dfa4ee1cd65d] (2026-10-05T13:45:00-05:00, oilprice_main, en) Freeport LNG Ramps Up Gas Intake After Train 2 Shutdown || Freeport LNG was ramping natural gas intake back toward normal levels on Monday after maintenance shut one of its three liquefaction trains on Friday, putting a major source of U.S. natural gas demand on track to return to normal levels. Ga
+[55f6221afa9a] (2026-10-05T13:42:21+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - energynow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts energynow.com
+
+请按系统规则输出 JSON。

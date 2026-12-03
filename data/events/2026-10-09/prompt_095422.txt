@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-09 09:54（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-07，收盘序列（最近 6 根）：2026-09-30 103.53 → 2026-10-01 102.31 → 2026-10-02 102.25 → 2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20；1 日 -0.38%，区间 -3.22%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[fcd1274ac5e5] (2026-10-09T01:14:35+00:00, gnews_brent, en) WTI Crude Oil Price Forecast: Bullish Breakout Targets New Highs - FXEmpire || WTI Crude Oil Price Forecast: Bullish Breakout Targets New Highs FXEmpire
+[1f77d6141439] (2026-10-09T01:09:22+00:00, gnews_brent, en) Iran scales up Hormuz attacks, raising pressure on Trump as midterms near - The Washington Post || Iran scales up Hormuz attacks, raising pressure on Trump as midterms near The Washington Post
+[39bffcaad840] (2026-10-09T01:04:40+00:00, gnews_brent, en) Perfect Storm(s) Upending Global Energy Sector with Oil on the Ri... - Industrial Info || Perfect Storm(s) Upending Global Energy Sector with Oil on the Ri... Industrial Info
+[89d7fb165c0b] (2026-10-09T00:52:50+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies As Trump Says U.S. Would Not Attack Iran Before Midterm Elections - FXEmpire
+[40c9571631f0] (2026-10-09T00:35:16+00:00, gnews_brent, en) Brent Crude Oil Near $104: Iran Attacks Tankers, Hurricane Threatens US Supply - NDTV Profit || Brent Crude Oil Near $104: Iran Attacks Tankers, Hurricane Threatens US Supply NDTV Profit
+[cf42c6754a04] (2026-10-09T00:32:40+00:00, gnews_supply, en) Opec-Plus Crude Output Hits Wartime High in September - Energy Intelligence || Opec-Plus Crude Output Hits Wartime High in September Energy Intelligence
+[bc5084a03b3a] (2026-10-08T23:12:00+00:00, gnews_brent, en) AAA points to crude oil prices as gas costs climb in Kentucky - WBKO || AAA points to crude oil prices as gas costs climb in Kentucky WBKO
+[1f7eae2ae088] (2026-10-08T23:09:38+00:00, gnews_brent, en) S&P 500, Nasdaq end lower as crude prices jump, chip stocks weigh - Reuters || S&P 500, Nasdaq end lower as crude prices jump, chip stocks weigh Reuters
+[cc134c6eb2f5] (2026-10-08T22:02:40+00:00, gnews_brent, en) EIA: U.S. crude stocks fall amid strong exports, refining activity - BIC Magazine || EIA: U.S. crude stocks fall amid strong exports, refining activity BIC Magazine
+[fda167ca1b7a] (2026-10-08T21:39:52+00:00, gnews_supply, en) PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso - EnergyNow.com || PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso EnergyNow.com
+[e3f59d553e79] (2026-10-08T20:55:59+00:00, gnews_supply, en) Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says - EnergyNow || Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says EnergyNow
+[90caee02784b] (2026-10-08T20:41:00+00:00, gnews_brent, en) Rising oil prices, falling technology stocks and reversing bond yields keep Wall Street unsettled - AP News
+[d490dbecc5ba] (2026-10-08T20:23:48+00:00, gnews_brent, en) US Equity Markets End Mixed as Crude Oil Rises After Iran's Threats - Yahoo Finance || US Equity Markets End Mixed as Crude Oil Rises After Iran's Threats Yahoo Finance
+[dadb25336c6d] (2026-10-08T20:19:19+00:00, gnews_brent, en) Trump’s pledge not to strike Iran before midterms fails to soothe oil markets - NBC News || Trump’s pledge not to strike Iran before midterms fails to soothe oil markets NBC News
+[5b9090b35a70] (2026-10-08T20:17:38+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[57f78f27bdd6] (2026-10-08T20:13:06+00:00, gnews_brent, en) Crude Oil Gains on Renewed Supply Disruptions - TradingView || Crude Oil Gains on Renewed Supply Disruptions TradingView
+[d042958d78e6] (2026-10-08T20:08:27+00:00, ft_commodities, en) Trump says US ‘will not be attacking Iran’ before midterm elections || President says Washington and Tehran are having ‘productive discussions’
+[a15d5c8e467e] (2026-10-08T19:59:19+00:00, gnews_brent, en) Oil futures: Crude soars as tanker attacks increase, US storm threat - Quantum Commodity Intelligence || Oil futures: Crude soars as tanker attacks increase, US storm threat Quantum Commodity Intelligence
+[a5f834315176] (2026-10-08T19:57:00+00:00, gnews_brent, en) Oil Finishes Higher Despite Trump Truth Social Post - WSJ || Oil Finishes Higher Despite Trump Truth Social Post WSJ
+[42c44fecd49a] (2026-10-08T19:52:58+00:00, gnews_brent, en) Rising oil prices, falling technology stocks and reversing bond yields shake Wall Street - WHEC.com
+[52f999167580] (2026-10-08T19:36:58+00:00, gnews_brent, en) Refinery outages pumping up fuel prices more than cost of crude oil - Federal Reserve Bank of Dallas || Refinery outages pumping up fuel prices more than cost of crude oil Federal Reserve Bank of Dallas
+[cba376bc2e09] (2026-10-08T19:34:28+00:00, gnews_brent, en) Oil prices jump 5%, pushing Treasury yields higher and stocks lower as Iranian attacks disrupt tanker traffic - New York Post
+[2f5fbf89d492] (2026-10-08T19:34:05+00:00, gnews_brent, en) US stocks edge further from their record as oil prices rise - Scranton Times-Tribune || US stocks edge further from their record as oil prices rise Scranton Times-Tribune
+[59cc962869c3] (2026-10-08T19:20:00+00:00, investing_commodities, en) Brent’s $12 Premium Over WTI Exposes the Cost of Hormuz Risk
+[da480d2f0cd9] (2026-10-08T19:00:00-05:00, oilprice_main, en) World’s Top Crude Trader Isn’t Ruling Out $200 Oil Just Yet || Ship-to-ship transfers in the Gulf of Oman that keep oil flowing from the Middle East provide a lifeline to Gulf producers and to the oil market, according to Russell Hardy, chief executive officer at the world’s biggest independent oil tra
+[09a893610f22] (2026-10-08T18:51:06+00:00, ft_commodities, en) Oil prices jump on tanker attacks and slowing flows through Strait of Hormuz || Transit via vital waterway rose close to 90% of prewar levels last month but has since fallen sharply
+[ffd481e387ed] (2026-10-08T18:35:27+00:00, gnews_brent, en) Update: Technology Leads US Equity Indexes Lower Amid Surge in Crude Oil - Yahoo! Finance Canada || Update: Technology Leads US Equity Indexes Lower Amid Surge in Crude Oil Yahoo! Finance Canada
+[a0ae7a7de2fe] (2026-10-08T18:35:24+00:00, gnews_brent, en) US imposes fresh sanctions on Iran's shadow fleet - Reuters || US imposes fresh sanctions on Iran's shadow fleet Reuters
+[a334f87085d0] (2026-10-08T18:33:45+00:00, gnews_brent, en) Luanda Refinery Crude Oil Production Hits 12-Month Throughput Peak - Energy News Network || Luanda Refinery Crude Oil Production Hits 12-Month Throughput Peak Energy News Network
+[f6ed5038590e] (2026-10-08T18:33:35+00:00, gnews_brent, en) Gas prices face new threat as Hurricane Isaias forces widespread Gulf oil shutdowns - NBC News
+[747a2f1d832b] (2026-10-08T18:24:48+00:00, gnews_brent, en) Rapidan Energy’s Bob McNally: Crude oil prices are climbing a wall of bearish conviction - CNBC
+[bd93cf87a206] (2026-10-08T17:55:17+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say EnergyNow.com
+[46931dfaa4b1] (2026-10-08T17:49:12+00:00, gnews_supply, en) Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com || Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
+[17161c574ca0] (2026-10-08T17:47:13+00:00, gnews_brent, en) Hurricane Isaias Shuts In 25% of Gulf of Mexico Crude Production - Mexico Business News || Hurricane Isaias Shuts In 25% of Gulf of Mexico Crude Production Mexico Business News
+[d719045298b1] (2026-10-08T17:46:40+00:00, gnews_supply, en) OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War - EnergyNow.com || OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War EnergyNow.com
+[100f1c74ef20] (2026-10-08T17:33:07+00:00, gnews_supply, en) Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com || Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says EnergyNow.com
+[5d7fdf93b0eb] (2026-10-08T17:21:04+00:00, gnews_supply, en) FEATURE STORY: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow.com
+[ddcfde2071c7] (2026-10-08T17:16:57+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[8da5cd82dd84] (2026-10-08T17:15:13+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com
+[da05947045b2] (2026-10-08T17:13:49+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[3a1257469fc6] (2026-10-08T17:11:26+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[198db5cdf9d4] (2026-10-08T17:10:45+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[11fb3b2d334c] (2026-10-08T17:01:45+00:00, gnews_supply, en) Opec-Plus Capacity Test Runs Into Wartime Reality - Energy Intelligence || Opec-Plus Capacity Test Runs Into Wartime Reality Energy Intelligence
+[ec4fdda07994] (2026-10-08T17:00:00-05:00, oilprice_main, en) Cuba’s Fuel Crisis Turns the Island Into a Solar Test Case || Cuba is turning into a solar-powered island because of the U.S. naval blockade that is preventing fuel from reaching it. Imports of solar tech from that same U.S. are surging despite the decades-old U.S. embargo on Cuba, and strengthening t
+[141fc3af16ad] (2026-10-08T16:47:20+00:00, gnews_brent, en) Update: US Equity Indexes Fall as Crude Oil Jumps in Midday Trading - Yahoo Finance || Update: US Equity Indexes Fall as Crude Oil Jumps in Midday Trading Yahoo Finance
+[87614b0acac2] (2026-10-08T16:05:12+00:00, gnews_brent, en) Oil prices rise again with as White House mulls more attacks on Iran - upi || Oil prices rise again with as White House mulls more attacks on Iran upi
+[acf8b69ceb98] (2026-10-08T16:02:11+00:00, gnews_supply, en) HSBC Sees Limited Near-Term Impact on OPEC+ From UAE’s Departure - EnergyNow.com || HSBC Sees Limited Near-Term Impact on OPEC+ From UAE’s Departure EnergyNow.com
+[6f9b4a3a5b15] (2026-10-08T16:01:25+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[e5334bf22e67] (2026-10-08T16:00:00-05:00, oilprice_main, en) Iran War Energy Shock Puts Hydrogen Back on the Table || This year’s global energy crisis has revived international interest in hydrogen’s potential to replace fossil fuels in a wide range of industrial applications, from steelmaking to shipping. Green hydrogen is still massively expensive to pro
+[320aa313ac64] (2026-10-08T15:37:57+00:00, gnews_supply, en) The IEA is accelerating oil stockpiling and diesel - Inspenet || The IEA is accelerating oil stockpiling and diesel Inspenet
+[636bfb98faf3] (2026-10-08T15:35:32+00:00, gnews_zh, zh) 美国商业原油库存大幅减少约320万桶 - 央广网 || 美国商业原油库存大幅减少约320万桶 央广网
+[934ae5f16868] (2026-10-08T15:32:00+00:00, gnews_brent, en) EIA Boosts Oil Price Forecast by $5 in 2026, $10 in 2027 - Rigzone || EIA Boosts Oil Price Forecast by $5 in 2026, $10 in 2027 Rigzone
+[1157290f2208] (2026-10-08T15:30:00-05:00, oilprice_main, en) Kinder Morgan Restores U.S.-Mexico Gas Flows After Pipeline Outage || Kinder Morgan has lifted force majeure on its Tennessee Gas Pipeline after repairs restored natural gas deliveries to Mexico that had been interrupted earlier this week. Tennessee Gas identified problems on October 5 and isolated sections o
+[ba0be372435b] (2026-10-08T15:21:04+00:00, gnews_supply, en) Italy commits 9.966 million barrels to the IEA's coordinated stock release - energynews.pro || Italy commits 9.966 million barrels to the IEA's coordinated stock release energynews.pro
+[7a5b71cb2d5c] (2026-10-08T15:19:00+00:00, gnews_brent, en) U.S. Stocks Mostly Lower As Crude Oil Prices Spike - RTTNews || U.S. Stocks Mostly Lower As Crude Oil Prices Spike RTTNews
+[1a398ae57d48] (2026-10-08T15:17:34+00:00, gnews_brent, en) Stocks Pressured by Soaring Crude Oil Prices - Barchart.com || Stocks Pressured by Soaring Crude Oil Prices Barchart.com
+[e6beaadc26e7] (2026-10-08T15:09:38+00:00, gnews_brent, en) Oil jumps as Middle East supply concerns persist amid shipping attacks - Virginia Business || Oil jumps as Middle East supply concerns persist amid shipping attacks Virginia Business
+[ced483e5072a] (2026-10-08T15:01:02+00:00, gnews_supply, en) IEA and G7 Speed Up Release of 100 Million Barrels of Oil Reserves - energynews.pro || IEA and G7 Speed Up Release of 100 Million Barrels of Oil Reserves energynews.pro
+[6d8f4007ed7a] (2026-10-08T15:00:00-05:00, oilprice_main, en) Hurricane Isaias Shuts In 1.28 Million Bpd of Gulf Oil Production || Hurricane Isaias has knocked 1.28 million barrels per day of U.S. Gulf oil production offline, up from just 185,120 bpd two days ago as operators clear personnel from the storm’s path. The Marine Minerals Administration said Thursday that 6
+[3a40a21aaa3a] (2026-10-08T14:57:32+00:00, gnews_supply, en) Philippines to create oil reserve by the end of 2027 — Channel NewsAsia - UA.NEWS || Philippines to create oil reserve by the end of 2027 — Channel NewsAsia UA.NEWS
+
+请按系统规则输出 JSON。

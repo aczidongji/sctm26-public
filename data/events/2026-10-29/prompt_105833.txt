@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-29 10:58（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-27，收盘序列（最近 6 根）：2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72 → 2026-10-26 115.81 → 2026-10-27 113.88；1 日 -1.67%，区间 +4.68%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[63d40f66d8da] (2026-10-29T02:03:56+00:00, gnews_brent, en) SPR Hits the Floor as Crude & Distillates Tighten — Bullish Setup Intact - Anas Alhajji | Substack || SPR Hits the Floor as Crude & Distillates Tighten — Bullish Setup Intact Anas Alhajji | Substack
+[38efc95ad7b1] (2026-10-29T01:43:52+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Gains Ground Amid Rising Risks Of Escalation In The Middle East - FXEmpire
+[e4286e77d618] (2026-10-29T01:38:19+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow.com || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow.com
+[01d9156da34b] (2026-10-29T01:35:13+00:00, gnews_zh, zh) 原油交易提醒：地缘风险溢价与库存下降双重支撑，美原油重返箱体上沿 - 富途牛牛 || 原油交易提醒：地缘风险溢价与库存下降双重支撑，美原油重返箱体上沿 富途牛牛
+[775bd25b96c1] (2026-10-29T01:33:24+00:00, gnews_brent, en) Oil Prices Today: Brent Crude Near $114 As US Weighs Fresh Iran Strikes After Midterms - NDTV Profit
+[6877c172f588] (2026-10-29T01:00:00+00:00, gnews_brent, en) Oil Is Gushing Out of the Gulf. Why Are Prices Still Above $100 a Barrel? - WSJ || Oil Is Gushing Out of the Gulf. Why Are Prices Still Above $100 a Barrel? WSJ
+[8d9bd00aee2d] (2026-10-29T00:34:52+00:00, gnews_supply, en) US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices - EnergyNow.com || US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices EnergyNow.com
+[39cbb6c84e62] (2026-10-29T00:18:00+00:00, gnews_brent, en) US crude gains 3% as Middle East supply fears deepen October 28 - Nation Thailand || US crude gains 3% as Middle East supply fears deepen October 28 Nation Thailand
+[41e4d2335af4] (2026-10-29T00:00:00+00:00, gnews_brent, en) Peace Talks Won't Save Oil Buyers From $100-Plus Oil - Crude Oil Prices Today | OilPrice.com || Peace Talks Won't Save Oil Buyers From $100-Plus Oil Crude Oil Prices Today | OilPrice.com
+[520ac685cd94] (2026-10-28T23:53:30+00:00, gnews_brent, en) U.S. crude climbs 3% on fears of war escalation, oil stockpiles drop for fourth straight week - Seeking Alpha
+[2c5659d2cb8a] (2026-10-28T23:17:04+00:00, gnews_zh, zh) 美国原油库存四周连降，出口激增，馏分油库存降幅超预期 - 富途牛牛 || 美国原油库存四周连降，出口激增，馏分油库存降幅超预期 富途牛牛
+[6fa7e67b804a] (2026-10-28T23:00:00+00:00, gnews_brent, en) Oil Refineries Become Prime Targets as Global Fuel Shortage Worsens - Crude Oil Prices Today | OilPrice.com || Oil Refineries Become Prime Targets as Global Fuel Shortage Worsens Crude Oil Prices Today | OilPrice.com
+[6b79bd801b89] (2026-10-28T22:40:27+00:00, gnews_brent, en) Crude Oil Prices Drop as Saudi, Turkey, Pakistan Diplomacy Raises Peace Hopes - News and Statistics - IndexBox
+[89de7049267a] (2026-10-28T22:30:31+00:00, gnews_supply, en) IEA: Oil, Fuel and Gas Prices to Remain Above Pre-Conflict Levels in 2027 - News and Statistics - IndexBox
+[a4b299c0f08d] (2026-10-28T22:00:00+00:00, gnews_supply, en) Constitutional Review: IEA renews calls for constitutional reforms. - Modern Ghana || Constitutional Review: IEA renews calls for constitutional reforms. Modern Ghana
+[12a024e7953f] (2026-10-28T21:46:49+00:00, gnews_supply, en) IEA to Accelerate Oil Reserve Release, Says 100 Million Barrels Still to Come - EnergyNow.com || IEA to Accelerate Oil Reserve Release, Says 100 Million Barrels Still to Come EnergyNow.com
+[523a9cee0ea9] (2026-10-28T21:44:00+00:00, gnews_brent, en) Canadian Oil Discount Exceeds $30 Amid Gulf Coast Pressures - Hart Energy || Canadian Oil Discount Exceeds $30 Amid Gulf Coast Pressures Hart Energy
+[61dc754a077d] (2026-10-28T21:37:51+00:00, gnews_brent, en) UBS raises Brent forecast to $110 as Middle East supply risks persist - Oil & Gas 360 || UBS raises Brent forecast to $110 as Middle East supply risks persist Oil & Gas 360
+[d97a05f6278c] (2026-10-28T21:04:40+00:00, gnews_brent, en) Oil Holds Decline as Traders Track Result of Israeli Election - Bloomberg || Oil Holds Decline as Traders Track Result of Israeli Election Bloomberg
+[5ca1362b6bd7] (2026-10-28T21:02:17+00:00, gnews_supply, en) Diesel Shortages Could Persist Well into 2027, IEA Says - EnergyNow || Diesel Shortages Could Persist Well into 2027, IEA Says EnergyNow
+[634ee36b2a5c] (2026-10-28T20:52:11+00:00, gnews_brent, en) Houthi attacks and fears of U.S. attacks on Iran sent oil climbing - Oklahoma Energy Today || Houthi attacks and fears of U.S. attacks on Iran sent oil climbing Oklahoma Energy Today
+[7c8bd824c8da] (2026-10-28T20:05:44+00:00, gnews_supply, en) Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says - EnergyNow.com || Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says EnergyNow.com
+[d6f7c1e2eea6] (2026-10-28T19:58:04+00:00, gnews_supply, en) OPEC Further Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow.com || OPEC Further Lowers 2026 Global Oil Demand Growth Forecast EnergyNow.com
+[40340e2438ae] (2026-10-28T19:50:49+00:00, gnews_brent, en) Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions - EnergyNow.com || Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions EnergyNow.com
+[a26b176073d3] (2026-10-28T19:47:55+00:00, gnews_supply, en) How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions - EnergyNow || How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyNow
+[ccd4bf8e45a8] (2026-10-28T19:46:13+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[da05947045b2] (2026-10-28T19:44:40+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[a482b6786261] (2026-10-28T19:38:55+00:00, gnews_brent, en) Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com
+[9299ce1f467e] (2026-10-28T19:38:10+00:00, gnews_supply, en) Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow || Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow
+[b223eade181e] (2026-10-28T19:32:40+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow
+[8a58b598d541] (2026-10-28T19:32:12+00:00, gnews_supply, en) Canada, Japan Top Contributors to IEA Emergency Oil Release - EnergyNow || Canada, Japan Top Contributors to IEA Emergency Oil Release EnergyNow
+[8f336529d7b3] (2026-10-28T19:32:07+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com
+[b0392be56911] (2026-10-28T19:28:16+00:00, gnews_brent, en) Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - Yahoo Finance
+[6f9b4a3a5b15] (2026-10-28T19:27:25+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[f645b38c65cf] (2026-10-28T19:25:39+00:00, gnews_brent, en) Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal - EnergyNow.com || Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal EnergyNow.com
+[1f698b60a879] (2026-10-28T19:21:50+00:00, gnews_brent, en) Chevron CEO Says Depleted Crude Oil Buffers Could Lead to Higher Prices - EnergyNow.com || Chevron CEO Says Depleted Crude Oil Buffers Could Lead to Higher Prices EnergyNow.com
+[3a90e7af3e4f] (2026-10-28T19:17:24+00:00, gnews_supply, en) Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com || Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 EnergyNow.com
+[3a1257469fc6] (2026-10-28T19:05:28+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[56c287f1d374] (2026-10-28T18:36:00+00:00, investing_commodities, en) Copper Targets $679 as Palladium Risks Another Drop Toward $1,000
+[bdd23042da0d] (2026-10-28T17:30:00+00:00, gnews_brent, en) UBS Sees $110 Brent by Year-End as Gulf Flows Stay Below Prewar Levels - Crude Oil Prices Today | OilPrice.com || UBS Sees $110 Brent by Year-End as Gulf Flows Stay Below Prewar Levels Crude Oil Prices Today | OilPrice.com
+[57c19d7f7072] (2026-10-28T17:16:00+00:00, investing_commodities, en) Gold Faces a New Test as Oil and Treasury Yields Pull in Opposite Directions
+[3201900d9f5b] (2026-10-28T17:00:05+00:00, ft_commodities, en) European gas prices jump above €100 on fears of Iran war escalation || Traders are also concerned by forecasts of cold winter at a time when gas storage levels are low
+[80bd81f1dc44] (2026-10-28T16:41:34+00:00, gnews_brent, en) Crude Oil Prices Surge Amid Middle East Tensions; Colgate-Palmolive (CL) Dividend Stability in Focus - GuruFocus
+[e5ebea2d4c22] (2026-10-28T16:39:36+00:00, gnews_brent, en) EIA: US crude oil inventories down 1.9 million bbl - Oil & Gas Journal || EIA: US crude oil inventories down 1.9 million bbl Oil & Gas Journal
+[c3afc70d983c] (2026-10-28T16:20:42+00:00, gnews_supply, en) Ramaco Presents Coal's Critical Minerals Role at IEA CIAB Session - News and Statistics - IndexBox
+[ca4892bb65e5] (2026-10-28T15:57:13+00:00, gnews_brent, en) Barclays Keeps $100 Brent Oil Forecast for 2026 But Risks Skew Higher - EnergyNow.com || Barclays Keeps $100 Brent Oil Forecast for 2026 But Risks Skew Higher EnergyNow.com
+[198db5cdf9d4] (2026-10-28T15:56:25+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[c2accd702799] (2026-10-28T15:42:12+00:00, gnews_brent, en) U.S. crude oil inventories decrease by 1.9 million barrels - Oil & Gas 360 || U.S. crude oil inventories decrease by 1.9 million barrels Oil & Gas 360
+[cbe87003c88b] (2026-10-28T15:35:43+00:00, gnews_supply, en) CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow
+[4dee073b11f6] (2026-10-28T15:22:01+00:00, gnews_brent, en) US crude and distillate inventories fall, gasoline stocks rise, EIA says - Reuters || US crude and distillate inventories fall, gasoline stocks rise, EIA says Reuters
+[23bf077105ae] (2026-10-28T15:11:00+00:00, investing_commodities, en) Gold Faces $3,939 Test as Fed Policy Meets the $47 Billion Iran War Cost
+[5bbddee423e5] (2026-10-28T15:11:00+00:00, gnews_brent, en) U.S. Crude Oil Stockpiles Fall for Fourth Straight Week - WSJ || U.S. Crude Oil Stockpiles Fall for Fourth Straight Week WSJ
+[1f7e5b92ff2a] (2026-10-28T15:00:52+00:00, gnews_brent, en) Energy briefs–fighting impacts world crude oil prices - Oklahoma Energy Today || Energy briefs–fighting impacts world crude oil prices Oklahoma Energy Today
+[5b9090b35a70] (2026-10-28T14:54:27+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[a48ba0cc0268] (2026-10-28T14:50:00+00:00, gnews_brent, en) US EIA Crude Oil Imports Change (Oct/23) -0.796M (Prev. 0.837M) - Newsquawk || US EIA Crude Oil Imports Change (Oct/23) -0.796M (Prev. 0.837M) Newsquawk
+[3982f2fef9fc] (2026-10-28T14:44:00+00:00, gnews_brent, en) US Oil Inventories Fall Again As Prices Rise - Crude Oil Prices Today | OilPrice.com || US Oil Inventories Fall Again As Prices Rise Crude Oil Prices Today | OilPrice.com
+[655b8451dbba] (2026-10-28T14:36:31+00:00, gnews_brent, en) Brent crude oil price on Oct 29, 2026 at 5:00 PM EDT - Robinhood || Brent crude oil price on Oct 29, 2026 at 5:00 PM EDT Robinhood
+[4ec3bbd02074] (2026-10-28T14:00:18+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[ddcfde2071c7] (2026-10-28T13:44:53+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[d17f162c421f] (2026-10-28T13:44:48+00:00, gnews_supply, en) Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis - EnergyNow.com || Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis EnergyNow.com
+
+请按系统规则输出 JSON。

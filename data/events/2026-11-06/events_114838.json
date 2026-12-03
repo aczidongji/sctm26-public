@@ -1,0 +1,173 @@
+{
+ "date": "2026-11-06",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 12,
+ "event_score": -0.09,
+ "run_at_utc": "2026-11-06T03:48:42.882846+00:00",
+ "prompt_sha16": "9eba8c7a985d7395",
+ "raw_sha16": "2ed7a545f9bfa53c",
+ "events": [
+  {
+   "event": "OPEC下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "68e072c072cf",
+    "b7d1a6628d55",
+    "c7019ae9df14"
+   ],
+   "evidence_quote": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "IEA下调2026年供应预测，霍尔木兹海峡重开无望，供应缺口扩大",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "a86b34545a18",
+    "f8d867c9e8ca",
+    "100f1c74ef20",
+    "8da5cd82dd84"
+   ],
+   "evidence_quote": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive"
+  },
+  {
+   "event": "油轮遇袭事件增加，中东原油出口超战前水平",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "860bceb7def3",
+    "f8522eeb35b1",
+    "6d6488db0748"
+   ],
+   "evidence_quote": "Fresh tanker attacks prompt rebound in oil prices"
+  },
+  {
+   "event": "伊朗南帕尔斯气田遭袭，布伦特原油跳涨",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "2d8ffabd2f5a"
+   ],
+   "evidence_quote": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field"
+  },
+  {
+   "event": "乌克兰袭击俄罗斯炼厂，油价反弹",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "b7b7d25f7dbf"
+   ],
+   "evidence_quote": "Crude Oil Prices Rebound as Ukraine Attacks Russian Refineries"
+  },
+  {
+   "event": "市场等待美伊停火协议，油价下跌；摩根士丹利因和平协议下调油价预测",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a8c8ac06df45",
+    "f645b38c65cf",
+    "6ed023ca7674"
+   ],
+   "evidence_quote": "Oil Prices Fall as Market Awaits Possible US-Iran Ceasefire Deal"
+  },
+  {
+   "event": "欧盟与IEA协调G7释放石油库存以平抑能源价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "4629c7d9392b",
+    "06c647b64e31"
+   ],
+   "evidence_quote": "EU coordinates with IEA on G7 oil stock releases to ease energy prices"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，并首次向市场出借4520万桶储备原油",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "3a1257469fc6",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "高油价抑制需求，市场出现供应过剩迹象；JPMorgan称油市正回归过剩",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "7d92b823c928",
+    "b4c6955c5012"
+   ],
+   "evidence_quote": "As high oil prices curb demand, fresh signs of glut appear"
+  },
+  {
+   "event": "美国中期选举结果出炉后油价触及两个月低点",
+   "category": "宏观",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 24,
+   "source_ids": [
+    "6b3bb7b8961c",
+    "edd28e307f7b"
+   ],
+   "evidence_quote": "Oil prices hit two-month low following decisive midterm election results"
+  },
+  {
+   "event": "美国馏分油库存偏紧，原油期货收高",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "7e90e589e786"
+   ],
+   "evidence_quote": "Crude Oil Prices Settle Higher as Distillate Supplies Remain Tight"
+  },
+  {
+   "event": "MARAD批准路易斯安那州10亿美元海上原油出口港",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "13273bef124d",
+    "722c00ff242a"
+   ],
+   "evidence_quote": "MARAD Approves $1 Billion Offshore Crude Oil Export Port Off Louisiana"
+  }
+ ],
+ "dropped": []
+}

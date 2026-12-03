@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-10 10:15（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-09，收盘序列（最近 6 根）：2026-10-02 102.25 → 2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.43；1 日 +0.14%，区间 +2.13%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[ad26a5c0d0e8] (2026-10-10T01:09:52+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Gains Ground As Traders Stay Bullish - FXEmpire
+[ef94135c1434] (2026-10-10T00:45:51+00:00, gnews_brent, en) Trump announces deal for Russian diesel as Zelensky calls it a 'gift to Putin' - BBC || Trump announces deal for Russian diesel as Zelensky calls it a 'gift to Putin' BBC
+[be59ac6f238a] (2026-10-10T00:32:03+00:00, gnews_brent, en) Oil News: Iran Talks Ease Supply Risk as Hurricane Limits Oil Losses - FXEmpire || Oil News: Iran Talks Ease Supply Risk as Hurricane Limits Oil Losses FXEmpire
+[b82cafc510c4] (2026-10-10T00:00:00+00:00, gnews_brent, en) Oil rises as Isaias cuts over 70% of US Gulf output on Oct 9 - Nation Thailand || Oil rises as Isaias cuts over 70% of US Gulf output on Oct 9 Nation Thailand
+[24bc08e7cd4e] (2026-10-09T22:06:22+00:00, ft_commodities, en) Trump agrees deal with Putin for Russia to release diesel || Pact between Washington and Moscow comes just weeks before critical midterm elections in the US
+[00d74bc8b4c6] (2026-10-09T22:05:00+00:00, gnews_brent, en) Crude Oil Futures Rebound as Hurricane Shuts Down Over 70% of U.S. Gulf of Mexico Production - BigGo Finance
+[c70d9d6b5a50] (2026-10-09T21:54:34+00:00, gnews_brent, en) Brent bullish bets dip as rising Mideast flows tempered by ship attacks - Quantum Commodity Intelligence || Brent bullish bets dip as rising Mideast flows tempered by ship attacks Quantum Commodity Intelligence
+[5b9090b35a70] (2026-10-09T21:44:31+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[1ca0d000c879] (2026-10-09T21:43:11+00:00, gnews_brent, en) Fed: Refinery outages pushing up gas prices more than cost of crude - Santa Clarita Valley Signal || Fed: Refinery outages pushing up gas prices more than cost of crude Santa Clarita Valley Signal
+[0cfc92c5cf38] (2026-10-09T21:19:00+00:00, gnews_brent, en) EOG Raises 3Q Tax Estimate Almost 50% as Middle East War Keeps Oil Prices Elevated - Hart Energy
+[94322b6d311a] (2026-10-09T21:14:01+00:00, gnews_brent, en) 3 Canadian Oil Stocks Tied to Higher Crude Prices - Yahoo Finance || 3 Canadian Oil Stocks Tied to Higher Crude Prices Yahoo Finance
+[58a85370ced6] (2026-10-09T21:03:14+00:00, gnews_brent, en) Tanker Market: Türkiye Crude Oil Exports Rebound Strongly - Hellenic Shipping News || Tanker Market: Türkiye Crude Oil Exports Rebound Strongly Hellenic Shipping News
+[45eefa30e907] (2026-10-09T20:32:13+00:00, gnews_brent, en) Oil Advances Amid War and Hurricane Risks - Rigzone || Oil Advances Amid War and Hurricane Risks Rigzone
+[198db5cdf9d4] (2026-10-09T20:08:53+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[b69a73e75961] (2026-10-09T20:00:42+00:00, gnews_brent, en) More steady gains of crude oil inventory at Cushing Hub in Oklahoma - Oklahoma Energy Today || More steady gains of crude oil inventory at Cushing Hub in Oklahoma Oklahoma Energy Today
+[da05947045b2] (2026-10-09T19:59:53+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[111a8965ee31] (2026-10-09T19:58:07+00:00, gnews_supply, en) Oil Touches Pre-War Levels on Rising Middle East Supply - EnergyNow.com || Oil Touches Pre-War Levels on Rising Middle East Supply EnergyNow.com
+[dfa292f7edc3] (2026-10-09T19:58:02+00:00, gnews_brent, en) Hurricane Isaias threatens strained Gulf oil industry - KATU || Hurricane Isaias threatens strained Gulf oil industry KATU
+[e353d6f46b1a] (2026-10-09T19:52:40+00:00, gnews_brent, en) Saudi Aramco reportedly restores full crude oil supply to Europe for November - Investing.com || Saudi Aramco reportedly restores full crude oil supply to Europe for November Investing.com
+[1685e5f3eba8] (2026-10-09T19:52:28+00:00, gnews_supply, en) Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com
+[e4542bd2d007] (2026-10-09T19:46:16+00:00, gnews_supply, en) Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 - EnergyNow.com || Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 EnergyNow.com
+[3a1257469fc6] (2026-10-09T19:42:30+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-09T19:42:23+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[3025286a4d30] (2026-10-09T19:42:04+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[ee564147d329] (2026-10-09T19:39:31+00:00, gnews_supply, en) Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years - EnergyNow.com || Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years EnergyNow.com
+[01e78ed81cbf] (2026-10-09T19:33:00+00:00, gnews_brent, en) Oil Prices Steady After Trump Appears to Rule Out Iran Strikes Before Midterms - WSJ || Oil Prices Steady After Trump Appears to Rule Out Iran Strikes Before Midterms WSJ
+[ddcfde2071c7] (2026-10-09T19:30:41+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[5430a2660964] (2026-10-09T19:29:18+00:00, gnews_brent, en) Oil Drops as Trump Rules Out Iran Strike, Market Floor Persists - Mexico Business News || Oil Drops as Trump Rules Out Iran Strike, Market Floor Persists Mexico Business News
+[57572d2dc5fd] (2026-10-09T19:23:58+00:00, gnews_brent, en) Crude Oil drops on Trump's Russian diesel plan - FXStreet || Crude Oil drops on Trump's Russian diesel plan FXStreet
+[23fc5ab7470c] (2026-10-09T19:22:18+00:00, gnews_supply, en) OPEC+ Likely to Stick With Plan for Quotas, Delegates Say - EnergyNow.com || OPEC+ Likely to Stick With Plan for Quotas, Delegates Say EnergyNow.com
+[210a1a10b7d3] (2026-10-09T18:38:06+00:00, ft_commodities, en) Oil and gas production disrupted as Hurricane Isaias barrels towards Gulf || First major Atlantic storm of the season threatens Florida, Alabama, Georgia and Mississippi
+[e0857fb582f2] (2026-10-09T18:28:00+00:00, investing_commodities, en) US Dollar Strength Is Becoming Gold’s Biggest Near-Term Constraint
+[a86599a12f66] (2026-10-09T18:06:56+00:00, gnews_brent, en) Current price of oil as of October 9, 2026 - Fortune || Current price of oil as of October 9, 2026 Fortune
+[e8c763d58155] (2026-10-09T18:01:09+00:00, gnews_brent, en) Tanker attacks in Strait of Hormuz surge to wartime high as Iran tries to choke off oil exports - CNBC
+[049316cf2cf6] (2026-10-09T17:41:59+00:00, gnews_supply, en) The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell - EnergyNow.com || The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell EnergyNow.com
+[1ca5991252f4] (2026-10-09T17:34:46+00:00, gnews_supply, en) OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell - EnergyNow.com || OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell EnergyNow.com
+[69e619a998bf] (2026-10-09T17:29:29+00:00, ft_commodities, en) Trump pressures Mexico for energy deals in crunch trade talks || Move triggers alarm in Mexico City, where domestic control of sensitive sector is part of modern political identity
+[c8be0909ea68] (2026-10-09T17:28:26+00:00, gnews_supply, en) Global diesel crunch in focus amid Trump’s export ban threat, strategic reserve release - ISI Markets
+[bd93cf87a206] (2026-10-09T17:25:09+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say EnergyNow.com
+[b3d993dbab4f] (2026-10-09T17:23:43+00:00, gnews_supply, en) Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks - EnergyNow.com || Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks EnergyNow.com
+[9c5c862d6e22] (2026-10-09T17:00:00-05:00, oilprice_main, en) Why Record Crude Output Can’t Solve America’s Diesel Crisis || The United States is producing more crude oil than ever. According to the Energy Information Administration, U.S. crude production is on track to average a record 13.8 million barrels per day in 2026, surpassing the previous record set last
+[f2021605f1a0] (2026-10-09T16:38:00+00:00, investing_commodities, en) The Energy Report: Diesel Tightness Deepens
+[93662550dd27] (2026-10-09T16:30:37+00:00, gnews_brent, en) Oil Prices Fall as Trump Vows to Not Attack Iran Before Midterms - Marine Link || Oil Prices Fall as Trump Vows to Not Attack Iran Before Midterms Marine Link
+[76e7d6560faa] (2026-10-09T16:30:00-05:00, oilprice_main, en) Russia, Germany Add Diesel Supply as Fuel Market Scrambles for Barrels || Russia and Germany are putting more diesel into a global market that has spent months looking for barrels almost anywhere it can find them. President Donald Trump said Friday that Russian President Vladimir Putin had agreed to immediately s
+[94e0f7ae068a] (2026-10-09T16:22:00+00:00, gnews_supply, en) Europe’s ‘New’ Emergency Oil Is Just Barrels It Promised Back In March - The Daily Caller || Europe’s ‘New’ Emergency Oil Is Just Barrels It Promised Back In March The Daily Caller
+[2cc129a25ab6] (2026-10-09T16:03:32+00:00, gnews_brent, en) How the oil industry is preparing for Hurricane Isaias - NPR || How the oil industry is preparing for Hurricane Isaias NPR
+[cbe87003c88b] (2026-10-09T15:39:27+00:00, gnews_supply, en) CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow
+[c49af46d4483] (2026-10-09T15:32:17+00:00, gnews_supply, en) Germany to release up to 15 million barrels of oil under G7 plan - Reuters || Germany to release up to 15 million barrels of oil under G7 plan Reuters
+[3a9f3338e1fa] (2026-10-09T15:30:00-05:00, oilprice_main, en) Hurricane Isaias Shuts In 71% of U.S. Gulf Oil Production || Hurricane Isaias has now knocked nearly 1.46 million barrels per day of U.S. Gulf oil production offline, extending a rapid shutdown that began with just 185,120 bpd three days ago. The Marine Minerals Administration said Friday that operat
+[0dd2cef80121] (2026-10-09T15:10:55+00:00, ft_commodities, en) Iran attacks tankers beyond Strait of Hormuz || Escalation comes as Tehran tries to maintain leverage over strait crucial for global energy supplies
+[fd9e23dd3c12] (2026-10-09T15:05:11+00:00, gnews_brent, en) Aramco to Supply Full Oil Volumes to Europe Customers Next Month - Bloomberg.com || Aramco to Supply Full Oil Volumes to Europe Customers Next Month Bloomberg.com
+[a4966cb6d8fb] (2026-10-09T15:04:00+00:00, gnews_brent, en) USA Crude Oil Stocks Drop Over 3MM Barrels Week on Week - Rigzone || USA Crude Oil Stocks Drop Over 3MM Barrels Week on Week Rigzone
+[88f9e7312c0a] (2026-10-09T15:00:00-05:00, oilprice_main, en) 5 Stocks Cashing In as $100 Oil Pushes Drivers Toward Electric || Gasoline topped $4.40 a gallon in the U.S. in September, and Brent has sat above $100 a barrel since early September, up from around $60 before the Iran war started. Drivers have responded about how you'd expect. New hybrid sales in the U.S
+[003a792ae14a] (2026-10-09T14:57:00+00:00, investing_commodities, en) Gold Struggles as Inflation Risks and Iran Uncertainty Drain Momentum
+[90f57220f8fd] (2026-10-09T14:01:27+00:00, gnews_brent, en) Stocks Push Higher as Crude Oil Prices Ease - Yahoo Finance || Stocks Push Higher as Crude Oil Prices Ease Yahoo Finance
+[2f0ea5079cea] (2026-10-09T14:00:17+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[094a5e99ba71] (2026-10-09T13:48:00+00:00, investing_commodities, en) Oil’s Futures Market May Be Underpricing the Middle East Supply Shock
+[1fd273eabebe] (2026-10-09T13:43:00+00:00, gnews_brent, en) Oil Futures Return Some Gains As U.S. Strike Concerns Wane - WSJ || Oil Futures Return Some Gains As U.S. Strike Concerns Wane WSJ
+[f9c8a5baf9f4] (2026-10-09T13:34:10+00:00, gnews_brent, en) Crude Oil Price Forecast – Hurricane Threatens U.S. Production - FXEmpire || Crude Oil Price Forecast – Hurricane Threatens U.S. Production FXEmpire
+[3bcd42025d97] (2026-10-09T13:28:00+00:00, gnews_zh, zh) 高盛：原油风险溢价升至22美元 创历史月度第二高 - 新浪财经 || 高盛：原油风险溢价升至22美元 创历史月度第二高 新浪财经
+
+请按系统规则输出 JSON。

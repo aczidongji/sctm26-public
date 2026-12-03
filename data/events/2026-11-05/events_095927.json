@@ -1,0 +1,192 @@
+{
+ "date": "2026-11-05",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 12,
+ "event_score": -0.5525,
+ "run_at_utc": "2026-11-05T01:59:33.809880+00:00",
+ "prompt_sha16": "4e5ffeb585870bfc",
+ "raw_sha16": "40c9a971a0ca916d",
+ "events": [
+  {
+   "event": "美国中期选举民主党大胜，市场押注美伊战争结束，油价暴跌约9%",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.9,
+   "confidence": 0.85,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b5e7a71dd8f3",
+    "bbb494449cb5",
+    "f2ff8d23420d",
+    "2463333c5dda",
+    "7877a0d6fd20",
+    "873d66791bd4",
+    "a06eab15f23b",
+    "9d9acdcb4fa2",
+    "3c7ede80dec2",
+    "8da90f35e58f",
+    "d69267950216",
+    "3cfb0553d171",
+    "2bc4eac53b2c",
+    "86b414c4846d",
+    "1f12e87b7131",
+    "60ab2ad507a2",
+    "7dd786a82db9",
+    "024e24c71075",
+    "3a5f0ad8567f",
+    "2261c59ee2a1",
+    "2a2a31c6fe0f",
+    "62e94bdbad3b",
+    "e26ad7c9d8eb"
+   ],
+   "evidence_quote": "Oil slumps after midterm election rebuke to Trump raises bets on Iran war exit"
+  },
+  {
+   "event": "OPEC及盟友维持产量不变，海湾航运仍受威胁",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0e7afeb67f97"
+   ],
+   "evidence_quote": "OPEC, Allies Keep Output Steady While Gulf Shipping Remains Under Threat"
+  },
+  {
+   "event": "美国商业原油库存连降五周，减少90万桶，柴油库存创2003年以来新低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.35,
+   "confidence": 0.75,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3f9c0e18e315",
+    "2824b1da5e31",
+    "c65f237d3cf7",
+    "99e1582d01b3",
+    "0d56741a1b29"
+   ],
+   "evidence_quote": "U.S. Crude Oil Stockpiles Post Fifth Straight Weekly Drop"
+  },
+  {
+   "event": "美国能源部首批放贷4520万桶战略储备原油，并出借约三分之一取暖油储备以平抑价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3a1257469fc6",
+    "97568f93530f",
+    "7cd4943dbc5d"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "IEA称沙特原油供应因胡塞袭击降至三十余年低点，霍尔木兹若数周内不开将危及全球能源安全",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "5884e05fffc6",
+    "8f336529d7b3"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says"
+  },
+  {
+   "event": "IEA署长称未讨论第二轮战略储备释放",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "3025286a4d30"
+   ],
+   "evidence_quote": "Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "摩根士丹利在美伊和平协议后下调油价预测；花旗上调2026布伦特预测并称霍尔木兹中断持续可见150美元",
+   "category": "其他",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f645b38c65cf",
+    "e9d18ad5616b",
+    "40340e2438ae"
+   ],
+   "evidence_quote": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal"
+  },
+  {
+   "event": "JPMorgan预计全球油市重回过剩",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "e9a9a1ff66f8"
+   ],
+   "evidence_quote": "JPMorgan sees global oil market return to surplus"
+  },
+  {
+   "event": "阿联酋退出OPEC，IEA称其明年产量将超500万桶/日，分析指OPEC影响力受损、或引发价格战",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "fda167ca1b7a",
+    "7a6c65941b52"
+   ],
+   "evidence_quote": "UAE Exit Strips OPEC of Clout, Risks Bitter Price War"
+  },
+  {
+   "event": "IEA称伊朗战争致2026年全球LNG供应同比降3%、创年度最大降幅",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "83682a065fa3",
+    "0f553a95be2b",
+    "8da5cd82dd84"
+   ],
+   "evidence_quote": "Iran War Threatens Record Annual Drop in Global LNG Supply"
+  },
+  {
+   "event": "IEA、IEF与OPEC就海上能源运输召开紧急峰会",
+   "category": "地缘",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "074277657354"
+   ],
+   "evidence_quote": "IEA, IEF, and OPEC Call Emergency Summit on Maritime Energy Transportation"
+  },
+  {
+   "event": "特朗普与俄罗斯柴油协议受挫，两艘油轮改道，美国燃料供应处20年低点",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3be4ca8bd890"
+   ],
+   "evidence_quote": "Trump diesel deal with Russia falters as US fuel supplies hit 20-year low"
+  }
+ ],
+ "dropped": []
+}

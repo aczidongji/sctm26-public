@@ -1,0 +1,71 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-26 11:55（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 49 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-23，收盘序列（最近 6 根）：2026-10-16 109.86 → 2026-10-19 109.55 → 2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72；1 日 +3.14%，区间 +6.24%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[6b10771f6db5] (2026-10-26T03:25:28+00:00, gnews_supply, en) Europe's gas reserves are below historical average, it's too dependent on Russia, and it's moving away from nuclear power too soon? - Vietnam.vn
+[4e7465fc081c] (2026-10-26T02:49:00+00:00, gnews_supply, en) IEA's Birol does not expect energy markets to return to pre-war levels in 2027 - Reuters || IEA's Birol does not expect energy markets to return to pre-war levels in 2027 Reuters
+[f12b35920cf9] (2026-10-26T00:58:29+00:00, gnews_supply, en) Americans Are Stockpiling Canadian Maple Syrup. Quebec's 218,000-Barrel Reserve Is Only Part of the Problem - Inc.com
+[3f98dd1f56fa] (2026-10-25T22:52:18+00:00, gnews_supply, en) Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com || Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com
+[46931dfaa4b1] (2026-10-25T22:48:41+00:00, gnews_supply, en) Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com || Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
+[dd90e6a7a6f3] (2026-10-25T22:35:00+00:00, gnews_supply, en) IEA’s Chief Says Cutting Oil Reliance Drives EV Growth in Europe, Brazil - Electric Vehicles || IEA’s Chief Says Cutting Oil Reliance Drives EV Growth in Europe, Brazil Electric Vehicles
+[d014d7732990] (2026-10-25T22:10:56+00:00, gnews_supply, en) Power supply chains face a new test - The Express Tribune || Power supply chains face a new test The Express Tribune
+[ade5306881bd] (2026-10-25T21:08:46+00:00, gnews_supply, en) Shafaq News..Iraq adds three landmarks to ALECSO heritage list - شفق نيوز || Shafaq News..Iraq adds three landmarks to ALECSO heritage list شفق نيوز
+[0de55e63e9ce] (2026-10-25T19:50:10+00:00, gnews_supply, en) Shafaq News..Iraq arrests bribery suspect, Martyrs Foundation denies affiliation - شفق نيوز
+[c648bea597dd] (2026-10-25T19:00:00-05:00, oilprice_main, en) The Pentagon's Rare Earth Deadline Is Almost Here. Is Anyone Ready? || For years, the rare earth industry has been talking about January 1, 2027 as the date that changes everything. That date is now less than 75 days away. On January 1, new Pentagon procurement rules take effect that will restrict the use of C
+[a62d04f22394] (2026-10-25T18:00:00-05:00, oilprice_main, en) Asia Is Building the World’s Next $15 Trillion Energy Market || The global energy transition is increasingly becoming an Asian story, and Asia is unlikely to follow the path envisioned in Washington or Brussels. The region’s governments will have enormous influence over the future of coal, oil, natural 
+[9a6c4b3a30ef] (2026-10-25T18:00:00-05:00, oilprice_main, en) Oil Prices Rise Despite Middle East Export Recovery || Reports about recovering oil flows in the Persian Gulf and the Red Sea have dominated headlines over the past couple of weeks. Yet oil prices have only moved higher, suggesting barrel numbers alone are not enough to convince the world every
+[9299ce1f467e] (2026-10-25T16:42:49+00:00, gnews_supply, en) Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow || Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow
+[7f215fc55f8f] (2026-10-25T16:38:37+00:00, gnews_supply, en) Saudi Arabia Crude Exports Fall to Three Month Low in December - EnergyNow.com || Saudi Arabia Crude Exports Fall to Three Month Low in December EnergyNow.com
+[ddcfde2071c7] (2026-10-25T16:31:49+00:00, gnews_supply, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[5fc4971d5083] (2026-10-25T16:21:03+00:00, gnews_supply, en) US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates - EnergyNow.com || US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates EnergyNow.com
+[91c7b80fc0a1] (2026-10-25T16:15:59+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow
+[e3f59d553e79] (2026-10-25T16:13:27+00:00, gnews_supply, en) Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says - EnergyNow || Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says EnergyNow
+[3a1257469fc6] (2026-10-25T16:12:40+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-25T16:11:02+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[686b7b3893d8] (2026-10-25T16:05:06+00:00, gnews_supply, en) Record Oil Draw From US Emergency Reserve Drives Total Volumes to Two-Year Low - EnergyNow.com || Record Oil Draw From US Emergency Reserve Drives Total Volumes to Two-Year Low EnergyNow.com
+[8bf625dbab15] (2026-10-25T16:04:22+00:00, gnews_supply, en) STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow || STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October EnergyNow
+[6f9b4a3a5b15] (2026-10-25T15:59:55+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[420d657692fe] (2026-10-25T14:28:21+00:00, gnews_supply, en) US Authorizes Release of 400,000 Barrels of Oil from Strategic Reserve - صحيفة مال || US Authorizes Release of 400,000 Barrels of Oil from Strategic Reserve صحيفة مال
+[4e9c1e8a1d6e] (2026-10-25T13:33:26+00:00, gnews_supply, en) IEA Research and Policy Grant for Early Career Researchers 2026 - Global South Opportunities || IEA Research and Policy Grant for Early Career Researchers 2026 Global South Opportunities
+[d3a42a83ec47] (2026-10-25T13:30:18+00:00, gnews_supply, en) Shafaq News..Najaf protesters mark anniversary of Iraq's 2019 uprising - شفق نيوز || Shafaq News..Najaf protesters mark anniversary of Iraq's 2019 uprising شفق نيوز
+[7e8cbcd563a5] (2026-10-25T12:36:15+00:00, gnews_supply, en) Nigeria Faces Revenue Risk As OPEC Cuts 2026 Oil Demand Growth 5th Time - LEADERSHIP Newspapers || Nigeria Faces Revenue Risk As OPEC Cuts 2026 Oil Demand Growth 5th Time LEADERSHIP Newspapers
+[395d89c12f36] (2026-10-25T12:30:27+00:00, gnews_supply, en) Shafaq News..Iraq sells 10M oil barrels at discounted prices - شفق نيوز || Shafaq News..Iraq sells 10M oil barrels at discounted prices شفق نيوز
+[13ac346b0809] (2026-10-25T12:12:12+00:00, gnews_zh, zh) 阿联酋原油供应反弹至历史高位，但天然气与燃料库存修复滞后 - 虎嗅网 || 阿联酋原油供应反弹至历史高位，但天然气与燃料库存修复滞后 虎嗅网
+[6d8d3fe3cd27] (2026-10-25T12:00:00-05:00, oilprice_main, en) World Is on Track for Up to 2.8 Degrees of Warming Despite Clean Energy Boom || The United Nations says that it is now an inevitability that the world will fail to meet the legally binding goals set forth by the Paris climate accord as a result of “decades of insufficient climate action”. The Paris Agreement, ratified 
+[49137285612e] (2026-10-25T10:41:00+00:00, gnews_supply, en) IEA chief stresses 35% electricity pledge as important goal of COP31 | Daily Sabah - Daily Sabah
+[da05947045b2] (2026-10-25T10:07:20+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[3cf9f655ef5a] (2026-10-25T10:00:00-05:00, oilprice_main, en) COP31 Host Urges NATO Nations to Spend More on Climate Than Defense || The host of the United Nations’ COP31 climate summit, Turkey, is encouraging wealthy countries participating in the conference to spend more on climate support than on defence. This follows Turkey’s announcement in September that it plans t
+[8d9bd00aee2d] (2026-10-25T08:55:12+00:00, gnews_supply, en) US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices - EnergyNow.com || US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices EnergyNow.com
+[4bcab7ff51e3] (2026-10-25T08:24:37+00:00, gnews_supply, en) Nigeria Meets OPEC Quota For 5th Straight Month, Hits 102% In September - LEADERSHIP Newspapers || Nigeria Meets OPEC Quota For 5th Straight Month, Hits 102% In September LEADERSHIP Newspapers
+[815277dbc132] (2026-10-25T08:15:41+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow.com || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow.com
+[5884e05fffc6] (2026-10-25T08:07:13+00:00, gnews_supply, en) Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says - EnergyNow.com
+[b94ce400e7c5] (2026-10-25T08:02:52+00:00, gnews_supply, en) Home heating oil reserves are being tapped. Some of it comes from Connecticut - CTPost || Home heating oil reserves are being tapped. Some of it comes from Connecticut CTPost
+[4a874f32b638] (2026-10-25T06:31:19+00:00, gnews_supply, en) Shafaq News..Saladin official faces arrest warrant over fuel funds - شفق نيوز || Shafaq News..Saladin official faces arrest warrant over fuel funds شفق نيوز
+[239aca7f8718] (2026-10-25T05:00:10+00:00, ft_commodities, en) Mercuria challenging the ‘Dow Jones of shipping’ in court after Hormuz losses || Case will test the Baltic Exchange’s decision to keep publishing price estimates for shipping oil through the Strait of Hormuz during the war
+[fe34e2096207] (2026-10-25T05:00:02+00:00, ft_commodities, en) Black Sea is now the world’s deadliest shipping route || Fatalities of commercial sailors caught in battle between Russia and Ukraine are outstripping deaths in the Gulf
+[c7019ae9df14] (2026-10-25T04:38:06+00:00, gnews_supply, en) OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War - EnergyNow || OPEC Lowers Second-Quarter Global Oil Demand Forecast on Iran War EnergyNow
+[940a5305e312] (2026-10-25T04:35:04+00:00, gnews_supply, en) Trump and Iran Signal No Quick End to War as Oil Tankers Burn in Iraqi Waters - EnergyNow || Trump and Iran Signal No Quick End to War as Oil Tankers Burn in Iraqi Waters EnergyNow
+[f45a1bbce70b] (2026-10-25T04:30:45+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow
+[8c58a76de46a] (2026-10-25T04:29:39+00:00, gnews_supply, en) Venezuela’s Oil Exports Surpassed 1 Million Bpd for the First in 6 months, Shipping Data Shows - EnergyNow
+[059d6c5fce0e] (2026-10-25T04:19:37+00:00, gnews_supply, en) IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow || IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow
+[21b7a2af885f] (2026-10-24T18:00:00-05:00, oilprice_main, en) Record Tanker Rates Cripple U.S. Crude Oil Flows to Asia || The Iran war has made oil tanker voyages so inefficient that vessel availability has crumbled and freight costs have soared to record-highs, all but erasing the incentive for shipping crude oil from the U.S. Gulf Coast to Asia. The cost of 
+[da13228a47a8] (2026-10-24T16:00:00-05:00, oilprice_main, en) Fuel Oil Becomes Asia’s Next Cost Shock || Singapore’s shipping-fuel market is adding another layer of cost to Asian trade. Disrupted supplies from the Middle East and Russia, resilient bunker demand and prohibitive freight rates have pushed high-sulphur fuel oil above the price of 
+[7ca0cb4dd759] (2026-10-24T14:00:00-05:00, oilprice_main, en) Syria's Energy Comeback Could Reshape Middle East Oil and Gas || Syria is undergoing countrywide reconstruction after more than a decade of conflict, which caused extensive infrastructure damage and led to millions of people being displaced. As Syrians rebuild their lives, the government has big plans fo
+
+请按系统规则输出 JSON。

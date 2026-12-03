@@ -1,0 +1,177 @@
+{
+ "n": 498,
+ "window": "UTC 00–03（与 asian_check.py 的 int(hour)<4 逐字相同）",
+ "bars_per_day": {
+  "3": 4,
+  "4": 479,
+  "5": 1,
+  "6": 3,
+  "7": 5,
+  "8": 2,
+  "9": 1,
+  "10": 1,
+  "11": 1,
+  "14": 1
+ },
+ "kappa": {
+  "ku": 1.0,
+  "kd": 0.4
+ },
+ "date_range": [
+  "2024-10-14",
+  "2026-11-02"
+ ],
+ "candidates": {
+  "last": {
+   "mae": 1.4736024203013223,
+   "delta_vs_last": 0.0,
+   "perm_p": 1.0,
+   "sign_better": 0,
+   "sign_worse": 0,
+   "sign_tie": 498,
+   "sign_p": 1.0,
+   "first_half_delta": 0.0,
+   "second_half_delta": 0.0,
+   "same_sign": true,
+   "sigma_a": 0.022334377824911496,
+   "sigma_vs_last": null,
+   "err_ok": false
+  },
+  "mean": {
+   "mae": 1.4735340776096124,
+   "delta_vs_last": -6.834269170985507e-05,
+   "perm_p": 0.5063246837658117,
+   "sign_better": 227,
+   "sign_worse": 265,
+   "sign_tie": 6,
+   "sign_p": 0.095198096756141,
+   "first_half_delta": -0.0019437751004012997,
+   "second_half_delta": 0.0018070897169813434,
+   "same_sign": false,
+   "sigma_a": 0.021306566836339216,
+   "sigma_vs_last": 0.9539807646924522,
+   "err_ok": false,
+   "ci95": [
+    -0.019301351523066976,
+    0.019347217182118626
+   ]
+  },
+  "last3": {
+   "mae": 1.466149942952147,
+   "delta_vs_last": -0.007452477349175313,
+   "perm_p": 0.8840057997100145,
+   "sign_better": 254,
+   "sign_worse": 241,
+   "sign_tie": 3,
+   "sign_p": 0.5896831559510224,
+   "first_half_delta": -0.00364390896921029,
+   "second_half_delta": -0.01126104572914024,
+   "same_sign": true,
+   "sigma_a": 0.021922904274045005,
+   "sigma_vs_last": 0.9815766727825506,
+   "err_ok": true,
+   "ci95": [
+    -0.019915667920706866,
+    0.004779108295160112
+   ]
+  },
+  "last2": {
+   "mae": 1.4715984055239515,
+   "delta_vs_last": -0.0020040147773707773,
+   "perm_p": 0.6884155792210389,
+   "sign_better": 252,
+   "sign_worse": 237,
+   "sign_tie": 9,
+   "sign_p": 0.5267095361678942,
+   "first_half_delta": -0.0005863453815257366,
+   "second_half_delta": -0.0034216841732157537,
+   "same_sign": true,
+   "sigma_a": 0.02212817344668633,
+   "sigma_vs_last": 0.9907673999319934,
+   "err_ok": true,
+   "ci95": [
+    -0.009943779206179846,
+    0.006004018821870365
+   ]
+  },
+  "med3": {
+   "mae": 1.465947800479261,
+   "delta_vs_last": -0.0076546198220612816,
+   "perm_p": 0.8844057797110144,
+   "sign_better": 177,
+   "sign_worse": 165,
+   "sign_tie": 156,
+   "sign_p": 0.5520322544378873,
+   "first_half_delta": -0.0042329317269072676,
+   "second_half_delta": -0.011076307917215191,
+   "same_sign": true,
+   "sigma_a": 0.021975444310790286,
+   "sigma_vs_last": 0.98392910172224,
+   "err_ok": true,
+   "ci95": [
+    -0.020554213680895286,
+    0.004160640609312503
+   ]
+  },
+  "vwap": {
+   "mae": 1.4735340776096124,
+   "delta_vs_last": -6.834269170985507e-05,
+   "perm_p": 0.5063246837658117,
+   "sign_better": 227,
+   "sign_worse": 265,
+   "sign_tie": 6,
+   "sign_p": 0.095198096756141,
+   "first_half_delta": -0.0019437751004012997,
+   "second_half_delta": 0.0018070897169813434,
+   "same_sign": false,
+   "sigma_a": 0.021306566836339216,
+   "sigma_vs_last": 0.9539807646924522,
+   "err_ok": false,
+   "ci95": [
+    -0.020339260180836916,
+    0.020152954870483887
+   ]
+  }
+ },
+ "winners": [
+  "last3",
+  "last2",
+  "med3"
+ ],
+ "effect": {
+  "sigma_a_last_pct": 2.2334377824911495,
+  "endpoint_wander_mean_pp": 0.16703353002825025,
+  "endpoint_wander_p90_pp": 0.3909419488087207,
+  "endpoint_wander_max_pp": 2.435327405012122,
+  "endpoint_wander_usd_per_day": 0.09109458483676094,
+  "mean_anchor": 78.15044176706827
+ },
+ "ci95": {
+  "mean": {
+   "lo": -0.019301351523066976,
+   "hi": 0.019347217182118626,
+   "significant": false
+  },
+  "last3": {
+   "lo": -0.019915667920706866,
+   "hi": 0.004779108295160112,
+   "significant": false
+  },
+  "last2": {
+   "lo": -0.009943779206179846,
+   "hi": 0.006004018821870365,
+   "significant": false
+  },
+  "med3": {
+   "lo": -0.020554213680895286,
+   "hi": 0.004160640609312503,
+   "significant": false
+  },
+  "vwap": {
+   "lo": -0.020339260180836916,
+   "hi": 0.020152954870483887,
+   "significant": false
+  }
+ },
+ "n_significant": 0
+}

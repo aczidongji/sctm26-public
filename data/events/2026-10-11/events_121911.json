@@ -1,0 +1,326 @@
+{
+ "date": "2026-10-11",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 25,
+ "event_score": 0.075,
+ "run_at_utc": "2026-10-11T04:19:18.164722+00:00",
+ "prompt_sha16": "ab416e255a85fce8",
+ "raw_sha16": "6d33bfe22ac7a64c",
+ "events": [
+  {
+   "event": "美国因飓风Isaias开放战略石油储备并允许企业借油，首批借出4520万桶",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "40b68c1b60d9",
+    "bdc1293795a1",
+    "24b95b5147e8",
+    "e30a22f629f7",
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil"
+  },
+  {
+   "event": "飓风Isaias造成至少两人死亡、逾80万户断电，扰乱美国油气生产",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "210a1a10b7d3",
+    "3ed0fc93ca30"
+   ],
+   "evidence_quote": "disrupts US oil and gas production"
+  },
+  {
+   "event": "IEA与G7宣布再释放1亿桶柴油、汽油和原油，德国将释放最多1500万桶",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.75,
+   "horizon_hours": 72,
+   "source_ids": [
+    "1b588da5edd0",
+    "87f89a649269",
+    "8a58b598d541"
+   ],
+   "evidence_quote": "release another 100 million barrels of diesel, gasoline, and crude oil"
+  },
+  {
+   "event": "IEA署长Birol称不讨论第二轮战略储备释放，但下周将决定柴油库存释放细节",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3025286a4d30",
+    "dae8bcf19c31"
+   ],
+   "evidence_quote": "Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "沙特大幅下调对亚洲原油售价，出口恢复",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "7f57b0c8d5ed"
+   ],
+   "evidence_quote": "Saudi Arabia Slashes Crude Prices for Asia as Exports Recover"
+  },
+  {
+   "event": "中东供应流恢复迹象叠加G7释储，油价下跌",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 48,
+   "source_ids": [
+    "4641a8beeb4f",
+    "0a5ba26e95ab"
+   ],
+   "evidence_quote": "Oil Falls on Signs of Recovering Middle Eastern Flows, G-7 Stock Release"
+  },
+  {
+   "event": "IEA署长警告若霍尔木兹海峡数周内不开放，全球能源安全面临风险",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "e813cfca7587"
+   ],
+   "evidence_quote": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks"
+  },
+  {
+   "event": "伊拉克空域民航交通一度暂停",
+   "category": "地缘",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "98b8ac9f5477"
+   ],
+   "evidence_quote": "Civilian air traffic temporarily halted in Iraqi airspace"
+  },
+  {
+   "event": "美国财长Bessent提出切断伊朗剩余经济命脉的计划",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "fd9c4e562e96"
+   ],
+   "evidence_quote": "Bessent outlines US plan to cut off Iran's remaining economic lifelines"
+  },
+  {
+   "event": "Kpler称伊朗石油命脉可能在12月中旬前枯竭",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 168,
+   "source_ids": [
+    "14b5074cc8ac"
+   ],
+   "evidence_quote": "Iran’s oil lifeline could run dry by mid-December"
+  },
+  {
+   "event": "特朗普称中期选举前不会攻击伊朗",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "28e4cbaf36d7"
+   ],
+   "evidence_quote": "Trump Says He Won't Attack Iran Before Midterm Elections"
+  },
+  {
+   "event": "特朗普宣布达成俄罗斯柴油协议，泽连斯基称其为给普京的礼物",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "ef94135c1434"
+   ],
+   "evidence_quote": "Trump announces deal for Russian diesel"
+  },
+  {
+   "event": "乌克兰第二次袭击俄罗斯萨马拉石油调和枢纽",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.65,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c9ecec6f1455"
+   ],
+   "evidence_quote": "Ukraine Strikes Samara Oil Blending Hub for Second Time"
+  },
+  {
+   "event": "油轮运费飙升至纪录高位，超大型油轮费率超100万美元/日",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d40a938774ab",
+    "43e83c1dd4e6"
+   ],
+   "evidence_quote": "Tanker Rates Soar to Record as Oil Crisis Becomes Shipping Crisis"
+  },
+  {
+   "event": "OPEC+消息人士称可能自9月起再次上调产量目标",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "bd93cf87a206"
+   ],
+   "evidence_quote": "OPEC+ Likely to Again Raise Oil Output Targets From September"
+  },
+  {
+   "event": "OPEC就沙特呼吁征询成员国意见，尚未作出决定",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "1400f10e1bb5"
+   ],
+   "evidence_quote": "OPEC Consults Members on Saudi Call, No Decision Yet"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 168,
+   "source_ids": [
+    "e4542bd2d007",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983"
+  },
+  {
+   "event": "全球石油库存耗尽，下一轮价格飙升可能冲击经济",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "1685e5f3eba8"
+   ],
+   "evidence_quote": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies"
+  },
+  {
+   "event": "IEA署长Birol称战后油气恢复可能需要两年",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "5501b446c716"
+   ],
+   "evidence_quote": "Oil, Gas Recovery May Take Two Years After War"
+  },
+  {
+   "event": "美国能源部长Wright称油价尚未涨到引发需求破坏的程度",
+   "category": "需求",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a9b1181f1615"
+   ],
+   "evidence_quote": "Oil Prices Have Not Climbed Enough to Cause Demand Destruction"
+  },
+  {
+   "event": "柴油危机成为焦点，炼油环节是油市冲击的更大问题",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "ad60514abbc1",
+    "26ebb727b000"
+   ],
+   "evidence_quote": "Who will the diesel crisis hit first?"
+  },
+  {
+   "event": "Rystad预计委内瑞拉2028年原油产量达160万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "9a371e18634c"
+   ],
+   "evidence_quote": "Rystad Energy projects Venezuela crude output at 1.6 million bpd by 2028"
+  },
+  {
+   "event": "伊拉克计划六年内将石油产量提升至800-1000万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "84d30c86450a"
+   ],
+   "evidence_quote": "Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years"
+  },
+  {
+   "event": "阿联酋石油负责人称退出OPEC使其能加快投资",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "487bb14489ac"
+   ],
+   "evidence_quote": "UAE Oil Head Says OPEC Exit Gives Ability to Speed Up Investment"
+  },
+  {
+   "event": "印度提出俄乌和平方案，涉及粮食与原油",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.4,
+   "horizon_hours": 72,
+   "source_ids": [
+    "be5059815b09"
+   ],
+   "evidence_quote": "Behind India’s Russia-Ukraine peace proposal: Grain, crude oil"
+  }
+ ],
+ "dropped": []
+}

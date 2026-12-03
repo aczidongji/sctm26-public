@@ -1,0 +1,146 @@
+{
+ "date": "2026-10-15",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 10,
+ "event_score": 1.165,
+ "run_at_utc": "2026-10-15T00:23:19.991523+00:00",
+ "prompt_sha16": "48ba15acf750a903",
+ "raw_sha16": "d28620589d9aa074",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特阿美总部，中东地缘冲突升级",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "01f69627c6c4",
+    "33f2c23256d8",
+    "0dfacbb8c304",
+    "af504b6dc166"
+   ],
+   "evidence_quote": "Houthis attack Saudi Aramco headquarters"
+  },
+  {
+   "event": "伊朗在霍尔木兹海峡加大对商船袭击，一艘集装箱船沉没",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.75,
+   "horizon_hours": 24,
+   "source_ids": [
+    "a5a892a9c1a0",
+    "ca90e3d2610b",
+    "95aa1b21d462",
+    "59639224ee22"
+   ],
+   "evidence_quote": "Ship Sinks in Strait of Hormuz as Iran Escalates Maritime Attacks"
+  },
+  {
+   "event": "API数据显示美国原油库存上周减少1110万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.8,
+   "horizon_hours": 48,
+   "source_ids": [
+    "384bb68b38d6",
+    "5ab34bcc9027",
+    "a07e85042201"
+   ],
+   "evidence_quote": "U.S. crude stockpiles fell 11.1M barrels last week, API says"
+  },
+  {
+   "event": "IEA下调2026年石油需求预测，但警告柴油短缺可能持续至2027年",
+   "category": "需求",
+   "direction": 0,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d1917e904680",
+    "0caede5eadcf",
+    "fe435ff620fd",
+    "c3e7c6fa34c6"
+   ],
+   "evidence_quote": "IEA Cuts 2026 Oil Demand Forecast, With Partial Recovery Seen Next Year"
+  },
+  {
+   "event": "IEA称阿联酋9月石油产量升至创纪录的530万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "dc9db67ada9a",
+    "158edb3a49df"
+   ],
+   "evidence_quote": "UAE Oil Production Reaches Record 5.3 Million BPD, IEA Says"
+  },
+  {
+   "event": "消息称OPEC+可能自9月起再次上调产量目标",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "bd93cf87a206"
+   ],
+   "evidence_quote": "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say"
+  },
+  {
+   "event": "美国考虑放松对影子船队船只的制裁以降低运费",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3167e6726a96"
+   ],
+   "evidence_quote": "US considers easing sanctions on shadow fleet vessels to cut freight rates"
+  },
+  {
+   "event": "IEA署长比罗尔称未讨论第二轮战略石油储备释放",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "3025286a4d30"
+   ],
+   "evidence_quote": "IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "OPEC与非OPEC部长称能源运输与保险成本飙升",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "290bf7258c02"
+   ],
+   "evidence_quote": "Shipping, Insurance Costs for Energy Flows Surge, OPEC, non-OPEC Ministers Say"
+  },
+  {
+   "event": "IEA、IMF、世界银行负责人将于下周一开会讨论能源危机",
+   "category": "宏观",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d17f162c421f"
+   ],
+   "evidence_quote": "Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis"
+  }
+ ],
+ "dropped": []
+}

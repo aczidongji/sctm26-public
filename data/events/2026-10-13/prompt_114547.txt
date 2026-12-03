@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-13 11:45（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-12，收盘序列（最近 6 根）：2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72 → 2026-10-12 106.65；1 日 +1.84%，区间 +6.31%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[cb1924b29eac] (2026-10-13T03:07:00+00:00, gnews_supply, en) ZAWYA: IEA urges members to consider additional diesel releases amid tightening markets - TradingView
+[b4cd4143ec8b] (2026-10-13T02:57:25+00:00, gnews_supply, en) The IEA is urging countries to continue releasing diesel fuel from their reserves. - Vietnam.vn
+[44a4660983ec] (2026-10-13T01:41:07+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies As Houthis Attack Saudi Airports - FXEmpire
+[91d3d836f3b0] (2026-10-13T01:18:33+00:00, gnews_brent, en) WTI Crude Oil futures advance for third session amid global tensions. - CME Group || WTI Crude Oil futures advance for third session amid global tensions. CME Group
+[5665d5dc2b13] (2026-10-13T01:03:15+00:00, gnews_brent, en) Brent Crude Oil Holds Above $106 As Saudi Attacks, Russia-Ukraine War Fuel Supply Fears - NDTV Profit
+[17ac62ab0b80] (2026-10-13T00:25:00+00:00, gnews_brent, en) Oil ticks lower as Russia diesel supply prospects counter Gulf supply risks - Reuters || Oil ticks lower as Russia diesel supply prospects counter Gulf supply risks Reuters
+[288eddc8457f] (2026-10-12T23:49:34+00:00, gnews_brent, en) Oil Futures Little Changed as Market Weighs Export Recovery, Shipping Risks - WSJ || Oil Futures Little Changed as Market Weighs Export Recovery, Shipping Risks WSJ
+[b1ea29658365] (2026-10-12T22:33:06+00:00, gnews_supply, en) OPEC, Non-OPEC Ministers Stress Critical Importance of Safeguarding Int’l Maritime Routes - ASHARQ AL-AWSAT English
+[a792d50ce5a9] (2026-10-12T22:24:11+00:00, gnews_brent, en) The British Pound drifts back to its floor as Crude Oil lifts the Dollar - FXStreet || The British Pound drifts back to its floor as Crude Oil lifts the Dollar FXStreet
+[6869a1d1b401] (2026-10-12T21:42:27+00:00, gnews_brent, en) Energy prices rise after Trump’s ‘energy ceasefire’ fails to move Russia or Ukraine - NBC News
+[95310ec09221] (2026-10-12T21:32:52+00:00, gnews_brent, en) Goldman sees Brent at $90 - Oil & Gas 360 || Goldman sees Brent at $90 Oil & Gas 360
+[85f0b7d7954e] (2026-10-12T21:19:00+00:00, gnews_brent, en) Energy Stocks Rise as Global Conflicts Push Up Oil Prices - WSJ || Energy Stocks Rise as Global Conflicts Push Up Oil Prices WSJ
+[40131d3a1129] (2026-10-12T21:06:21+00:00, gnews_brent, en) Oil prices rise as attacks on Saudi Arabia overshadow Trump’s diesel deal - Virginia Business || Oil prices rise as attacks on Saudi Arabia overshadow Trump’s diesel deal Virginia Business
+[5b9090b35a70] (2026-10-12T21:05:39+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[2acd4c8bd149] (2026-10-12T21:05:06+00:00, gnews_brent, en) Current price of oil as of October 12, 2026 - Fortune || Current price of oil as of October 12, 2026 Fortune
+[d17f162c421f] (2026-10-12T20:35:50+00:00, gnews_supply, en) Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis - EnergyNow.com || Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis EnergyNow.com
+[4355bf6b5431] (2026-10-12T20:30:28+00:00, gnews_brent, en) Pakistan turns to Africa's second-largest crude oil producer, Libya, as Middle East supply disruptions drive search for alternatives - Business Insider Africa
+[cea2f02f54c2] (2026-10-12T20:16:55+00:00, gnews_supply, en) STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow.com || STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October EnergyNow.com
+[b7a0a5284a69] (2026-10-12T20:15:59+00:00, gnews_brent, en) US Equity Markets Mixed Amid Rising Crude Oil Prices - Yahoo! Finance Canada || US Equity Markets Mixed Amid Rising Crude Oil Prices Yahoo! Finance Canada
+[03dcbc237a48] (2026-10-12T20:15:00+00:00, gnews_brent, en) Oil Prices Rebound Amid Persistent Middle East Supply Risks - WSJ || Oil Prices Rebound Amid Persistent Middle East Supply Risks WSJ
+[7a6c65941b52] (2026-10-12T20:13:09+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow.com
+[ddcfde2071c7] (2026-10-12T20:08:50+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[a18cb99edca7] (2026-10-12T20:06:36+00:00, gnews_supply, en) How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions - EnergyNow.com || How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyNow.com
+[ccd4bf8e45a8] (2026-10-12T20:00:56+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[8f336529d7b3] (2026-10-12T19:49:31+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com
+[7eb4e725a1d8] (2026-10-12T19:46:26+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[46257fd605e3] (2026-10-12T19:44:00+00:00, gnews_brent, en) Oil Futures Extend Gains on Persistent Supply Concerns - WSJ || Oil Futures Extend Gains on Persistent Supply Concerns WSJ
+[be3a34e09f1e] (2026-10-12T19:41:00+00:00, gnews_brent, en) Brent crude tops $100: Why oil prices remain elevated - Yahoo Finance || Brent crude tops $100: Why oil prices remain elevated Yahoo Finance
+[5cfab8c1ecee] (2026-10-12T19:40:17+00:00, gnews_brent, en) Tension in the releases sent crude oil prices to a new high - investingLive || Tension in the releases sent crude oil prices to a new high investingLive
+[ea0477b03081] (2026-10-12T19:38:00+00:00, gnews_brent, en) FGE: Crude Demand May Have Peaked, But Oil Demand Hasn’t - Hart Energy || FGE: Crude Demand May Have Peaked, But Oil Demand Hasn’t Hart Energy
+[9bfc15f5d85c] (2026-10-12T19:27:21+00:00, gnews_brent, en) Brent Oil stalls below $107-108 resistance: Live levels - Investing.com || Brent Oil stalls below $107-108 resistance: Live levels Investing.com
+[321f1f060046] (2026-10-12T19:27:21+00:00, gnews_brent, en) Crude Oil WTI tests $94.33 resistance in weak-trend trap: Live - Investing.com || Crude Oil WTI tests $94.33 resistance in weak-trend trap: Live Investing.com
+[5045e249d73c] (2026-10-12T19:27:02+00:00, gnews_supply, en) REALITY: Canada’s IEA Oil Promise Adds Little New Crude to Tight Market - EnergyNow || REALITY: Canada’s IEA Oil Promise Adds Little New Crude to Tight Market EnergyNow
+[6e71cae27fb3] (2026-10-12T19:21:46+00:00, gnews_brent, en) Oil prices rise on Saudi Arabia attacks, overshadowing Trump's diesel deal - Yahoo Finance || Oil prices rise on Saudi Arabia attacks, overshadowing Trump's diesel deal Yahoo Finance
+[a62c2aba7082] (2026-10-12T19:17:58+00:00, gnews_brent, en) Shipping costs reach one third of crude oil value, energy ministers say - Investing.com || Shipping costs reach one third of crude oil value, energy ministers say Investing.com
+[e1c4a5c84529] (2026-10-12T19:12:09+00:00, gnews_supply, en) Shipping and insurance costs for energy flows surge, OPEC, non-OPEC ministers say - Reuters
+[cd5641d04cc1] (2026-10-12T19:00:00-05:00, oilprice_main, en) This Ultra-Rare Gas Could Become An Ace In Canada’s Hands || Back in July, the U.S. slapped an extra 50% duty on a wide range of Canadian exports, including items like dairy, alcohol and cement, with the Trump administration citing alleged Canadian trade discrimination against various U.S. goods. In 
+[3c83949dcc23] (2026-10-12T18:55:10+00:00, gnews_brent, en) Cuba forges ahead with renewable energy plans amid US oil blockade - Al Jazeera || Cuba forges ahead with renewable energy plans amid US oil blockade Al Jazeera
+[9e4d2bf8dcfe] (2026-10-12T18:48:13+00:00, gnews_brent, en) Americas have glut of heavy oil due to freight squeeze; Asia, Europe scramble for barrels - Reuters
+[01ac8a6da86f] (2026-10-12T18:28:18+00:00, gnews_brent, en) The oil market that sets today’s gas prices was invented in Western Pennsylvania - Pittsburgh's Public Source
+[3554a442b7a8] (2026-10-12T18:26:20+00:00, gnews_brent, en) Update: US Equity Indexes Mixed as Technology Weighs, Crude Oil Jumps Amid Strikes on Ukraine's Energy Assets - Yahoo Finance
+[5e7b83c50787] (2026-10-12T18:00:00-05:00, oilprice_main, en) Trump Curbs Farmers’ Access to Funding for Energy Projects || The Trump Administration is restricting access to a federal rural energy program for farmers in another move against renewable energy. But the major change to the Department of Agriculture’s Rural Energy for America Program (REAP) that elim
+[8ec6a69ec45d] (2026-10-12T17:32:00+00:00, gnews_brent, en) The Future Trade: Crude oil vs. refined products - CNBC || The Future Trade: Crude oil vs. refined products CNBC
+[650aec53af46] (2026-10-12T17:15:00+00:00, gnews_brent, en) The Future Trades: Crude oil vs. refined products - CNBC || The Future Trades: Crude oil vs. refined products CNBC
+[32f10cebba76] (2026-10-12T17:00:00-05:00, oilprice_main, en) Global Coal Demand Rises as LNG Shortage Deepens || Liquefied natural gas flows from the Persian Gulf are still over 75% lower than they were before February 28th. Yet heating demand is rising ahead of winter. In Europe, the November natural gas benchmark contract is trading at over 81 euros
+[155e828e5b4a] (2026-10-12T16:54:06+00:00, ft_commodities, en) Trump’s Russian diesel gambit is cynical and won’t work || The US president risks harming Ukraine to curb prices driven up by his own war
+[7ba07d0a8b39] (2026-10-12T16:43:39+00:00, gnews_supply, en) OPEC Cuts 2026 Oil Demand Growth Forecast to 400,000 bbl/d - Egypt Oil & Gas || OPEC Cuts 2026 Oil Demand Growth Forecast to 400,000 bbl/d Egypt Oil & Gas
+[5d1526c44a7c] (2026-10-12T16:36:46+00:00, gnews_supply, en) OPEC lowers 2026 oil demand growth forecast to 400,000 bpd - Investing.com || OPEC lowers 2026 oil demand growth forecast to 400,000 bpd Investing.com
+[618303e6694c] (2026-10-12T16:33:53+00:00, gnews_brent, en) Goldman Sachs raises December oil price target to $90, citing 'significant' risk from Iran war - Yahoo Finance
+[e1baee4aeae8] (2026-10-12T16:30:25+00:00, gnews_supply, en) OPEC Lowers 2026 Oil Demand Growth Forecast to 400,000 bpd - News and Statistics - IndexBox
+[0ed1d03d5709] (2026-10-12T16:16:29+00:00, gnews_supply, en) OPEC cuts 2026 global oil demand growth forecast to 400,000 bpd - TradeArabia || OPEC cuts 2026 global oil demand growth forecast to 400,000 bpd TradeArabia
+[fea5e29182bb] (2026-10-12T16:00:00-05:00, oilprice_main, en) Heat Pumps Are Coming for Coal’s Industrial Heat Market || A new breakthrough in high-temperature heat pumps could provide a critical pathway toward relieving global reliance on fossil fuels in industrial contexts. A team of scientists at the Fraunhofer Institute for Solar Energy Systems ISE (Fraun
+[13781a7d7290] (2026-10-12T15:54:00+00:00, investing_commodities, en) Brent Reverses Early Drop, Tops $106 as Energy Stocks Rise
+[95b61ca49359] (2026-10-12T15:49:00+00:00, gnews_brent, en) Crude Oil Futures Next Contract (DEC6) Price Trend Today | Quotes & News - Moomoo || Crude Oil Futures Next Contract (DEC6) Price Trend Today | Quotes & News Moomoo
+[af8a9d5b550c] (2026-10-12T15:47:56+00:00, gnews_brent, en) European Stocks Close Higher in Monday Trading; Crude Oil Prices Continue to Rise After Attacks on Saudi Arabia - Yahoo Finance
+[e9e4c7ab8852] (2026-10-12T15:46:25+00:00, ft_commodities, en) Oil prices rise as Trump’s ‘energy ceasefire’ frays || Announcement followed deal with Putin as US president tries to contain impact of higher fuel costs ahead of midterm elections
+[15e7b9889ce6] (2026-10-12T15:36:31+00:00, gnews_supply, en) IEA PVPS explores glare from solar installations and surrounding legislation internationally - PV Tech
+[0f4fb8b651da] (2026-10-12T15:30:29+00:00, gnews_supply, en) The Headline Stats from the IEA's Global Hydrogen Review - Energy Digital || The Headline Stats from the IEA's Global Hydrogen Review Energy Digital
+[196103f0534e] (2026-10-12T15:00:00-05:00, oilprice_main, en) China's Auto Exports Explode as Domestic Demand Craters || New data released by the China Passenger Car Association earlier on Monday show that China's peak car-buying season hit the brakes, with September passenger-vehicle retail sales plunging 28% from a year earlier as manufacturers increasingly
+[9ac3c6aed342] (2026-10-12T14:32:58+00:00, gnews_brent, en) Dollar Climbs With Crude Oil Prices - Barchart.com || Dollar Climbs With Crude Oil Prices Barchart.com
+
+请按系统规则输出 JSON。

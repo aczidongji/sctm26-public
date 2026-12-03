@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-28 11:45（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-27，收盘序列（最近 6 根）：2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72 → 2026-10-26 115.81 → 2026-10-27 113.88；1 日 -1.67%，区间 +4.68%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[688fa912d955] (2026-10-28T03:04:16+00:00, gnews_brent, en) Palm Oil Edged Up As Crude Oil Prices Firmed - Finimize || Palm Oil Edged Up As Crude Oil Prices Firmed Finimize
+[6b8ae4397542] (2026-10-28T03:00:00+00:00, gnews_brent, en) Palm rises on stronger crude oil, Dalian soyoil - TradingView || Palm rises on stronger crude oil, Dalian soyoil TradingView
+[1fb5f35e0895] (2026-10-28T02:17:52+00:00, gnews_brent, en) More Oil Is Now Coming Out of the Persian Gulf Than Before the Iran War - WSJ || More Oil Is Now Coming Out of the Persian Gulf Than Before the Iran War WSJ
+[a30b2460a4db] (2026-10-28T02:08:00+00:00, gnews_brent, en) Oil price today: Brent crude holds firm at $115 per barrel, WTI trades at $100 - The Times of India || Oil price today: Brent crude holds firm at $115 per barrel, WTI trades at $100 The Times of India
+[d97a05f6278c] (2026-10-28T01:50:00+00:00, gnews_brent, en) Oil Holds Decline as Traders Track Result of Israeli Election - Bloomberg.com || Oil Holds Decline as Traders Track Result of Israeli Election Bloomberg.com
+[020bf78fa12f] (2026-10-28T01:49:00+00:00, gnews_brent, en) Oil prices rise after attack on Saudi Arabian refinery reignites supply concerns - Reuters
+[42fdd47d9b9a] (2026-10-28T01:25:38+00:00, gnews_brent, en) Oil Prices Today: Brent Crude Back Above $115; What's Driving The Rebound? - NDTV Profit || Oil Prices Today: Brent Crude Back Above $115; What's Driving The Rebound? NDTV Profit
+[5b9090b35a70] (2026-10-28T00:53:06+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[c18bab76bd6a] (2026-10-28T00:50:42+00:00, gnews_brent, en) December WTI Crude Oil futures fall amid diplomatic talks. - CME Group || December WTI Crude Oil futures fall amid diplomatic talks. CME Group
+[ad3d71e760b7] (2026-10-28T00:40:06+00:00, gnews_supply, en) Southeast Asia wind and solar additions to hit 26GW as demand grow: IEA - Asian Power || Southeast Asia wind and solar additions to hit 26GW as demand grow: IEA Asian Power
+[3a90e7af3e4f] (2026-10-27T23:42:10+00:00, gnews_supply, en) Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com || Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 EnergyNow.com
+[45c134c0faa7] (2026-10-27T23:24:07+00:00, gnews_brent, en) Oregon, Bend gas prices fall, but high crude oil costs could slow declines - KTVZ || Oregon, Bend gas prices fall, but high crude oil costs could slow declines KTVZ
+[8533019b6d9c] (2026-10-27T23:19:43+00:00, gnews_brent, en) First Venezuelan oil from US-NABEP deal arrives in Texas, to be sold to Exxon, Citgo - Reuters
+[b9b6d001b52e] (2026-10-27T22:50:09+00:00, gnews_brent, en) Trump brings 1 million barrels of oil from Venezuela to Texas ahead of rally as part of last push for GOP in midterms - New York Post
+[01fcc98b8cad] (2026-10-27T22:05:00+00:00, gnews_brent, en) Crude Oil Futures Pull Back, Briefly Down $2; Hormuz Attacks Hit Record High but Prices Stay Near Multi-Month Peak - BigGo Finance
+[d335eb9e0fc9] (2026-10-27T21:48:49+00:00, gnews_supply, en) Poland to create oil reserve release plan by November end - Investing.com || Poland to create oil reserve release plan by November end Investing.com
+[bea3ad0f4ace] (2026-10-27T21:38:41+00:00, gnews_brent, en) FactChecking Claims from Trump’s Midterm Rallies - FactCheck.org || FactChecking Claims from Trump’s Midterm Rallies FactCheck.org
+[6994a70a077a] (2026-10-27T21:31:26+00:00, gnews_brent, en) Trump showcases Venezuelan oil as he seeks to rally voters in Texas - Al Jazeera || Trump showcases Venezuelan oil as he seeks to rally voters in Texas Al Jazeera
+[d0d2df76c6a5] (2026-10-27T20:48:56+00:00, gnews_brent, en) Crude Oil Inventories Drop Less Than Expected, Impacting Prices - Investing.com || Crude Oil Inventories Drop Less Than Expected, Impacting Prices Investing.com
+[addcf036aa9b] (2026-10-27T20:48:55+00:00, gnews_brent, en) Oil: Private survey of inventory shows a headline crude oil draw vs build expected - investingLive
+[c254fad1fc5f] (2026-10-27T20:39:37+00:00, gnews_brent, en) Stocks Rally as Crude Oil Prices Ease and FOMC Results Awaited - Barchart.com || Stocks Rally as Crude Oil Prices Ease and FOMC Results Awaited Barchart.com
+[5d6b8f1953bc] (2026-10-27T20:10:31+00:00, gnews_supply, en) Clean energy and energy security are a concern for the IEA - Inspenet || Clean energy and energy security are a concern for the IEA Inspenet
+[739dda2aeb57] (2026-10-27T20:07:26+00:00, gnews_brent, en) US Equity Markets End Higher Amid Broad Rally After Drop in Crude Oil Prices - Yahoo Finance || US Equity Markets End Higher Amid Broad Rally After Drop in Crude Oil Prices Yahoo Finance
+[bcbfbd1e7420] (2026-10-27T20:06:31+00:00, gnews_brent, en) US Stock Futures Gain, Oil Falls on Iran Comments: Markets Wrap - Bloomberg.com || US Stock Futures Gain, Oil Falls on Iran Comments: Markets Wrap Bloomberg.com
+[69f809e3c134] (2026-10-27T19:23:00+00:00, gnews_brent, en) Oil Futures Fall as Market Holds Out Hope for Middle East Diplomacy - WSJ || Oil Futures Fall as Market Holds Out Hope for Middle East Diplomacy WSJ
+[ee9adc615695] (2026-10-27T19:22:57+00:00, gnews_brent, en) Oil falls almost $2 as Middle East talks help ease supply worries - Yahoo Finance || Oil falls almost $2 as Middle East talks help ease supply worries Yahoo Finance
+[baa5cc4612a4] (2026-10-27T19:20:15+00:00, gnews_brent, en) Oil Futures End Mixed as Traders Weigh Supply Recovery Against Shipping Risks - WSJ || Oil Futures End Mixed as Traders Weigh Supply Recovery Against Shipping Risks WSJ
+[096826ad90c8] (2026-10-27T19:17:00+00:00, investing_commodities, en) Brent’s $117 Ceiling Depends on Saudi Export Capacity Avoiding Damage
+[2a71e30cae17] (2026-10-27T19:06:02+00:00, ft_commodities, en) Washington discusses Russian deals for US oil majors in Ukraine peace talks || White House proposes renewed postwar business ties in an effort to bring President Vladimir Putin to the negotiating table
+[6e70da656c04] (2026-10-27T19:05:36+00:00, gnews_supply, en) Energy briefs–OPEC production, Iran and Saudi Arabia - Oklahoma Energy Today || Energy briefs–OPEC production, Iran and Saudi Arabia Oklahoma Energy Today
+[46328f1a6a1d] (2026-10-27T19:00:00-05:00, oilprice_main, en) America Produces Less Than 1% of the Rare Earth Magnets It Needs || China’s ongoing weaponization of rare earths, which has now been bolstered to include measures to keep individuals with sensitive technological knowledge from leaving the country, gives it leverage over a $1.5 trillion U.S. civilian economy
+[003094dc7086] (2026-10-27T18:41:23+00:00, gnews_brent, en) WATCH: Trump says Venezuela sent him 1 million barrels of oil as a 'gift' - PBS || WATCH: Trump says Venezuela sent him 1 million barrels of oil as a 'gift' PBS
+[ddcfde2071c7] (2026-10-27T18:22:21+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[068c370f70b5] (2026-10-27T18:00:00-05:00, oilprice_main, en) Americans Hit Hardest by War-Driven Oil Price Surge || Americans are paying the biggest portion of global energy price inflation resulting from the war in the Middle East, a Finnish energy and climate outlet has reported. Estimating the global total in fuel inflation at $468 billion, the Centre
+[6f9b4a3a5b15] (2026-10-27T17:51:36+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[da05947045b2] (2026-10-27T17:34:44+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[815277dbc132] (2026-10-27T17:34:04+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow.com || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow.com
+[8da5cd82dd84] (2026-10-27T17:33:51+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com
+[7eb4e725a1d8] (2026-10-27T17:33:11+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[000adecf226d] (2026-10-27T17:29:49+00:00, gnews_brent, en) Update: US Equity Indexes Rise as Mega-Cap Tech Advances While Crude Oil Drops - Yahoo Finance || Update: US Equity Indexes Rise as Mega-Cap Tech Advances While Crude Oil Drops Yahoo Finance
+[fc6ed4830c64] (2026-10-27T17:00:00-05:00, oilprice_main, en) Will Rubio’s Jamnagar Move Permanently Break The Russia-India Oil Axis? || The announcement by India’s largest private refiner Reliance Industries Ltd that it is open to collaborating with U.S. companies across oil, gas and clean energy, including in Venezuela, is a welcome signal to Washington that all is not los
+[643637ce44ab] (2026-10-27T16:59:12+00:00, gnews_brent, en) Oil Prices Fall Amidst Middle East Peace Talks - Marine News Magazine || Oil Prices Fall Amidst Middle East Peace Talks Marine News Magazine
+[29be4138de19] (2026-10-27T16:58:35+00:00, gnews_supply, en) Poland to prepare oil reserve release schedule by end-November, PAP reports - TradingView || Poland to prepare oil reserve release schedule by end-November, PAP reports TradingView
+[259be44649ae] (2026-10-27T16:45:57+00:00, gnews_brent, en) Louisiana oil well release prompts multiagency response in Lafourche Parish - BIC Magazine || Louisiana oil well release prompts multiagency response in Lafourche Parish BIC Magazine
+[ac9ebdee6f9b] (2026-10-27T16:30:47+00:00, gnews_brent, en) Update: Big-Tech Pushes US Equity Indexes Higher Amid Declining Crude Oil - Yahoo! Finance Canada || Update: Big-Tech Pushes US Equity Indexes Higher Amid Declining Crude Oil Yahoo! Finance Canada
+[e4286e77d618] (2026-10-27T16:25:14+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow.com || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow.com
+[6f7781fe3be1] (2026-10-27T16:00:00-05:00, oilprice_main, en) Turkey’s Libya Deal Puts Oil Majors in a Bind || Turkey has finally gotten both sides of a divided Libya to sign the maritime map it has pushed for seven years. Ankara signed the boundary deal with Libya’s Tripoli government in 2019, and the rival parliament in the east rejected it in 202
+[9dad41ae1ad8] (2026-10-27T15:58:50+00:00, gnews_brent, en) Crude Oil Prices Fall Back As Iran’s Supreme Leader Reiterates Deal Terms - Barchart.com || Crude Oil Prices Fall Back As Iran’s Supreme Leader Reiterates Deal Terms Barchart.com
+[1cdf5ccaf64f] (2026-10-27T15:56:11-05:00, oilprice_main, en) US Crude Oil Inventories Buck Analyst Expectations || The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 2.031 million barrels in the week ending October 23. In the week prior, US crude oil inventories fell by a staggering 4.93 million barr
+[2a9c0badbf63] (2026-10-27T15:36:59+00:00, gnews_brent, en) Stocks See Support as Crude Oil Prices Ease and FOMC Awaited - Yahoo Finance || Stocks See Support as Crude Oil Prices Ease and FOMC Awaited Yahoo Finance
+[a0c98818b00d] (2026-10-27T15:32:10+00:00, gnews_supply, en) IEA warns of clean energy supply chain concentration in Southeast Asia - energynews.pro || IEA warns of clean energy supply chain concentration in Southeast Asia energynews.pro
+[d87d4f68109a] (2026-10-27T15:20:00+00:00, investing_commodities, en) The Metals Behind a Divided Economy
+[383ac0130b68] (2026-10-27T15:01:24+00:00, ft_commodities, en) Iran threatens South Korean shipping group over Hormuz transits || Sinokor accused of repeated ‘crossing violations’ by regime that has only enforced its rules through military action
+[ced326063179] (2026-10-27T14:40:00+00:00, gnews_supply, en) NEWSLETTER: IEA’s Birol warns of rising energy security risks - Reuters || NEWSLETTER: IEA’s Birol warns of rising energy security risks Reuters
+[8f336529d7b3] (2026-10-27T14:12:59+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com
+[d08b815fb30e] (2026-10-27T14:12:46+00:00, gnews_brent, en) Stocks See Support as Crude Oil Prices Ease - Barchart.com || Stocks See Support as Crude Oil Prices Ease Barchart.com
+[e6968d49dd92] (2026-10-27T14:02:40+00:00, gnews_supply, en) In Uncertain World, Trust Is the Most Valuable Energy Commodity, Says IEA Chief - Kiripost
+[be8ffe95180b] (2026-10-27T14:00:19+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[39a8586c80b4] (2026-10-27T14:00:00-05:00, oilprice_main, en) The Diesel Crisis Is Here To Stay || The diesel crunch is set to persist well into 2027 as supply remains limited by the Middle East conflict and the damaged Russian refineries, analysts say. Attempts at transient small supply-side solutions like the Trump-Putin diesel deal ar
+[d6f7c1e2eea6] (2026-10-27T13:59:37+00:00, gnews_supply, en) OPEC Further Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow.com || OPEC Further Lowers 2026 Global Oil Demand Growth Forecast EnergyNow.com
+
+请按系统规则输出 JSON。

@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-30 11:57（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-29，收盘序列（最近 6 根）：2026-10-22 113.17 → 2026-10-23 116.72 → 2026-10-26 115.81 → 2026-10-27 113.88 → 2026-10-28 115.32 → 2026-10-29 114.88；1 日 -0.38%，区间 +1.51%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[7f2ebe4ed933] (2026-10-30T03:25:00+00:00, gnews_brent, en) Crude Oil Extends Gains as Houthi Attacks on Saudi Refineries Tighten Supply Chain; Brent Headed for 14% Monthly Rise - BigGo Finance
+[515fa02729b4] (2026-10-30T02:59:41+00:00, gnews_supply, en) IEA initiative to assess nuclear power readiness - Business & Financial Times || IEA initiative to assess nuclear power readiness Business & Financial Times
+[bc122ad3a59d] (2026-10-30T02:46:00+00:00, gnews_brent, en) Oil prices rise as Houthi attacks on Saudi Arabia stoke supply fears; Brent nears $116 - The Times of India
+[a132b232f3d2] (2026-10-30T02:27:00+00:00, gnews_brent, en) Oil rises on supply concerns as Houthis attack Saudi Arabia - Reuters || Oil rises on supply concerns as Houthis attack Saudi Arabia Reuters
+[b16fcb2acbdf] (2026-10-30T02:20:58+00:00, gnews_brent, en) Oil Price Today (October 30): Crude oil jumps to $118 as Trump weighs fresh attacks after midterm. What ar - The Economic Times
+[348a3a16d05e] (2026-10-30T01:39:00+00:00, gnews_brent, en) Crude Oil Hits 6-week High - TradingView || Crude Oil Hits 6-week High TradingView
+[8f95f6f8d8a9] (2026-10-30T01:20:24+00:00, gnews_brent, en) Oil Prices Today: Brent Crude Nears $116, Jumps 10% In October; Is $120 The Next Stop? - NDTV Profit
+[2eb18bce311c] (2026-10-30T01:01:10+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Moves Higher As Netanyahu’s Bloc Wins Israel Election - FXEmpire
+[beb0aaaee241] (2026-10-30T00:52:37+00:00, gnews_brent, en) State oil output ticks up in August as operators capitalize on higher prices and longer laterals - McKenzie County Farmer
+[9f79799ed36d] (2026-10-30T00:50:04+00:00, gnews_brent, en) Oil Majors’ Quarterly Earnings in Spotlight With Refineries Set to Gain - WSJ || Oil Majors’ Quarterly Earnings in Spotlight With Refineries Set to Gain WSJ
+[2a63d13d111c] (2026-10-30T00:36:01+00:00, gnews_brent, en) U.S. Crude Oil Production and Net Petroleum Imports, 1970-2025 - https://economy.ac/ || U.S. Crude Oil Production and Net Petroleum Imports, 1970-2025 https://economy.ac/
+[5dfdfe0847fc] (2026-10-30T00:22:00+00:00, gnews_brent, en) Oil Climbs on Signs US May Resume Military Strikes Against Iran - Bloomberg || Oil Climbs on Signs US May Resume Military Strikes Against Iran Bloomberg
+[2d0416e26cc2] (2026-10-30T00:21:00+00:00, gnews_brent, en) Lafourche Parish president urges boaters to avoid oil spill site as cleanup continues - WWLTV.com
+[0cca6fabd5a4] (2026-10-29T23:36:07+00:00, gnews_supply, en) Diesel Shortages Could Persist Well into 2027, IEA Says - EnergyNow.com || Diesel Shortages Could Persist Well into 2027, IEA Says EnergyNow.com
+[36d5cd158b08] (2026-10-29T22:35:36+00:00, gnews_brent, en) Socar Trading Middle East FZCO to join EMEA Med Crude - Physical MOC - S&P Global || Socar Trading Middle East FZCO to join EMEA Med Crude - Physical MOC S&P Global
+[6f9b4a3a5b15] (2026-10-29T22:22:04+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[ddcfde2071c7] (2026-10-29T22:12:54+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[7a6c65941b52] (2026-10-29T22:11:14+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow.com
+[3025286a4d30] (2026-10-29T22:10:42+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[e4286e77d618] (2026-10-29T22:10:29+00:00, gnews_supply, en) Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow.com || Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow.com
+[3a1257469fc6] (2026-10-29T22:04:55+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[5045e249d73c] (2026-10-29T22:04:44+00:00, gnews_supply, en) REALITY: Canada’s IEA Oil Promise Adds Little New Crude to Tight Market - EnergyNow || REALITY: Canada’s IEA Oil Promise Adds Little New Crude to Tight Market EnergyNow
+[3a90e7af3e4f] (2026-10-29T21:55:34+00:00, gnews_supply, en) Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com || Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 EnergyNow.com
+[d08020e66b21] (2026-10-29T21:52:33+00:00, gnews_supply, en) Hormuz Reopening Could be OPEC’s Undoing: Bousso - EnergyNow.com || Hormuz Reopening Could be OPEC’s Undoing: Bousso EnergyNow.com
+[da05947045b2] (2026-10-29T21:50:05+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[afeb36d572ef] (2026-10-29T21:37:22+00:00, gnews_brent, en) Oil Price Shocks Now Benefit the US as Venezuelan Crude Flows to Texas - https://economy.ac/ || Oil Price Shocks Now Benefit the US as Venezuelan Crude Flows to Texas https://economy.ac/
+[12487c3ae397] (2026-10-29T21:33:27+00:00, gnews_supply, en) Crypto Strategic Reserve: How the U.S. Plan Works - Changelly || Crypto Strategic Reserve: How the U.S. Plan Works Changelly
+[338bfb317fa2] (2026-10-29T21:29:53+00:00, gnews_brent, en) Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist - WSJ || Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist WSJ
+[175cd878435e] (2026-10-29T21:18:30+00:00, gnews_brent, en) DOE places remaining volume from IEA-linked SPR crude oil pledge - Quantum Commodity Intelligence || DOE places remaining volume from IEA-linked SPR crude oil pledge Quantum Commodity Intelligence
+[aa4b3a12c5a3] (2026-10-29T21:00:00+00:00, gnews_brent, en) Sinopec's Q3 Profits Soar on Higher Oil Prices - Rigzone || Sinopec's Q3 Profits Soar on Higher Oil Prices Rigzone
+[42dc13b7f198] (2026-10-29T20:53:08+00:00, gnews_supply, en) IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision - EnergyNow.com || IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision EnergyNow.com
+[f1cff975f856] (2026-10-29T20:34:22+00:00, ft_commodities, en) New Jersey governor threatens to block delivery of Russian diesel cargoes || Mikie Sherrill calls Trump’s deal with Putin ‘corrupt and illegal’ as she weighs moves to stop shipment to east coast port
+[7427ecbc6054] (2026-10-29T20:29:28+00:00, gnews_brent, en) Oil Declines as Traders Parse Signs of Fresh Diplomacy on Iran - Bloomberg || Oil Declines as Traders Parse Signs of Fresh Diplomacy on Iran Bloomberg
+[7c8bd824c8da] (2026-10-29T20:08:17+00:00, gnews_supply, en) Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says - EnergyNow.com || Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says EnergyNow.com
+[b9b556c0d11f] (2026-10-29T19:53:00+00:00, gnews_brent, en) Oil Prices Ease as U.S. Seeks to Renew Diplomacy With Iran - WSJ || Oil Prices Ease as U.S. Seeks to Renew Diplomacy With Iran WSJ
+[ff1c8d4ceb61] (2026-10-29T18:59:44+00:00, gnews_brent, en) Crude Oil Prices Fall on VP Vance Outreach to Iran - Barchart.com || Crude Oil Prices Fall on VP Vance Outreach to Iran Barchart.com
+[987b67f49a5b] (2026-10-29T18:55:08+00:00, ft_commodities, en) ExxonMobil boss pulls out of Gulf energy conference over security concerns || Darren Woods was scheduled to speak at the Adipec conference in Abu Dhabi on Monday
+[6d6bbde6eef8] (2026-10-29T18:38:40+00:00, gnews_supply, en) EU presses for faster oil reserve releases as households brace for costly winter - EU Perspectives
+[0972d3c04ab1] (2026-10-29T18:32:06+00:00, gnews_brent, en) Current price of oil as of October 29, 2026 - Fortune || Current price of oil as of October 29, 2026 Fortune
+[5b9090b35a70] (2026-10-29T17:48:40+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[f63b7da09339] (2026-10-29T17:39:29+00:00, gnews_brent, en) Venezuelan crude oil to be refined in Corpus Christi - KRIS 6 News Corpus Christi || Venezuelan crude oil to be refined in Corpus Christi KRIS 6 News Corpus Christi
+[0e0ec44d0c4a] (2026-10-29T17:30:00+00:00, gnews_brent, en) Europe to Release 42 Million Barrels of Oil - Crude Oil Prices Today | OilPrice.com || Europe to Release 42 Million Barrels of Oil Crude Oil Prices Today | OilPrice.com
+[81e930bbeec6] (2026-10-29T17:30:00+00:00, gnews_brent, en) Mexico's Richest Man Sells $1.15 Billion in Oil Stocks - Crude Oil Prices Today | OilPrice.com || Mexico's Richest Man Sells $1.15 Billion in Oil Stocks Crude Oil Prices Today | OilPrice.com
+[28027144577d] (2026-10-29T17:25:21+00:00, gnews_brent, en) Crude Oil Futures: A Quick History Lesson for Traders for NYMEX:CL1! by Plus500US - TradingView
+[81b93edc70b5] (2026-10-29T17:16:06+00:00, gnews_brent, en) Embrace skinimalism with Crude’s Oil Cleansing Starter Kit - ABC4 Utah || Embrace skinimalism with Crude’s Oil Cleansing Starter Kit ABC4 Utah
+[a758ebe2643d] (2026-10-29T17:08:18+00:00, gnews_brent, en) Crude Oil Futures (DEC6) Price Trend Today | Quotes & News - Moomoo || Crude Oil Futures (DEC6) Price Trend Today | Quotes & News Moomoo
+[ccd4bf8e45a8] (2026-10-29T16:54:37+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[e2498265f3aa] (2026-10-29T16:54:20+00:00, gnews_brent, en) WTI crude oil rebounds after a failed break below $100 and the 200-hour MA - investingLive || WTI crude oil rebounds after a failed break below $100 and the 200-hour MA investingLive
+[55f6221afa9a] (2026-10-29T16:53:18+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+[8d9bd00aee2d] (2026-10-29T16:48:54+00:00, gnews_supply, en) US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices - EnergyNow.com || US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices EnergyNow.com
+[46931dfaa4b1] (2026-10-29T16:33:28+00:00, gnews_supply, en) Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com || Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
+[9e4321b575d0] (2026-10-29T16:30:00+00:00, gnews_brent, en) Sinopec Third-Quarter Profit Jumps 64% as Oil Prices Climb - Crude Oil Prices Today | OilPrice.com || Sinopec Third-Quarter Profit Jumps 64% as Oil Prices Climb Crude Oil Prices Today | OilPrice.com
+[3f98dd1f56fa] (2026-10-29T16:29:35+00:00, gnews_supply, en) Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com || Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com
+[cbe87003c88b] (2026-10-29T16:28:32+00:00, gnews_supply, en) CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow
+[198db5cdf9d4] (2026-10-29T16:02:31+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[8bf625dbab15] (2026-10-29T15:20:40+00:00, gnews_supply, en) STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow || STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October EnergyNow
+[640f82199dcd] (2026-10-29T15:16:11+00:00, gnews_supply, en) OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting - EnergyNow || OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting EnergyNow
+[950097a956bc] (2026-10-29T14:50:13+00:00, gnews_brent, en) Oil Prices Rise on Fears of Middle East Conflict Escalation - WSJ || Oil Prices Rise on Fears of Middle East Conflict Escalation WSJ
+[1c947a81b7db] (2026-10-29T14:16:01+00:00, gnews_brent, en) Oil prices sink on fresh diplomatic efforts in Middle East - Transport Topics || Oil prices sink on fresh diplomatic efforts in Middle East Transport Topics
+[4d507c13d66d] (2026-10-29T14:00:18+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+
+请按系统规则输出 JSON。

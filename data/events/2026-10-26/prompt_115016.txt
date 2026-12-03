@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-26 11:50（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-23，收盘序列（最近 6 根）：2026-10-16 109.86 → 2026-10-19 109.55 → 2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17 → 2026-10-23 116.72；1 日 +3.14%，区间 +6.24%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[6b10771f6db5] (2026-10-26T03:25:28+00:00, gnews_supply, en) Europe's gas reserves are below historical average, it's too dependent on Russia, and it's moving away from nuclear power too soon? - Vietnam.vn
+[b49acb7f0474] (2026-10-26T03:21:36+00:00, gnews_brent, en) Crude oil prices, US Fed policy decision to steer rupee, bonds this week - BusinessLine || Crude oil prices, US Fed policy decision to steer rupee, bonds this week BusinessLine
+[5bef15ff7f06] (2026-10-26T03:16:00+00:00, gnews_brent, en) Saudi Arabia to store crude oil in Singapore in mid-2027 - ABS-CBN || Saudi Arabia to store crude oil in Singapore in mid-2027 ABS-CBN
+[5de550c0d63b] (2026-10-26T03:11:15+00:00, gnews_brent, en) Oil slips from near six-months highs despite supply concerns By Reuters - Investing.com || Oil slips from near six-months highs despite supply concerns By Reuters Investing.com
+[753308237740] (2026-10-26T03:08:00+00:00, gnews_brent, en) O&G stocks among top gainers in early trade following crude oil price surge - The Star || O&G stocks among top gainers in early trade following crude oil price surge The Star
+[8f40b150b848] (2026-10-26T02:59:24+00:00, gnews_brent, en) Houthis claim to have struck key Saudi crude pipeline - NHKニュース || Houthis claim to have struck key Saudi crude pipeline NHKニュース
+[4549315254f1] (2026-10-26T02:56:00+00:00, gnews_brent, en) China-Myanmar crude oil pipeline delivers over 100 million tons, helping bolster energy security - Global Times
+[4e7465fc081c] (2026-10-26T02:49:00+00:00, gnews_supply, en) IEA's Birol does not expect energy markets to return to pre-war levels in 2027 - Reuters || IEA's Birol does not expect energy markets to return to pre-war levels in 2027 Reuters
+[99cb476cc816] (2026-10-26T02:44:03+00:00, gnews_brent, en) Shares fall in Asia after a decline on Wall Street, and oil prices fall more than 1% - Bozeman Daily Chronicle
+[450e9e01f225] (2026-10-26T02:35:00+00:00, gnews_brent, en) Oil Edges Lower From Six-Month High as Traders Assess Iran Risks - Bloomberg.com || Oil Edges Lower From Six-Month High as Traders Assess Iran Risks Bloomberg.com
+[90db28de3045] (2026-10-26T02:32:00+00:00, gnews_brent, en) Singapore to Store Saudi Oil in Underground Caverns From 2027 - Bloomberg.com || Singapore to Store Saudi Oil in Underground Caverns From 2027 Bloomberg.com
+[599915f760f5] (2026-10-26T02:26:44+00:00, gnews_brent, en) Oil Price Today (October 26): Crude oil at $115, retreats from 6-month high despite lingering concerns. Wh - The Economic Times
+[648c3033815b] (2026-10-26T02:12:13+00:00, gnews_brent, en) Crude oil price slips from six-month highs despite supply concerns - BusinessLine || Crude oil price slips from six-month highs despite supply concerns BusinessLine
+[2b60d632a8cd] (2026-10-26T02:04:52+00:00, gnews_brent, en) Saudi Arabia to store crude oil in Singapore from second half of 2027 - The Economic Times || Saudi Arabia to store crude oil in Singapore from second half of 2027 The Economic Times
+[2cab02eaf0b0] (2026-10-26T02:00:14+00:00, gnews_brent, en) WTI Futures (USOIL-F) Is down 2.04% on Oct 26: Key Drivers to Watch - TradingKey || WTI Futures (USOIL-F) Is down 2.04% on Oct 26: Key Drivers to Watch TradingKey
+[85c00a53aae3] (2026-10-26T01:58:05+00:00, gnews_brent, en) Crude oil is the key to bringing FII money back to Dalal Street: Equirus AMC’s Ashutosh Tiwari - The Economic Times
+[8b8f35348a5d] (2026-10-26T01:57:00+00:00, gnews_brent, en) US Equity Futures Climb as Crude Oil Price Dips: Markets Wrap - Bloomberg.com || US Equity Futures Climb as Crude Oil Price Dips: Markets Wrap Bloomberg.com
+[f59fe16570df] (2026-10-26T01:54:55+00:00, gnews_brent, en) Soaring Second-Hand Oil Tanker Prices: 15-Year-Old Vessels Command Higher Values Than Newly Built Ships - 36Kr
+[2f953c5ca3df] (2026-10-26T01:51:38+00:00, gnews_brent, en) WTI and Brent Crude Oil Prices Retreat Ahead of Midterms as the Iran War Rhetoric Eases - FXLeaders
+[7eecac282f62] (2026-10-26T01:47:00+00:00, gnews_brent, en) Saudi Arabia to store crude oil in Singapore to bolster Asia supply security - Reuters || Saudi Arabia to store crude oil in Singapore to bolster Asia supply security Reuters
+[9759e78c2bb0] (2026-10-26T01:43:00+00:00, gnews_brent, en) Crude prices fall from six-month highs; WTI stands at $101 per barrel, Brent costs $115 - The Times of India
+[3f4c2c12b2bd] (2026-10-26T01:40:00+00:00, gnews_brent, en) Crude Oil Sees Well-Deserved Profit-Taking – Analysis –26-10-2026 - Economies.com || Crude Oil Sees Well-Deserved Profit-Taking – Analysis –26-10-2026 Economies.com
+[fabfeea3a995] (2026-10-26T01:39:00+00:00, gnews_brent, en) Oil falls from 6-mth highs; Saudi attacks keep supply risks in focus - Yahoo Finance || Oil falls from 6-mth highs; Saudi attacks keep supply risks in focus Yahoo Finance
+[26cee7d7d40c] (2026-10-26T01:28:37+00:00, gnews_brent, en) Oil Prices Today: Brent Crude Eases After Six-Month High As US-Iran Tensions Keep Traders On Edge - NDTV Profit
+[2666ae13d402] (2026-10-26T01:24:00+00:00, gnews_brent, en) Brent oil may test support at $114.74 - TradingView || Brent oil may test support at $114.74 TradingView
+[29dcbaa3c303] (2026-10-26T01:01:01+00:00, gnews_brent, en) Oil Slips Amid Middle East Tensions as Brent Falls Below $116 - bloomingbit || Oil Slips Amid Middle East Tensions as Brent Falls Below $116 bloomingbit
+[f12b35920cf9] (2026-10-26T00:58:29+00:00, gnews_supply, en) Americans Are Stockpiling Canadian Maple Syrup. Quebec's 218,000-Barrel Reserve Is Only Part of the Problem - Inc.com
+[ba756f8bfcdb] (2026-10-26T00:51:00+00:00, gnews_brent, en) Brent falls 1.34% on October 26 despite Saudi supply fears - Nation Thailand || Brent falls 1.34% on October 26 despite Saudi supply fears Nation Thailand
+[ee052e5c609a] (2026-10-26T00:46:00+00:00, gnews_brent, en) Asian shares make cautious start, Brent eases from six-month high - Rock Hill Herald || Asian shares make cautious start, Brent eases from six-month high Rock Hill Herald
+[5c11f54fadae] (2026-10-26T00:05:00+00:00, gnews_brent, en) Dollar-yen holds firm around 157 as central bank week caps upside; oil rally, higher U.S. yields lend support - BigGo Finance
+[516f57f9665d] (2026-10-25T23:55:00+00:00, gnews_brent, en) As US-Russia-Ukraine Trilateral Talks Near, Global Oil Prices Plunge and Gold Reclaims $4,000 - BigGo Finance
+[5bf7f3e3ccb2] (2026-10-25T23:24:00+00:00, gnews_brent, en) Oil slips from near six-months highs despite supply concerns - Reuters || Oil slips from near six-months highs despite supply concerns Reuters
+[407d23280010] (2026-10-25T23:20:10+00:00, gnews_brent, en) Oil Retreats as Middle East Tensions Intensify - TradingView || Oil Retreats as Middle East Tensions Intensify TradingView
+[46931dfaa4b1] (2026-10-25T22:48:41+00:00, gnews_supply, en) Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com || Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
+[dd90e6a7a6f3] (2026-10-25T22:35:00+00:00, gnews_supply, en) IEA’s Chief Says Cutting Oil Reliance Drives EV Growth in Europe, Brazil - Electric Vehicles || IEA’s Chief Says Cutting Oil Reliance Drives EV Growth in Europe, Brazil Electric Vehicles
+[d014d7732990] (2026-10-25T22:10:56+00:00, gnews_supply, en) Power supply chains face a new test - The Express Tribune || Power supply chains face a new test The Express Tribune
+[ade5306881bd] (2026-10-25T21:08:46+00:00, gnews_supply, en) Shafaq News..Iraq adds three landmarks to ALECSO heritage list - شفق نيوز || Shafaq News..Iraq adds three landmarks to ALECSO heritage list شفق نيوز
+[0de55e63e9ce] (2026-10-25T19:50:10+00:00, gnews_supply, en) Shafaq News..Iraq arrests bribery suspect, Martyrs Foundation denies affiliation - شفق نيوز
+[3752f37d0a08] (2026-10-25T19:15:22+00:00, gnews_brent, en) Brent Crude Oil Price Nears Crucial Level as Trump Prepares Iran Attack - Benzinga || Brent Crude Oil Price Nears Crucial Level as Trump Prepares Iran Attack Benzinga
+[c648bea597dd] (2026-10-25T19:00:00-05:00, oilprice_main, en) The Pentagon's Rare Earth Deadline Is Almost Here. Is Anyone Ready? || For years, the rare earth industry has been talking about January 1, 2027 as the date that changes everything. That date is now less than 75 days away. On January 1, new Pentagon procurement rules take effect that will restrict the use of C
+[a62d04f22394] (2026-10-25T18:00:00-05:00, oilprice_main, en) Asia Is Building the World’s Next $15 Trillion Energy Market || The global energy transition is increasingly becoming an Asian story, and Asia is unlikely to follow the path envisioned in Washington or Brussels. The region’s governments will have enormous influence over the future of coal, oil, natural 
+[9a6c4b3a30ef] (2026-10-25T18:00:00-05:00, oilprice_main, en) Oil Prices Rise Despite Middle East Export Recovery || Reports about recovering oil flows in the Persian Gulf and the Red Sea have dominated headlines over the past couple of weeks. Yet oil prices have only moved higher, suggesting barrel numbers alone are not enough to convince the world every
+[9299ce1f467e] (2026-10-25T16:42:49+00:00, gnews_supply, en) Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow || Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow
+[7f215fc55f8f] (2026-10-25T16:38:37+00:00, gnews_supply, en) Saudi Arabia Crude Exports Fall to Three Month Low in December - EnergyNow.com || Saudi Arabia Crude Exports Fall to Three Month Low in December EnergyNow.com
+[ddcfde2071c7] (2026-10-25T16:31:49+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[af8920b3f3d1] (2026-10-25T16:24:35+00:00, gnews_supply, en) IEA Proposes Largest Ever Oil Release From Strategic Reserves, WSJ Reports - EnergyNow || IEA Proposes Largest Ever Oil Release From Strategic Reserves, WSJ Reports EnergyNow
+[5fc4971d5083] (2026-10-25T16:21:03+00:00, gnews_supply, en) US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates - EnergyNow.com || US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates EnergyNow.com
+[91c7b80fc0a1] (2026-10-25T16:15:59+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow
+[7eb4e725a1d8] (2026-10-25T16:15:02+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[e3f59d553e79] (2026-10-25T16:13:27+00:00, gnews_supply, en) Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says - EnergyNow || Emergency Stockpile Oil Coming Soon to Iran-Wracked Markets, IEA Says EnergyNow
+[3a1257469fc6] (2026-10-25T16:12:40+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-25T16:11:02+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[686b7b3893d8] (2026-10-25T16:05:06+00:00, gnews_supply, en) Record Oil Draw From US Emergency Reserve Drives Total Volumes to Two-Year Low - EnergyNow.com || Record Oil Draw From US Emergency Reserve Drives Total Volumes to Two-Year Low EnergyNow.com
+[8bf625dbab15] (2026-10-25T16:04:22+00:00, gnews_supply, en) STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow || STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October EnergyNow
+[c15356fdd49c] (2026-10-25T16:00:00+00:00, gnews_brent, en) Fuel prices unchanged for sixth week despite oil rise - Taipei Times || Fuel prices unchanged for sixth week despite oil rise Taipei Times
+[0f70a42b7a27] (2026-10-25T14:55:54+00:00, gnews_brent, en) Iraq sells 10 million barrels of crude at steep discounts - IraqiNews || Iraq sells 10 million barrels of crude at steep discounts IraqiNews
+[7a69eb178c1d] (2026-10-25T14:53:54+00:00, gnews_brent, en) Fed policy, Q2 earnings, crude oil prices among key market triggers next week - India Tribune - Chicago || Fed policy, Q2 earnings, crude oil prices among key market triggers next week India Tribune - Chicago
+[420d657692fe] (2026-10-25T14:28:21+00:00, gnews_supply, en) US Authorizes Release of 400,000 Barrels of Oil from Strategic Reserve - صحيفة مال || US Authorizes Release of 400,000 Barrels of Oil from Strategic Reserve صحيفة مال
+[4e9c1e8a1d6e] (2026-10-25T13:33:26+00:00, gnews_supply, en) IEA Research and Policy Grant for Early Career Researchers 2026 - Global South Opportunities || IEA Research and Policy Grant for Early Career Researchers 2026 Global South Opportunities
+[d3a42a83ec47] (2026-10-25T13:30:18+00:00, gnews_supply, en) Shafaq News..Najaf protesters mark anniversary of Iraq's 2019 uprising - شفق نيوز || Shafaq News..Najaf protesters mark anniversary of Iraq's 2019 uprising شفق نيوز
+
+请按系统规则输出 JSON。

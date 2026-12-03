@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-20 21:02（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-19，收盘序列（最近 6 根）：2026-10-12 106.65 → 2026-10-13 105.69 → 2026-10-14 106.06 → 2026-10-15 105.92 → 2026-10-16 109.86 → 2026-10-19 109.55；1 日 -0.28%，区间 +2.72%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[03cd4cdbeb17] (2026-10-20T12:46:34+00:00, gnews_brent, en) Brent crude oil rose to a five-month high, despite Trump's concessions to Russia - UA.NEWS
+[c9237a6103f7] (2026-10-20T12:40:32+00:00, gnews_brent, en) Oil Holds Middle East Risk Premium as Freight Rates Hit Records; China Output Data and India Ethanol Move in Focus - IndexBox
+[0020a4c69c35] (2026-10-20T12:25:09+00:00, gnews_brent, en) Current price of oil as of Oct. 20, 2026 - Fortune || Current price of oil as of Oct. 20, 2026 Fortune
+[ecbd02dbbb5e] (2026-10-20T12:10:19+00:00, gnews_brent, en) Oil prices rise sharply, with no relief in sight - Transport Topics || Oil prices rise sharply, with no relief in sight Transport Topics
+[1d208d403051] (2026-10-20T12:09:47+00:00, gnews_brent, en) Oil futures: Crude extends gains as Mideast tensions cut oil flows - Quantum Commodity Intelligence || Oil futures: Crude extends gains as Mideast tensions cut oil flows Quantum Commodity Intelligence
+[a394e3b201b1] (2026-10-20T11:42:56+00:00, gnews_brent, en) Why Is the WTI Oil Price Rising More than Brent Intraday? - Rigzone || Why Is the WTI Oil Price Rising More than Brent Intraday? Rigzone
+[47429ae24cf0] (2026-10-20T11:39:42+00:00, gnews_supply, en) IEA oil stocks release timing is up to individual members, chief says - Reuters || IEA oil stocks release timing is up to individual members, chief says Reuters
+[a8de42ff73ad] (2026-10-20T11:35:00+00:00, gnews_brent, en) Oil Prices Surge as Middle East Attacks Push Brent Above $111 and WTI Back Above $100 - EnergyNow.com
+[06270b37c277] (2026-10-20T11:14:19+00:00, gnews_brent, en) First Thing Today | Grains attempt bounce as crude rallies - Pro Farmer || First Thing Today | Grains attempt bounce as crude rallies Pro Farmer
+[3ff1d829f6c0] (2026-10-20T11:10:53+00:00, gnews_supply, en) Oil parked above $110 a barrel as IEA warns energy markets won’t return to normal next year - CNN
+[0b2c38815c28] (2026-10-20T11:10:07+00:00, gnews_supply, en) IEA ready to release additional oil from emergency reserves — Asharq Al-Awsat - UA.NEWS || IEA ready to release additional oil from emergency reserves — Asharq Al-Awsat UA.NEWS
+[95b8c7d88e2a] (2026-10-20T11:08:01+00:00, gnews_brent, en) Commerzbank Says Treasury Futures Strengthen, US Equity Futures Little Changed, Brent Oil Prices Near $110 A Barrel - Yahoo! Finance Canada
+[5bfd3098b68e] (2026-10-20T11:00:02+00:00, ft_commodities, en) How the Hormuz crisis could trigger a global ‘food shock’ || Report issues stark warning over the combined impact of geopolitical conflicts and one of the strongest ever El Niño events
+[ffcccffe25ff] (2026-10-20T10:55:08+00:00, gnews_supply, en) “No credible pathway for energy normalisation in 2027” – IEA chief - Montel News || “No credible pathway for energy normalisation in 2027” – IEA chief Montel News
+[8d1c8fa0fd5d] (2026-10-20T10:48:27+00:00, gnews_brent, en) U.S. oil surges to top $109, Brent crude at five-month high amid Mideast tensions - CNBC
+[3fa9f91f3641] (2026-10-20T10:37:00+00:00, investing_commodities, en) Gold Holds at a Crossroads Ahead of Fed Decision and Iran Developments
+[c70a4a8ba648] (2026-10-20T10:36:50+00:00, gnews_brent, en) Tech Jitters, Crude Prices Rattle Asian Stock Markets - Yahoo Finance || Tech Jitters, Crude Prices Rattle Asian Stock Markets Yahoo Finance
+[f29a413d1871] (2026-10-20T10:36:12+00:00, gnews_supply, en) IEA to consider further emergency oil releases if needed, says Birol - scanx.trade || IEA to consider further emergency oil releases if needed, says Birol scanx.trade
+[5825c01bac44] (2026-10-20T10:35:33+00:00, gnews_supply, en) IEA ready to go if further oil stocks release needed, chief says - marketscreener.com || IEA ready to go if further oil stocks release needed, chief says marketscreener.com
+[74af427937d3] (2026-10-20T10:33:33+00:00, gnews_supply, en) Oil markets unlikely to ease next year, says IEA chief Birol - Upstream Online || Oil markets unlikely to ease next year, says IEA chief Birol Upstream Online
+[d58d56d9315b] (2026-10-20T10:28:00+00:00, gnews_brent, en) Oil Above $100 a Barrel as Middle East Risks Persist - WSJ || Oil Above $100 a Barrel as Middle East Risks Persist WSJ
+[dde1a01a80cf] (2026-10-20T10:18:44+00:00, gnews_brent, en) Elice’s weak debut fuels AI concerns as oil prices climb - CoinDesk || Elice’s weak debut fuels AI concerns as oil prices climb CoinDesk
+[36bdb114373f] (2026-10-20T10:13:48+00:00, gnews_brent, en) Crude Oil Tops $100 - TradingView || Crude Oil Tops $100 TradingView
+[2f5333d3ad8c] (2026-10-20T10:10:22+00:00, gnews_brent, en) Germany Crude Oil Imports Jan-Aug 2026: Volume Down 0.6%, Value Up 21.7% - News and Statistics - IndexBox
+[7635f2fa7417] (2026-10-20T10:09:16+00:00, gnews_supply, en) Uganda seeks $169m from Opec Fund to rerail SGR - The EastAfrican || Uganda seeks $169m from Opec Fund to rerail SGR The EastAfrican
+[13d5ef806c8f] (2026-10-20T10:00:37+00:00, gnews_supply, en) IEA will consider further oil stocks release if needed, chief says - marketscreener.com || IEA will consider further oil stocks release if needed, chief says marketscreener.com
+[f4b700fb9210] (2026-10-20T09:51:21+00:00, gnews_brent, en) Brent Crude Reaches Five-Month High of $111.05 as Houthi Attack Claims Raise Supply Risks - Yahoo Finance UK
+[a03225aa26e4] (2026-10-20T09:49:54+00:00, gnews_brent, en) Brent Crude Hits Five-Month High as Houthi Attack Claims Raise Oil Supply Concerns - Yahoo Finance
+[8b6da739bb46] (2026-10-20T09:32:03+00:00, gnews_supply, en) Nigeria must drill deeper, revive old fields to arrest oil reserve decline - Businessday NG || Nigeria must drill deeper, revive old fields to arrest oil reserve decline Businessday NG
+[6138dae433c4] (2026-10-20T09:18:14+00:00, gnews_brent, en) Crude oil surges further amid Houthis attacks on Saudi energy targets and stalled US-Iran negotiations - investingLive
+[b2b445e82b46] (2026-10-20T09:00:45+00:00, gnews_brent, en) Oil Prices Rise with Brent Futures Above $110 a Barrel as Middle East Risks Persist -- Update - marketscreener.com
+[abad72c49e16] (2026-10-20T09:00:41+00:00, gnews_zh, zh) 美国原油(USOIL)10月20日上涨2.08%：你需要关注这些信息 - TradingKey || 美国原油(USOIL)10月20日上涨2.08%：你需要关注这些信息 TradingKey
+[2207dbb28fae] (2026-10-20T08:43:57+00:00, gnews_brent, en) Brent Crude Holds Firm as Geopolitical Risks Support Oil - TradingPedia || Brent Crude Holds Firm as Geopolitical Risks Support Oil TradingPedia
+[5b9090b35a70] (2026-10-20T08:33:48+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[d456c1bdf2c8] (2026-10-20T08:27:53+00:00, gnews_brent, en) Gas prices top $4 a gallon as Iran war triggers global oil shock - ABC30 Fresno || Gas prices top $4 a gallon as Iran war triggers global oil shock ABC30 Fresno
+[82b1603ecbac] (2026-10-20T08:14:21+00:00, gnews_brent, en) Oil Prices are Jumping and Markets Don't Care. That's Not Good. - tastylive || Oil Prices are Jumping and Markets Don't Care. That's Not Good. tastylive
+[45e20be7bd31] (2026-10-20T08:06:49+00:00, gnews_brent, en) Oil prices top $110 as traders weigh Middle East supply risks - Yahoo Finance UK || Oil prices top $110 as traders weigh Middle East supply risks Yahoo Finance UK
+[5cf60dcd465d] (2026-10-20T08:01:00+00:00, investing_commodities, en) Oil Futures Hold Higher Amid Prevailing Stances From Middle East
+[6e21ed54e36b] (2026-10-20T07:56:55+00:00, gnews_brent, en) Crude Oil Flashback: The $93 Trigger Is Hit, and Wave Five Is Next - Barchart.com || Crude Oil Flashback: The $93 Trigger Is Hit, and Wave Five Is Next Barchart.com
+[5366c75038c4] (2026-10-20T07:38:23+00:00, gnews_brent, en) What Overbought Brent Crude Means for the Energy Sector ETF - FOREX.com || What Overbought Brent Crude Means for the Energy Sector ETF FOREX.com
+[31f4c7a4ca64] (2026-10-20T07:35:33+00:00, gnews_supply, en) US crude oil stocks in strategic reserve fall to their lowest level since 1982 - Business Today || US crude oil stocks in strategic reserve fall to their lowest level since 1982 Business Today
+[62e0f2b17afb] (2026-10-20T07:30:00-05:00, oilprice_main, en) Asia’s Coal Prices To Stay High as Supply Drops and Demand Firms || Thermal coal prices in Asia are expected to stay elevated in the coming months as demand is strengthening in the ongoing gas-to-coal switch, while supply from China and Indonesia is falling, Fitch Ratings said in a report. Coal prices in Ch
+[df5d9a0b4960] (2026-10-20T07:28:45+00:00, gnews_brent, en) Brent Oil Prices Face Higher-for-Longer Risk as Iran War Drags On - FXEmpire || Brent Oil Prices Face Higher-for-Longer Risk as Iran War Drags On FXEmpire
+[53593c20540b] (2026-10-20T07:09:44+00:00, gnews_brent, en) Asian refiners use smaller tankers, buy delivered crude as freight rates soar - Reuters || Asian refiners use smaller tankers, buy delivered crude as freight rates soar Reuters
+[da25f37d2112] (2026-10-20T06:51:55+00:00, gnews_brent, en) Oil Price Forecast: Brent Nears $110 as Middle East Supply Risks Persist - FXEmpire || Oil Price Forecast: Brent Nears $110 as Middle East Supply Risks Persist FXEmpire
+[60e4b7ec948c] (2026-10-20T06:30:00-05:00, oilprice_main, en) Copper Needs $332 Billion in New Mines to Avoid Deficit, BloombergNEF Says || While nine out of ten key energy transition metals are back on track to deliver sufficient supply by 2050, a total of $332 billion of investment is needed in new copper mines to avoid a looming copper deficit that could slow electrification
+[642e312d1fdd] (2026-10-20T06:20:02+00:00, gnews_brent, en) Brent crude holds near five-month high on Middle East tension - CNBC || Brent crude holds near five-month high on Middle East tension CNBC
+[6a347204fee0] (2026-10-20T05:30:00-05:00, oilprice_main, en) China Moves to Rein In Its Booming Hydrogen Industry || China is eager to avoid overcapacity in yet another clean energy sector as it looks to curb excess hydrogen production amid overheated investments in projects. Over the past years, China, the world’s top solar equipment manufacturer, has gr
+[e2ebfc8a56a4] (2026-10-20T04:52:00+00:00, investing_commodities, en) The Commodities Feed: Sustained Middle East Flows Fail to Dent Oil Prices
+[fda167ca1b7a] (2026-10-20T04:33:22+00:00, gnews_supply, en) PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso - EnergyNow.com || PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso EnergyNow.com
+[d8efaebeee84] (2026-10-20T04:30:00-05:00, oilprice_main, en) Oil-Rich Alberta Votes to Stay in Canada in Historic Referendum || Albertans have rejected a proposal to move toward a separation from Canada, according to early results of the referendum held on Monday, as voters gave the federal government a boost to national unity. Residents of Canada’s oil province hav
+[4ccd231ce995] (2026-10-20T04:20:24+00:00, gnews_supply, en) OPEC Oil Demand Outlook: 2026 Growth, 2027 Rebound - News and Statistics - IndexBox || OPEC Oil Demand Outlook: 2026 Growth, 2027 Rebound - News and Statistics IndexBox
+[ddcfde2071c7] (2026-10-20T04:06:39+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-20T04:06:17+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[33e8e18519b4] (2026-10-20T04:03:25+00:00, ft_commodities, en) Japan ‘months’ from running out of critical rare earth as China squeezes supply || Tokyo asks US to help convince Beijing to ease chokehold on yttrium and avert manufacturing shutdown
+[8c4aa471c996] (2026-10-20T04:00:19+00:00, ft_commodities, en) Iran war tilts balance of global oil power towards Americas || Countries from Canada to Argentina have seen surge in investment and production as buyers rush to replace supply lost to Hormuz disruption
+[09ca2fac6c91] (2026-10-20T03:15:00-05:00, oilprice_main, en) Trump Announces $8 Billion in Emergency Diesel Relief for U.S. Farmers || The U.S. Department of Agriculture will provide $8 billion in diesel fuel relief to American farmers for this year’s harvest season, to be distributed as one-time payments to eligible candidates. “This $8 billion investment will help bring 
+[3300fedc5a4f] (2026-10-20T02:00:00-05:00, oilprice_main, en) Asian LNG Prices Surge Past $30 as Middle East Shipping Risks Escalate || Liquefied natural gas prices on the Asian spot market topped $30 per million British thermal units for the first time since December 2022, Bloomberg reported earlier today. The price jump follows a report about a strike on an LNG tanker in 
+[86c6c9f5f46e] (2026-10-20T01:33:00+00:00, gnews_brent, en) Gold eases as higher oil prices stoke inflation concerns - Reuters || Gold eases as higher oil prices stoke inflation concerns Reuters
+[97b0bd731287] (2026-10-20T01:01:07+00:00, gnews_brent, en) 10-Year yield rises as WTI Crude Oil futures top $104. - CME Group || 10-Year yield rises as WTI Crude Oil futures top $104. CME Group
+
+请按系统规则输出 JSON。

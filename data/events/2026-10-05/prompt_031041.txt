@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-05 03:10（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-02，收盘序列（最近 6 根）：2026-09-25 104.32 → 2026-09-28 105.28 → 2026-09-29 102.59 → 2026-09-30 103.53 → 2026-10-01 102.31 → 2026-10-02 102.25；1 日 -0.06%，区间 -1.98%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[453e295cc12b] (2026-10-04T18:20:06+00:00, gnews_brent, en) Crude Oil Price in Focus as Saudi Arabia-Houthi, US-Iran, Ukraine-Russia Tensions Escalate - benzinga.com
+[011596c1313a] (2026-10-04T17:48:11+00:00, gnews_brent, en) Oil Prices Lower On G-7 Fuel Release Plan - WSJ || Oil Prices Lower On G-7 Fuel Release Plan WSJ
+[1c29e149ede5] (2026-10-04T17:47:39+00:00, gnews_brent, en) Major oil exporters agree to keep production steady in November - Bozeman Daily Chronicle || Major oil exporters agree to keep production steady in November Bozeman Daily Chronicle
+[548a95165f60] (2026-10-04T17:31:27+00:00, gnews_brent, en) Big boost for global economy as OPEC+ cartel agrees to keep oil production steady amid attacks in Gulf - India.com
+[bf4e985bd249] (2026-10-04T17:25:50+00:00, gnews_brent, en) Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm - FXEmpire || Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm FXEmpire
+[352c78994d79] (2026-10-04T17:13:39+00:00, gnews_supply, en) Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures, New Oil Investment - EnergyNow.com
+[bc9000f109a5] (2026-10-04T17:10:05+00:00, gnews_supply, en) Iraq, OPEC+ members agree to keep oil production unchanged - IraqiNews || Iraq, OPEC+ members agree to keep oil production unchanged IraqiNews
+[76f224d27045] (2026-10-04T17:01:35+00:00, gnews_brent, en) Iraq transits 2M barrels past Hormuz on VLCC in decades-first shipping shift - IraqiNews || Iraq transits 2M barrels past Hormuz on VLCC in decades-first shipping shift IraqiNews
+[767f5d378a28] (2026-10-04T16:40:46+00:00, gnews_supply, en) OPEC+ to keep oil output unchanged for second straight month in November - United News of Bangladesh || OPEC+ to keep oil output unchanged for second straight month in November United News of Bangladesh
+[ec165979e0e0] (2026-10-04T16:00:00+00:00, gnews_brent, en) Domestic gasoline, diesel prices to stay unchanged - Taipei Times || Domestic gasoline, diesel prices to stay unchanged Taipei Times
+[12d420ebed21] (2026-10-04T15:58:10+00:00, gnews_brent, en) US Seized a Ship with Crude Oil That Was Headed to Cuba and Sent It to Mexico - Mexico Solidarity Media || US Seized a Ship with Crude Oil That Was Headed to Cuba and Sent It to Mexico Mexico Solidarity Media
+[a26f7005b712] (2026-10-04T15:49:26+00:00, gnews_brent, en) Who is Jay Clayton, the man leading Trump’s AI push? - TRT World || Who is Jay Clayton, the man leading Trump’s AI push? TRT World
+[528398c767da] (2026-10-04T15:45:43+00:00, gnews_supply, en) G7 agrees to coordinated 100 million barrel release to stabilise energy markets - Gulf Business
+[9fbfee124dab] (2026-10-04T15:45:00+00:00, gnews_brent, en) Iraq ships its oil through Strait of Hormuz as US-Iran war chokes exports - thenationalnews.com || Iraq ships its oil through Strait of Hormuz as US-Iran war chokes exports thenationalnews.com
+[9b8a727b5055] (2026-10-04T15:45:00+00:00, gnews_supply, en) Opec agrees to keep oil output targets steady - Irish Examiner || Opec agrees to keep oil output targets steady Irish Examiner
+[bd0d7c46c9a3] (2026-10-04T15:41:46+00:00, gnews_brent, en) Crude Oil Cuts Losses as Traders Eye G-7 Fuel Release - WSJ || Crude Oil Cuts Losses as Traders Eye G-7 Fuel Release WSJ
+[ef45ceaf66c4] (2026-10-04T15:07:47+00:00, gnews_supply, en) OPEC+ Decides To Keep Its Oil Supply Frozen in November - teleSUR English || OPEC+ Decides To Keep Its Oil Supply Frozen in November teleSUR English
+[6c0fba874180] (2026-10-04T14:03:45+00:00, gnews_brent, en) Diesel Shortage: PIF Energy Plan $2bn Investment in 15 Oil Tankers - - Insurance Edge || Diesel Shortage: PIF Energy Plan $2bn Investment in 15 Oil Tankers - Insurance Edge
+[ea2a24471fd6] (2026-10-04T14:03:31+00:00, gnews_supply, en) OPEC+ To Maintain Oil Output Levels Unchanged In November - BusinessToday Malaysia || OPEC+ To Maintain Oil Output Levels Unchanged In November BusinessToday Malaysia
+[7f603c68c2b6] (2026-10-04T13:52:46+00:00, gnews_supply, en) OPEC Plus Delays Production Review Following Middle East Conflict - suaragarut.id || OPEC Plus Delays Production Review Following Middle East Conflict suaragarut.id
+[3fe5f7fc0fc4] (2026-10-04T13:49:35+00:00, gnews_supply, en) OPEC+: No Change to Production Quotas for November - دزاير تيوب || OPEC+: No Change to Production Quotas for November دزاير تيوب
+[f6553e8ed247] (2026-10-04T13:47:23+00:00, gnews_supply, en) IEA releases 80% of pledged 400 million barrels | Tap to know more | Inshorts - Inshorts || IEA releases 80% of pledged 400 million barrels | Tap to know more | Inshorts Inshorts
+[dfc95c1db0b0] (2026-10-04T13:28:09+00:00, gnews_brent, en) Most Gulf shares end higher on firmer oil, US rate bets - Reuters || Most Gulf shares end higher on firmer oil, US rate bets Reuters
+[a700e7b5416a] (2026-10-04T13:25:38+00:00, gnews_supply, en) OPEC+ to keep oil output targets unchanged in November: Report - ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي || OPEC+ to keep oil output targets unchanged in November: Report ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي
+[d7e3a9a4330d] (2026-10-04T13:06:59+00:00, gnews_brent, en) OPEC+ holds November oil output targets steady amid supply squeeze (CO1:COM:Commodity) - Seeking Alpha
+[f6891bd59b92] (2026-10-04T13:01:00+00:00, gnews_supply, en) OPEC+ agree to keep oil output level unchanged for November - Saudi Gazette || OPEC+ agree to keep oil output level unchanged for November Saudi Gazette
+[e8d01bde6f91] (2026-10-04T13:00:00+00:00, gnews_supply, en) IEA’s Birol says oil prices starting to fall after reserve release decision - Malaya Business Insight || IEA’s Birol says oil prices starting to fall after reserve release decision Malaya Business Insight
+[9f8cc55a2115] (2026-10-04T12:56:46+00:00, gnews_brent, en) The G7 has agreed to release 100 million barrels of oil and reserve diesel over the next four months.. - 매일경제
+[6fbbd63efa51] (2026-10-04T12:54:18+00:00, gnews_brent, en) OPEC+ agrees to keep November oil output targets steady - CNBC || OPEC+ agrees to keep November oil output targets steady CNBC
+[39c50f919475] (2026-10-04T12:45:20+00:00, gnews_brent, en) Iraq Moves 2 Million Barrels of Oil Beyond Hormuz... - jordannews.jo || Iraq Moves 2 Million Barrels of Oil Beyond Hormuz... jordannews.jo
+[9b4576974631] (2026-10-04T12:31:20+00:00, gnews_brent, en) RBI May Hike Repo Rate In October As Inflation, Oil Risks Rise - tradingview.com || RBI May Hike Repo Rate In October As Inflation, Oil Risks Rise tradingview.com
+[fee3456055cf] (2026-10-04T12:30:29+00:00, gnews_brent, en) Opec+ Leaves November Oil Production Targets Unchanged, Extends October Pause - News and Statistics - indexbox.io
+[aa6403bfd931] (2026-10-04T12:01:29+00:00, gnews_brent, en) RBI's Rate Decision, Crude Oil, Global Bond Yields to Drive Market Trends - Rediff || RBI's Rate Decision, Crude Oil, Global Bond Yields to Drive Market Trends Rediff
+[b5959f4ab4b2] (2026-10-04T12:00:00-05:00, oilprice_main, en) Floating Power Plants Are Opening a New Energy Frontier || The renewable revolution is running out of space. Utility-scale solar and wind farms take up enormous tracts of land and are facing increasing legal pushback from many of the communities where their development is planned. However, an enorm
+[b6cbe8372bb6] (2026-10-04T11:42:36+00:00, gnews_brent, en) Opec+ keeps oil output targets unchanged for November - thenationalnews.com || Opec+ keeps oil output targets unchanged for November thenationalnews.com
+[9431eb2315a7] (2026-10-04T11:37:34+00:00, gnews_supply, en) IEA Releases 325M Barrels of Emergency Oil as G7 Adds 100M - Menafn || IEA Releases 325M Barrels of Emergency Oil as G7 Adds 100M Menafn
+[dc619527eccc] (2026-10-04T11:33:20+00:00, gnews_supply, en) G7 Unveils 100 mmbbl Reserve Release to Ease Energy Market Pressures - Egypt Oil & Gas || G7 Unveils 100 mmbbl Reserve Release to Ease Energy Market Pressures Egypt Oil & Gas
+[0471f8c92222] (2026-10-04T11:32:00+00:00, gnews_supply, en) OPEC, Allies Hold Oil Output Steady Amid Middle East Tensions - WSJ || OPEC, Allies Hold Oil Output Steady Amid Middle East Tensions WSJ
+[ae3191f1c24a] (2026-10-04T11:26:23+00:00, gnews_brent, en) OPEC+ To Keep Oil Quotas Unchanged In November As Iran War Continues To Impact Output, Keeping Crude Prices On The Boil: Report - TradingView
+[b7555c8463ab] (2026-10-04T11:14:15+00:00, gnews_supply, en) Organization of the Petroleum Exporting Countries - Organization of the Petroleum Exporting Countries || Organization of the Petroleum Exporting Countries Organization of the Petroleum Exporting Countries
+[64c09ad59f0f] (2026-10-04T09:54:13+00:00, gnews_brent, en) G7 to release 100 million barrels of oil and diesel, will it curb prices? - Al Jazeera || G7 to release 100 million barrels of oil and diesel, will it curb prices? Al Jazeera
+[1d3514c79830] (2026-10-04T09:50:59+00:00, gnews_brent, en) G-7 oil, diesel reserve release seen as short-term relief only - Daily Sabah || G-7 oil, diesel reserve release seen as short-term relief only Daily Sabah
+[f16396a9388a] (2026-10-04T09:45:01+00:00, gnews_brent, en) Iraq Reports Export of Two Million Barrels of Crude Oil Through Strait of Hormuz - 8AM Media
+[a86b34545a18] (2026-10-04T09:25:50+00:00, gnews_supply, en) IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com || IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com
+[cce5a86979d7] (2026-10-04T09:23:24+00:00, gnews_supply, en) G7 and IEA release oil reserves amid global energy crisis - Daily Times || G7 and IEA release oil reserves amid global energy crisis Daily Times
+[4d50999aa2ae] (2026-10-04T09:20:24+00:00, gnews_brent, en) G7 to Release 100 Million Barrels of Diesel and Crude After Trump Pressure - bloomingbit || G7 to Release 100 Million Barrels of Diesel and Crude After Trump Pressure bloomingbit
+[ecfdd7d1fc68] (2026-10-04T09:10:26+00:00, gnews_brent, en) 325 Million Barrels Released From IEA Strategic Crude Oil Reserves As West Asia Supply Disruptions Continue - Swarajya
+[b604eeebaaca] (2026-10-04T09:00:07+00:00, ft_commodities, en) US to receive potash shipment from Belarus as relations thaw || Washington has begun to ease sanctions on Minsk in exchange for the release of political prisoners
+[6c98794b0c8c] (2026-10-04T08:50:09+00:00, gnews_supply, en) OPEC Set to Keep Quotas Steady in November, Delegates Say - livemint.com || OPEC Set to Keep Quotas Steady in November, Delegates Say livemint.com
+[cff976ba248e] (2026-10-04T08:01:49+00:00, gnews_brent, en) Iraq moves to give state oil marketer SOMO greater flexibility in crude sales - middle-east-online.com || Iraq moves to give state oil marketer SOMO greater flexibility in crude sales middle-east-online.com
+[20ffb7ef5e09] (2026-10-04T07:53:24+00:00, gnews_supply, en) OPEC+ Set to Keep November Oil Output Targets Steady, Sources Say - themoscowtimes.com || OPEC+ Set to Keep November Oil Output Targets Steady, Sources Say themoscowtimes.com
+[0478d98ab885] (2026-10-04T07:17:46+00:00, gnews_brent, en) Shafaq News..EIA: US records zero crude imports from Iraq - شفق نيوز || Shafaq News..EIA: US records zero crude imports from Iraq شفق نيوز
+[b79a9964bb9f] (2026-10-04T07:14:03+00:00, gnews_supply, en) IEA chief says over 80% of emergency oil stocks already released - Yeni Şafak English || IEA chief says over 80% of emergency oil stocks already released Yeni Şafak English
+[d2b65da122ac] (2026-10-04T06:33:00+00:00, gnews_supply, en) 325 million barrels of oil released from strategic reserves: International Energy Agency - The Economic Times
+[a9e2edf004b8] (2026-10-04T06:31:00+00:00, gnews_supply, en) IEA: 325 Million Barrels Released From Strategic Reserves - srpske.rs || IEA: 325 Million Barrels Released From Strategic Reserves srpske.rs
+[92ea1c20775f] (2026-10-04T05:47:08+00:00, gnews_supply, en) 325 mln barrels of oil released from strategic reserves: IEA - bastillepost.com || 325 mln barrels of oil released from strategic reserves: IEA bastillepost.com
+[430e6cbde78f] (2026-10-04T05:31:31+00:00, gnews_brent, en) Iraq Transfers Two Million Barrels of Crude Oil Outside the Strait of Hormuz - yaffaps.com || Iraq Transfers Two Million Barrels of Crude Oil Outside the Strait of Hormuz yaffaps.com
+[a711d301cb7e] (2026-10-04T05:30:41+00:00, gnews_supply, en) IEA releases about 325 million barrels amid West Asia conflict - NewsBytes || IEA releases about 325 million barrels amid West Asia conflict NewsBytes
+[3a64d11c27b7] (2026-10-04T04:46:27+00:00, gnews_brent, en) Iraq’s state tanker firm moves crude through Hormuz strait - Investing.com || Iraq’s state tanker firm moves crude through Hormuz strait Investing.com
+[32f4ff9c8a2f] (2026-10-04T04:34:08+00:00, gnews_supply, en) Wang Chuanfu: Oil Will Eventually Run Out - IEA Forecasts 6 Million Barrels Daily Oil Surplus After 2027 - eu.36kr.com
+
+请按系统规则输出 JSON。

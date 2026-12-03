@@ -1,0 +1,187 @@
+{
+ "date": "2026-11-06",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 14,
+ "event_score": -0.405,
+ "run_at_utc": "2026-11-06T02:26:36.789880+00:00",
+ "prompt_sha16": "a8820623fd83c1ab",
+ "raw_sha16": "c11293618bdb93af",
+ "events": [
+  {
+   "event": "中东原油出口超过战前水平，但油轮袭击增加",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "860bceb7def3"
+   ],
+   "evidence_quote": "Middle East crude oil exports exceed pre-war levels but tanker attacks increase"
+  },
+  {
+   "event": "高油价抑制需求，供应过剩迹象显现",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "7d92b823c928"
+   ],
+   "evidence_quote": "As high oil prices curb demand, fresh signs of glut appear"
+  },
+  {
+   "event": "中东和平前景升温，油价周线大幅下跌",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6ed023ca7674"
+   ],
+   "evidence_quote": "Oil Heads for Steep Weekly Loss as Mideast Peace Prospects Rise"
+  },
+  {
+   "event": "美国中期选举结果出炉后油价跌至两个月低点",
+   "category": "宏观",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6b3bb7b8961c"
+   ],
+   "evidence_quote": "Oil prices hit two-month low following decisive midterm election results"
+  },
+  {
+   "event": "IEA下调2026年供应预测，霍尔木兹海峡重开仍无进展",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "a86b34545a18"
+   ],
+   "evidence_quote": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive"
+  },
+  {
+   "event": "新的油轮袭击推动油价反弹",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "f8522eeb35b1",
+    "6d6488db0748"
+   ],
+   "evidence_quote": "Fresh tanker attacks prompt rebound in oil prices"
+  },
+  {
+   "event": "欧盟与IEA协调G7释放石油库存以缓解能源价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "06c647b64e31",
+    "4629c7d9392b"
+   ],
+   "evidence_quote": "EU coordinates with IEA on G7 oil stock releases to ease energy prices"
+  },
+  {
+   "event": "JPMorgan估计全球油市正回归供应过剩",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b4c6955c5012"
+   ],
+   "evidence_quote": "JPMorgan estimates that the global oil market is returning to a surplus"
+  },
+  {
+   "event": "伊朗南帕尔斯气田遭袭后布伦特原油跳涨",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "2d8ffabd2f5a"
+   ],
+   "evidence_quote": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，并借出4520万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "3a1257469fc6",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "IEA称伊朗战争导致全球油市供不应求",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "100f1c74ef20",
+    "f8d867c9e8ca"
+   ],
+   "evidence_quote": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says"
+  },
+  {
+   "event": "摩根士丹利在美伊和平协议后下调油价预测",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f645b38c65cf"
+   ],
+   "evidence_quote": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal"
+  },
+  {
+   "event": "OPEC再次下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "b7d1a6628d55"
+   ],
+   "evidence_quote": "OPEC Again Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "布伦特原油跌破每桶95美元",
+   "category": "其他",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "620633bef0a0"
+   ],
+   "evidence_quote": "Brent crude oil drops below $95 per barrel"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,119 @@
+{
+ "date": "2026-11-02",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 7,
+ "event_score": 0.145,
+ "run_at_utc": "2026-11-02T03:51:17.080418+00:00",
+ "prompt_sha16": "6eadcbe86ff9bda5",
+ "raw_sha16": "fb6f2ec9f5ee93c6",
+ "events": [
+  {
+   "event": "美伊和谈与卡塔尔斡旋推进，伊朗提出两天内重开霍尔木兹海峡方案，油价下跌逾1%",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.7,
+   "confidence": 0.75,
+   "horizon_hours": 24,
+   "source_ids": [
+    "6ced5ea4d05a",
+    "0a8a1747532a",
+    "faed1018be2b",
+    "cfe1b3a8b923",
+    "81d61719472d",
+    "5439a2582614",
+    "0d583f31c841",
+    "d04e05427e8d",
+    "d1e58c025708",
+    "10810a3e434b"
+   ],
+   "evidence_quote": "Oil slips as Iran says Qatar-brokered plan could reopen Hormuz in two days"
+  },
+  {
+   "event": "OPEC+连续第三个月维持12月产量目标不变，2027年配额决定推迟至11月29日",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.4,
+   "confidence": 0.8,
+   "horizon_hours": 72,
+   "source_ids": [
+    "4744286d1e5d",
+    "ceb086fc034a",
+    "67e6fc37308b",
+    "7340c9508b45",
+    "6ceda7d262cd",
+    "91bd5f8043be",
+    "5762ab737153",
+    "8b5ae8e5fc5d",
+    "1221c0cbdb13",
+    "b2f440b92af4",
+    "0e7afeb67f97"
+   ],
+   "evidence_quote": "OPEC+ to maintain oil output for 3rd consecutive month in December"
+  },
+  {
+   "event": "伊朗革命卫队拦截四艘油轮，霍尔木兹附近有船只起火，阿曼救起25人",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "480fc2713f34",
+    "4f256d4377ad"
+   ],
+   "evidence_quote": "Oman rescues 25 from burning ship as Iran Guards halt four tankers"
+  },
+  {
+   "event": "IEA下调2026年供应预测，并称将加速释放储备、仍有1亿桶待释放",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a86b34545a18",
+    "12a024e7953f"
+   ],
+   "evidence_quote": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive"
+  },
+  {
+   "event": "乌克兰72小时内打击俄罗斯10%炼油产能",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "4425dcee8f9a"
+   ],
+   "evidence_quote": "Ukraine Hits 10% of Russia’s Oil Refining Capacity in Just 72 Hours"
+  },
+  {
+   "event": "伊拉克经土耳其石油出口达50万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.25,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a7c8c3c969b6"
+   ],
+   "evidence_quote": "Iraq’s oil exports via Turkiye reach 500,000 bpd"
+  },
+  {
+   "event": "库欣库存跟随全国库存下降",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "9251aa8a0714"
+   ],
+   "evidence_quote": "Cushing Hub oil inventories follow national decline"
+  }
+ ],
+ "dropped": []
+}

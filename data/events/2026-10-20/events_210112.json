@@ -1,0 +1,139 @@
+{
+ "date": "2026-10-20",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 9,
+ "event_score": 0.92,
+ "run_at_utc": "2026-10-20T13:01:16.175356+00:00",
+ "prompt_sha16": "13b660845832cad3",
+ "raw_sha16": "93adb35d0db8d7c5",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特能源目标、美伊谈判停滞，中东供应风险推升布伦特至五个月高位约111美元",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.75,
+   "horizon_hours": 24,
+   "source_ids": [
+    "f4b700fb9210",
+    "a03225aa26e4",
+    "6138dae433c4",
+    "8d1c8fa0fd5d",
+    "a8de42ff73ad",
+    "1d208d403051"
+   ],
+   "evidence_quote": "Brent Crude Reaches Five-Month High of $111.05 as Houthi Attack Claims Raise Supply Risks"
+  },
+  {
+   "event": "霍尔木兹海峡供应受威胁，运费创纪录，亚洲炼厂改用小型油轮",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f91a68215f03",
+    "53593c20540b",
+    "c9237a6103f7"
+   ],
+   "evidence_quote": "threats to supplies through the Strait of Hormuz"
+  },
+  {
+   "event": "IEA称必要时准备进一步释放紧急石油储备，释放时点由各成员国决定",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "47429ae24cf0",
+    "0b2c38815c28",
+    "f29a413d1871",
+    "5825c01bac44",
+    "13d5ef806c8f",
+    "198db5cdf9d4",
+    "e3f59d553e79"
+   ],
+   "evidence_quote": "IEA ready to release additional oil from emergency reserves"
+  },
+  {
+   "event": "IEA署长称能源市场明年不会恢复正常，2027年也无可信正常化路径",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.65,
+   "horizon_hours": 168,
+   "source_ids": [
+    "ffcccffe25ff",
+    "74af427937d3",
+    "3ff1d829f6c0"
+   ],
+   "evidence_quote": "No credible pathway for energy normalisation in 2027"
+  },
+  {
+   "event": "OPEC+维持10月产量政策不变",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "8bf625dbab15"
+   ],
+   "evidence_quote": "OPEC+ Keeps Oil Output Policy Unchanged for October"
+  },
+  {
+   "event": "美国战略原油储备降至1982年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "31f4c7a4ca64",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "US crude oil stocks in strategic reserve fall to their lowest level since 1982"
+  },
+  {
+   "event": "观点文章称阿联酋退出削弱OPEC影响力、或引发价格战",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.35,
+   "horizon_hours": 72,
+   "source_ids": [
+    "fda167ca1b7a"
+   ],
+   "evidence_quote": "UAE Exit Strips OPEC of Clout, Risks Bitter Price War"
+  },
+  {
+   "event": "全球柴油短缺持续，IEA加快紧急库存释放",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "4f2f757ea859"
+   ],
+   "evidence_quote": "IEA speeds up emergency stock releases as the global diesel shortage persists"
+  },
+  {
+   "event": "伊朗战争推动美国汽油价格突破4美元/加仑",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0f14f714cc5d",
+    "df5d9a0b4960"
+   ],
+   "evidence_quote": "Gas prices top $4 a gallon as Iran war triggers global oil shock"
+  }
+ ],
+ "dropped": []
+}

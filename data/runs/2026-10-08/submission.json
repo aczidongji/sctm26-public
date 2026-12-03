@@ -1,0 +1,50 @@
+{
+ "row": {
+  "anchor": 104.28,
+  "pred_price": 104.28,
+  "chg_pct": -0.0,
+  "label": 0,
+  "position": 0.02,
+  "flag": "OK",
+  "signal": -0.12283390894623164,
+  "sigma": 0.028709416589370644,
+  "note": "",
+  "review_pass": true,
+  "anchor_date": "2026-10-08",
+  "anchor_src": "manual",
+  "cap_mult": 1.0,
+  "profile": "price",
+  "beijing_at": "2026-10-10 11:55",
+  "window_ok": true,
+  "consistency": "",
+  "shadow": [
+   "  独立源: cnbc:@LCO.1 同日 104.28 → 与 Yahoo **一致**（仅传输路径冗余，非独立结算价，§18）",
+   "  事件卡: 15 个（影子分 -0.910，**不改数值**）｜最要紧：飓风Isaias导致美国墨西哥湾逾70%原油产量停产（约146万桶/日）",
+   "  电子盘: ⚠ 建议过期（2026-10-09），11:40 前应重跑 `asian_check.py`（§20）"
+  ],
+  "run_at": "2026-10-10T03:55:28Z"
+ },
+ "cfg": {
+  "profile": "price",
+  "vp": {
+   "a_w": 0.0,
+   "gate": 0.0,
+   "a_m": 0.5,
+   "a_d": 0.0,
+   "series": "WTTSTUS1"
+  },
+  "k": 0.0,
+  "eps": 0.01,
+  "lag": 0,
+  "lm": "pred",
+  "cap": 0.1,
+  "hyst": 1.0,
+  "minpos": 0.02,
+  "voltgt": false,
+  "cost": 0.0
+ },
+ "primitives": {
+  "anchor": 104.28,
+  "flag": "OK"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "date": "2026-10-21",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 14,
+ "event_score": 0.135,
+ "run_at_utc": "2026-10-21T03:40:06.627062+00:00",
+ "prompt_sha16": "fb24037180356cca",
+ "raw_sha16": "a9fc8d29b8c2ee22",
+ "events": [
+  {
+   "event": "IEA署长称油市明年几无正常化可能，并下调2026供应预测、警告供应低于需求",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 72,
+   "source_ids": [
+    "5ec6d9bc5914",
+    "a86b34545a18",
+    "100f1c74ef20",
+    "830c2e0bc965",
+    "d6c5a701c029"
+   ],
+   "evidence_quote": "IEA chief sees little chance of oil market 'normalisation' next year"
+  },
+  {
+   "event": "IEA称必要时准备进一步协调释放紧急石油储备",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "198db5cdf9d4",
+    "d378a322c45f",
+    "59b9c1188878"
+   ],
+   "evidence_quote": "IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says"
+  },
+  {
+   "event": "美伊新提案传闻引发伊朗和平谈判预期，油价自五个月高位回落",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "63080341e9b4",
+    "aa7a149bf982",
+    "8aa1e31aed5a",
+    "ea5598b529cd",
+    "4bd24c6025c6"
+   ],
+   "evidence_quote": "Crude off 5-mth highs as new US-Iran proposals flagged"
+  },
+  {
+   "event": "中东紧张与胡塞武装袭击威胁船运，布伦特一度上破110美元",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "0128388fcba7",
+    "d573ad41b604",
+    "40ce7ea1d5d8",
+    "7a0bf4bfe635"
+   ],
+   "evidence_quote": "Brent crude tops $110 as Middle East tensions threaten shipments"
+  },
+  {
+   "event": "霍尔木兹海峡重开无望，油轮运费创纪录",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "11e765b57d2f",
+    "ec3e9ceb5c7c",
+    "58623e56c9e8"
+   ],
+   "evidence_quote": "Attacks, Altered Crude Flows, Unbalanced Fleets Push Tanker Freight Rates to Record Levels"
+  },
+  {
+   "event": "API显示美国原油库存上周减少493万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.35,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "a34277b20e57",
+    "f40be68cf624"
+   ],
+   "evidence_quote": "crude oil inventories in the United States fell by 4.93 million barrels"
+  },
+  {
+   "event": "另有报道称原油库存降幅不及预期，影响市场情绪",
+   "category": "库存",
+   "direction": -1,
+   "strength": 0.25,
+   "confidence": 0.4,
+   "horizon_hours": 24,
+   "source_ids": [
+    "b85a23daf9a6"
+   ],
+   "evidence_quote": "Crude Oil Inventories Fall Less Than Expected, Impacting Market Sentiment"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "ccd4bf8e45a8",
+    "5d7fdf93b0eb"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "OPEC下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d6f7c1e2eea6"
+   ],
+   "evidence_quote": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "OPEC+原油产量因沙特回流中东而增长",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "30266f916f89",
+    "1ca5991252f4"
+   ],
+   "evidence_quote": "Opec-Plus: Crude Output Grows on Saudi Shift Back to Mideast Gulf"
+  },
+  {
+   "event": "阿联酋油长称退出OPEC后可加快投资",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.25,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "487bb14489ac"
+   ],
+   "evidence_quote": "UAE Oil Head Says OPEC Exit Gives Ability to Speed Up Investment"
+  },
+  {
+   "event": "中国原油进口转向伊拉克、巴西，伊朗份额萎缩",
+   "category": "需求",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.45,
+   "horizon_hours": 48,
+   "source_ids": [
+    "085d56070939"
+   ],
+   "evidence_quote": "China's Crude Imports Shift to Iraq, Brazil as Iran Shrinks"
+  },
+  {
+   "event": "南美非OPEC+产量与出口上升",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d9cbf52dc4f9"
+   ],
+   "evidence_quote": "South America Cranks Up Oil Output, Exports"
+  },
+  {
+   "event": "分析师上调油价展望，地缘风险与供应过剩担忧并存",
+   "category": "其他",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f72f2c7b5c6f"
+   ],
+   "evidence_quote": "Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside"
+  }
+ ],
+ "dropped": []
+}

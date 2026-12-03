@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-11-06 10:29（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-11-05，收盘序列（最近 6 根）：2026-10-29 114.88 → 2026-10-30 117.64 → 2026-11-02 104.77 → 2026-11-03 103.60 → 2026-11-04 94.62 → 2026-11-05 98.29；1 日 +3.88%，区间 -14.44%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[860bceb7def3] (2026-11-06T02:24:41+00:00, gnews_brent, en) FILE PHOTO: Middle East crude oil exports exceed pre-war levels but tanker attacks increase - The Daily News | Texas' Oldest Newspaper
+[7d92b823c928] (2026-11-06T02:04:00+00:00, gnews_brent, en) As high oil prices curb demand, fresh signs of glut appear - Reuters || As high oil prices curb demand, fresh signs of glut appear Reuters
+[5b9090b35a70] (2026-11-06T01:39:05+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[cec55e4087b6] (2026-11-06T01:25:00+00:00, gnews_brent, en) Brent oil may end bounce around $100.50 - TradingView || Brent oil may end bounce around $100.50 TradingView
+[6ed023ca7674] (2026-11-06T01:19:00+00:00, gnews_brent, en) Oil Heads for Steep Weekly Loss as Mideast Peace Prospects Rise - Bloomberg.com || Oil Heads for Steep Weekly Loss as Mideast Peace Prospects Rise Bloomberg.com
+[edd28e307f7b] (2026-11-06T01:00:00+00:00, gnews_brent, en) Oil Rebounds Toward $100 as Democrats' Sweep Rattles Energy Stocks - Crude Oil Prices Today | OilPrice.com || Oil Rebounds Toward $100 as Democrats' Sweep Rattles Energy Stocks Crude Oil Prices Today | OilPrice.com
+[3ddfe9ecdf28] (2026-11-06T00:00:00+00:00, gnews_brent, en) U.S. Shale Giants Hold Back on Drilling Despite Higher Oil Prices - Crude Oil Prices Today | OilPrice.com || U.S. Shale Giants Hold Back on Drilling Despite Higher Oil Prices Crude Oil Prices Today | OilPrice.com
+[e3498b0cd744] (2026-11-05T23:36:10+00:00, gnews_brent, en) U.S. oil companies post billions in Q3 profits as crude production hits record level - www.marketplace.org
+[6b3bb7b8961c] (2026-11-05T23:15:00+00:00, gnews_brent, en) Oil prices hit two-month low following decisive midterm election results - The Washington Post || Oil prices hit two-month low following decisive midterm election results The Washington Post
+[08c0921cbb61] (2026-11-05T23:04:30+00:00, gnews_supply, en) Canada’s IEA Supply Pledge Faces Oilsands Production Hurdles - EnergyNow || Canada’s IEA Supply Pledge Faces Oilsands Production Hurdles EnergyNow
+[55f6221afa9a] (2026-11-05T22:41:23+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+[3f0611159646] (2026-11-05T22:36:25+00:00, gnews_brent, en) US shale producer EOG Resources beats profit estimates on higher crude prices - Reuters || US shale producer EOG Resources beats profit estimates on higher crude prices Reuters
+[4c698323d452] (2026-11-05T22:30:44+00:00, gnews_brent, en) WTI Price Forecast: Crude Oil Rebounds From Critical Support - FXEmpire || WTI Price Forecast: Crude Oil Rebounds From Critical Support FXEmpire
+[f8d867c9e8ca] (2026-11-05T22:27:44+00:00, gnews_supply, en) Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow.com || Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow.com
+[4629c7d9392b] (2026-11-05T22:11:36+00:00, gnews_supply, en) Von der Leyen coordinates G7 oil stock releases with IEA — Anadolu Agency - UA.NEWS || Von der Leyen coordinates G7 oil stock releases with IEA — Anadolu Agency UA.NEWS
+[992d957e594a] (2026-11-05T22:06:14+00:00, gnews_brent, en) EPA Proposes Comprehensive Reform for Crude Oil and Natural Gas Sector - Pillsbury Winthrop Shaw Pittman || EPA Proposes Comprehensive Reform for Crude Oil and Natural Gas Sector Pillsbury Winthrop Shaw Pittman
+[1ce1b9cfc8a4] (2026-11-05T22:00:00+00:00, gnews_supply, en) India's Renewables Have Saved $100 Billion in Fuel Imports, IEA Says - Crude Oil Prices Today | OilPrice.com || India's Renewables Have Saved $100 Billion in Fuel Imports, IEA Says Crude Oil Prices Today | OilPrice.com
+[06c647b64e31] (2026-11-05T21:58:08+00:00, gnews_supply, en) EU coordinates with IEA on G7 oil stock releases to ease energy prices - Anadolu Ajansı || EU coordinates with IEA on G7 oil stock releases to ease energy prices Anadolu Ajansı
+[a86b34545a18] (2026-11-05T21:51:19+00:00, gnews_supply, en) IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com || IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com
+[f8522eeb35b1] (2026-11-05T21:35:46+00:00, gnews_brent, en) Fresh tanker attacks prompt rebound in oil prices - Oklahoma Energy Today || Fresh tanker attacks prompt rebound in oil prices Oklahoma Energy Today
+[0292696ac24c] (2026-11-05T21:15:45+00:00, gnews_brent, en) Oil futures: Crude off lows after huge losses from Republican fallout - Quantum Commodity Intelligence || Oil futures: Crude off lows after huge losses from Republican fallout Quantum Commodity Intelligence
+[13273bef124d] (2026-11-05T21:10:53+00:00, gnews_brent, en) MARAD Approves $1 Billion Offshore Crude Oil Export Port Off Louisiana - gCaptain || MARAD Approves $1 Billion Offshore Crude Oil Export Port Off Louisiana gCaptain
+[edc8cabdf10b] (2026-11-05T21:07:58+00:00, gnews_brent, en) US Equity Markets End Lower After Crude Oil Rises, Mega-Cap Tech Stocks Fall - Yahoo! Finance Canada || US Equity Markets End Lower After Crude Oil Rises, Mega-Cap Tech Stocks Fall Yahoo! Finance Canada
+[722c00ff242a] (2026-11-05T20:43:51+00:00, gnews_brent, en) Trump’s Transportation Secretary Sean P. Duffy Approves $1 Billion Blue Marlin Offshore Port License to Unleash American Energy Dominance | US Department of Transportation - Department of Transportati
+[856a520909f1] (2026-11-05T20:36:13+00:00, gnews_brent, en) Oil Climbs From Two-Month Low as Traders Parse Iran War Outlook - Bloomberg.com || Oil Climbs From Two-Month Low as Traders Parse Iran War Outlook Bloomberg.com
+[01664f0e9f1c] (2026-11-05T20:15:23+00:00, gnews_brent, en) Crude Oil Prices Settle Higher as Distillate Supplies Remain Tight - Barchart.com || Crude Oil Prices Settle Higher as Distillate Supplies Remain Tight Barchart.com
+[7040c87ae553] (2026-11-05T20:09:00+00:00, gnews_brent, en) AAA Texas reports gas prices drop alongside crude oil costs - News Channel 6 | Wichita Falls, TX || AAA Texas reports gas prices drop alongside crude oil costs News Channel 6 | Wichita Falls, TX
+[88bba767b0e9] (2026-11-05T19:52:00+00:00, investing_commodities, en) Silver’s 2027 Surplus Forecast Puts the Bullish Case for ETF Demand to the Test
+[e01fff4a0a9b] (2026-11-05T19:30:00+00:00, gnews_brent, en) Oil Prices Rebound Sharply After Brutal Midweek Rout - Crude Oil Prices Today | OilPrice.com || Oil Prices Rebound Sharply After Brutal Midweek Rout Crude Oil Prices Today | OilPrice.com
+[b4c6955c5012] (2026-11-05T19:19:08+00:00, gnews_supply, en) JPMorgan estimates that the global oil market is returning to a surplus - Inspenet || JPMorgan estimates that the global oil market is returning to a surplus Inspenet
+[6d6488db0748] (2026-11-05T19:07:59+00:00, gnews_brent, en) Oil jumps over $3 as investors assess Iran war future, tanker attacks - Yahoo! Finance Canada || Oil jumps over $3 as investors assess Iran war future, tanker attacks Yahoo! Finance Canada
+[0a6e9263b4c4] (2026-11-05T18:00:00+00:00, gnews_brent, en) U.S. Refineries Make Dramatic Shift Away From Gasoline - Crude Oil Prices Today | OilPrice.com || U.S. Refineries Make Dramatic Shift Away From Gasoline Crude Oil Prices Today | OilPrice.com
+[9ce4870ef624] (2026-11-05T17:53:54+00:00, gnews_supply, en) IEA chief Birol meets NATO’s Rutte in Brussels to discuss energy security - Türkiye Today || IEA chief Birol meets NATO’s Rutte in Brussels to discuss energy security Türkiye Today
+[bdfba602efad] (2026-11-05T17:09:00+00:00, investing_commodities, en) Can Oil’s Big Rally Deliver Reliable Income? 3 Energy Plays to Watch
+[c0d702e2ff1e] (2026-11-05T17:00:00+00:00, gnews_brent, en) Guyana's Oil Boom Could Ease the Global Supply Crunch - Crude Oil Prices Today | OilPrice.com || Guyana's Oil Boom Could Ease the Global Supply Crunch Crude Oil Prices Today | OilPrice.com
+[8da5cd82dd84] (2026-11-05T16:44:32+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com
+[2d8ffabd2f5a] (2026-11-05T16:37:30+00:00, gnews_brent, en) Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com || Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field EnergyNow.com
+[e9d18ad5616b] (2026-11-05T16:36:59+00:00, gnews_brent, en) Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists - EnergyNow.com
+[ccd4bf8e45a8] (2026-11-05T16:32:41+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[049316cf2cf6] (2026-11-05T16:30:44+00:00, gnews_supply, en) The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell - EnergyNow.com || The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell EnergyNow.com
+[6f9b4a3a5b15] (2026-11-05T16:30:27+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[3a1257469fc6] (2026-11-05T16:25:40+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[0fca111ba052] (2026-11-05T16:22:19+00:00, gnews_brent, en) Oil Price Predictions: Why Goldman Sachs Is Betting on Brent to Climb to $140 - Yahoo Finance || Oil Price Predictions: Why Goldman Sachs Is Betting on Brent to Climb to $140 Yahoo Finance
+[ddedd78237c9] (2026-11-05T16:19:00+00:00, investing_commodities, en) Gold Faces New Risks as Trump Weighs Iran Strikes and Executive Action
+[100f1c74ef20] (2026-11-05T16:11:19+00:00, gnews_supply, en) Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com || Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says EnergyNow.com
+[f645b38c65cf] (2026-11-05T16:10:31+00:00, gnews_brent, en) Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal - EnergyNow.com || Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal EnergyNow.com
+[5cd763899aee] (2026-11-05T16:05:00+00:00, investing_commodities, en) Brent’s $20 Collapse: The War Premium Vanishes, but the Oil Shortage Remains
+[7bc3b1af9e89] (2026-11-05T15:57:35+00:00, gnews_supply, en) Qatar Participates in a Gulf Meeting to Discuss Establishing Strategic Reserve Zones - Fana News -
+[91751830d2cf] (2026-11-05T15:01:20+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[d03d16ee1e17] (2026-11-05T14:37:04+00:00, gnews_supply, en) Midcoast Maine IEA Wins at Equestrian Show - The Lincoln County News || Midcoast Maine IEA Wins at Equestrian Show The Lincoln County News
+[3618c91200d4] (2026-11-05T14:11:23+00:00, gnews_brent, en) Refineries have shifted production away from gasoline to middle distillates - U.S. Energy Information Administration (EIA) (.gov) || Refineries have shifted production away from gasoline to middle distillates U.S. Energy Information Administration (EIA) (.gov)
+[199876bd5a02] (2026-11-05T14:07:16+00:00, gnews_brent, en) Scientists discover that a clogged filter could revolutionize oil refining - Science Daily || Scientists discover that a clogged filter could revolutionize oil refining Science Daily
+[fef1173ff5b9] (2026-11-05T13:31:09+00:00, gnews_supply, en) IEA-IEF-OPEC Workshop Tackles Maritime Energy Security, Shipping and Insurance Costs - News and Statistics - IndexBox
+[b7d1a6628d55] (2026-11-05T13:17:03+00:00, gnews_supply, en) OPEC Again Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow || OPEC Again Lowers 2026 Global Oil Demand Growth Forecast EnergyNow
+[6b7fb888f1e8] (2026-11-05T13:12:42+00:00, ft_commodities, en) Crude awakening: how oil has fuelled 150 years of conflict || From the earliest commercial wells to the Strait of Hormuz, two new books look at how empires, states and companies have used black gold to shape global politics
+[dd939ae51248] (2026-11-05T12:47:43+00:00, gnews_brent, en) India's ONGC posts higher Q2 profit as surge in crude prices lifts margins - Reuters || India's ONGC posts higher Q2 profit as surge in crude prices lifts margins Reuters
+[e602f7d7971e] (2026-11-05T12:00:00+00:00, gnews_brent, en) Current price of oil as of November 5, 2026 - Fortune || Current price of oil as of November 5, 2026 Fortune
+[37addf8c2788] (2026-11-05T11:58:22+00:00, gnews_supply, en) Renewable energy could save India $240 billion in coal, gas imports by 2030: IEA - The Economic Times
+[620633bef0a0] (2026-11-05T11:29:52+00:00, gnews_brent, en) Brent crude oil drops below $95 per barrel - The New Arab || Brent crude oil drops below $95 per barrel The New Arab
+[60adab566a05] (2026-11-05T11:27:10+00:00, gnews_supply, en) Europe needs to continue relying on energy imports – IEA - Montel News || Europe needs to continue relying on energy imports – IEA Montel News
+
+请按系统规则输出 JSON。

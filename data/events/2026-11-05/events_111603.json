@@ -1,0 +1,254 @@
+{
+ "date": "2026-11-05",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 18,
+ "event_score": -0.1,
+ "run_at_utc": "2026-11-05T03:16:10.498692+00:00",
+ "prompt_sha16": "e7151ece6367f4fe",
+ "raw_sha16": "8cf4218e33d0577b",
+ "events": [
+  {
+   "event": "美国中期选举后市场预期美伊战争有望结束，油价暴跌至100美元下方",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.9,
+   "confidence": 0.85,
+   "horizon_hours": 24,
+   "source_ids": [
+    "f2ff8d23420d",
+    "856a520909f1",
+    "7877a0d6fd20",
+    "bbb494449cb5",
+    "2463333c5dda",
+    "873d66791bd4",
+    "1f12e87b7131",
+    "86b414c4846d",
+    "9d9acdcb4fa2",
+    "7dd786a82db9",
+    "3a5f0ad8567f",
+    "60ab2ad507a2",
+    "2a2a31c6fe0f",
+    "62e94bdbad3b",
+    "e26ad7c9d8eb",
+    "2bc4eac53b2c",
+    "3789c2e4c1c9",
+    "2926ef33a9e9",
+    "2261c59ee2a1"
+   ],
+   "evidence_quote": "Oil tumbles below $100 on post-election peace hopes"
+  },
+  {
+   "event": "美国商业原油库存上周大降1112万桶，远超预期，连降五周",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c4b3c0e37d5d",
+    "0d56741a1b29",
+    "c65f237d3cf7"
+   ],
+   "evidence_quote": "美国商业原油库存大幅下降！上周大降1112万桶 远超市场预期"
+  },
+  {
+   "event": "EIA数据显示美国原油库存减少90万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.55,
+   "horizon_hours": 24,
+   "source_ids": [
+    "3f9c0e18e315",
+    "2824b1da5e31"
+   ],
+   "evidence_quote": "EIA: US crude oil inventories down 900,000 bbl"
+  },
+  {
+   "event": "OPEC称原油海运及保险成本显著上升",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b75329abc8db"
+   ],
+   "evidence_quote": "Shipping, insurance costs for crude oil increase significantly: OPEC"
+  },
+  {
+   "event": "OPEC及盟友维持产量不变，海湾航运仍受威胁",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0e7afeb67f97"
+   ],
+   "evidence_quote": "OPEC, Allies Keep Output Steady While Gulf Shipping Remains Under Threat"
+  },
+  {
+   "event": "阿联酋退出令OPEC影响力受损，或引发价格战",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.4,
+   "horizon_hours": 72,
+   "source_ids": [
+    "fda167ca1b7a"
+   ],
+   "evidence_quote": "UAE Exit Strips OPEC of Clout, Risks Bitter Price War"
+  },
+  {
+   "event": "摩根士丹利在美伊和平协议后下调油价预测",
+   "category": "其他",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f645b38c65cf"
+   ],
+   "evidence_quote": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal"
+  },
+  {
+   "event": "花旗上调2026年布伦特预测，称霍尔木兹中断持续则见150美元",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 72,
+   "source_ids": [
+    "e9d18ad5616b"
+   ],
+   "evidence_quote": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists"
+  },
+  {
+   "event": "多家银行因海湾供应中断持续上调油价预测",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 72,
+   "source_ids": [
+    "40340e2438ae"
+   ],
+   "evidence_quote": "Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions"
+  },
+  {
+   "event": "JPMorgan预计全球油市重回过剩",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.45,
+   "horizon_hours": 72,
+   "source_ids": [
+    "e9a9a1ff66f8"
+   ],
+   "evidence_quote": "JPMorgan sees global oil market return to surplus"
+  },
+  {
+   "event": "IEA称沙特石油供应因胡塞袭击降至逾三十年低点",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "5884e05fffc6"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks"
+  },
+  {
+   "event": "美国自伊朗战争以来首批出借4520万桶战略储备原油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "IEA署长称未讨论第二轮战略储备释放",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "3025286a4d30"
+   ],
+   "evidence_quote": "Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "美国出借约三分之一取暖油储备以平抑价格",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "97568f93530f",
+    "7cd4943dbc5d"
+   ],
+   "evidence_quote": "US to loan about a third of heating oil reserve in bid to tame prices"
+  },
+  {
+   "event": "美国柴油库存跌破1亿桶，创2003年以来新低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0d56741a1b29",
+    "3be4ca8bd890"
+   ],
+   "evidence_quote": "柴油库存跌破1亿桶，创2003年以来新低"
+  },
+  {
+   "event": "IEA、IEF与OPEC就海运能源运输召开紧急峰会",
+   "category": "地缘",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 24,
+   "source_ids": [
+    "074277657354"
+   ],
+   "evidence_quote": "IEA, IEF, and OPEC Call Emergency Summit on Maritime Energy Transportation"
+  },
+  {
+   "event": "阿联酋考虑建第三条原油管道以绕开霍尔木兹",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.45,
+   "horizon_hours": 72,
+   "source_ids": [
+    "a403951dc913"
+   ],
+   "evidence_quote": "UAE Mulls 3rd Crude Oil Pipeline to Avoid Hormuz"
+  },
+  {
+   "event": "IEA称伊朗战争威胁全球LNG供应创纪录下滑",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "83682a065fa3",
+    "0f553a95be2b"
+   ],
+   "evidence_quote": "Iran War Threatens Record Annual Drop in Global LNG Supply"
+  }
+ ],
+ "dropped": []
+}

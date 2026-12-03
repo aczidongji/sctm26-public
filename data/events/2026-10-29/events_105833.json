@@ -1,0 +1,179 @@
+{
+ "date": "2026-10-29",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 12,
+ "event_score": 0.49,
+ "run_at_utc": "2026-10-29T02:58:38.952502+00:00",
+ "prompt_sha16": "ecd5eacdaf92cafd",
+ "raw_sha16": "b6bc23252e975f38",
+ "events": [
+  {
+   "event": "美国EIA原油库存连续第四周下降，馏分油库存降幅超预期",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.8,
+   "horizon_hours": 48,
+   "source_ids": [
+    "e5ebea2d4c22",
+    "c2accd702799",
+    "4dee073b11f6",
+    "5bbddee423e5",
+    "2c5659d2cb8a",
+    "3982f2fef9fc"
+   ],
+   "evidence_quote": "US crude oil inventories down 1.9 million bbl"
+  },
+  {
+   "event": "有报道称波斯湾地区收到美国对伊朗军事打击的预警，中东供应担忧加剧",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "b0392be56911",
+    "775bd25b96c1",
+    "634ee36b2a5c",
+    "39cbb6c84e62",
+    "520ac685cd94",
+    "38efc95ad7b1"
+   ],
+   "evidence_quote": "Persian Gulf Is on Notice for US Military Attack on Iran"
+  },
+  {
+   "event": "沙特、土耳其、巴基斯坦外交活动提升和平希望，油价回落",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "6b79bd801b89",
+    "d97a05f6278c"
+   ],
+   "evidence_quote": "Saudi, Turkey, Pakistan Diplomacy Raises Peace Hopes"
+  },
+  {
+   "event": "IEA称将加速释放石油储备，仍有1亿桶待释放",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "12a024e7953f",
+    "198db5cdf9d4",
+    "8a58b598d541"
+   ],
+   "evidence_quote": "IEA to Accelerate Oil Reserve Release, Says 100 Million Barrels Still to Come"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，并出借4520万桶储备油",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "ccd4bf8e45a8",
+    "3a1257469fc6",
+    "63d40f66d8da"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "美国拟出借约三分之一取暖油储备以平抑价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8d9bd00aee2d"
+   ],
+   "evidence_quote": "US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices"
+  },
+  {
+   "event": "OPEC下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d6f7c1e2eea6"
+   ],
+   "evidence_quote": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "IEA称尽管伊朗战争打击需求，全球石油供应缺口仍在扩大",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "9299ce1f467e",
+    "5ca1362b6bd7",
+    "89de7049267a"
+   ],
+   "evidence_quote": "Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA"
+  },
+  {
+   "event": "IEA署长警告若霍尔木兹海峡数周内不开放，全球能源安全面临风险",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "8f336529d7b3"
+   ],
+   "evidence_quote": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks"
+  },
+  {
+   "event": "阿联酋退出OPEC后原油产量接近纪录",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "b223eade181e"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit"
+  },
+  {
+   "event": "多家银行上调油价预测，UBS看年末布伦特110美元",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "61dc754a077d",
+    "bdd23042da0d",
+    "40340e2438ae",
+    "ca4892bb65e5"
+   ],
+   "evidence_quote": "UBS raises Brent forecast to $110 as Middle East supply risks persist"
+  },
+  {
+   "event": "摩根士丹利在美伊和平协议后下调油价预测",
+   "category": "其他",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f645b38c65cf"
+   ],
+   "evidence_quote": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal"
+  }
+ ],
+ "dropped": []
+}

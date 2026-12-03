@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-23 11:56（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-22，收盘序列（最近 6 根）：2026-10-15 105.92 → 2026-10-16 109.86 → 2026-10-19 109.55 → 2026-10-20 108.79 → 2026-10-21 108.82 → 2026-10-22 113.17；1 日 +4.00%，区间 +6.84%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[ef1ee51ed1a4] (2026-10-23T02:47:51+00:00, gnews_supply, en) Experts question impact of federal oil release on soaring home heating costs - WJAR || Experts question impact of federal oil release on soaring home heating costs WJAR
+[203bb43f10f5] (2026-10-23T01:35:00+00:00, gnews_brent, en) Brent oil may extend gains into $114.74-$116.49 range - TradingView || Brent oil may extend gains into $114.74-$116.49 range TradingView
+[017675e35afb] (2026-10-23T01:21:50+00:00, gnews_zh, zh) 华泰期货：地缘局势继续推高油价，但与基本面持续背离 - 新浪财经 || 华泰期货：地缘局势继续推高油价，但与基本面持续背离 新浪财经
+[40cd65c03a32] (2026-10-23T01:04:00+00:00, gnews_brent, en) Oil little changed as supply concern lingers amid Houthi attacks on Saudi Arabia - Reuters
+[5b9090b35a70] (2026-10-23T00:48:31+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[38f90ffd8de9] (2026-10-23T00:32:09+00:00, gnews_brent, en) Opinion | Oil’s great escape from the Middle East - The Washington Post || Opinion | Oil’s great escape from the Middle East The Washington Post
+[6008510898d8] (2026-10-23T00:30:48+00:00, gnews_brent, en) Scientists Turn Major Crude Oil Problem Into an Unexpected Energy Breakthrough - SciTechDaily || Scientists Turn Major Crude Oil Problem Into an Unexpected Energy Breakthrough SciTechDaily
+[c01f9ddbea5c] (2026-10-23T00:02:00+00:00, gnews_brent, en) Oil Holds Biggest Gain in Week as Saudi Attacks Fan Supply Risks - Bloomberg.com || Oil Holds Biggest Gain in Week as Saudi Attacks Fan Supply Risks Bloomberg.com
+[9707710cab93] (2026-10-22T22:35:48+00:00, gnews_supply, en) UAE Oil Output Hits Record 5.3mbpd In September- IEA - LEADERSHIP Newspapers || UAE Oil Output Hits Record 5.3mbpd In September- IEA LEADERSHIP Newspapers
+[a117f9fa9256] (2026-10-22T21:59:10+00:00, gnews_supply, en) COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow || COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso EnergyNow
+[91c7b80fc0a1] (2026-10-22T21:46:55+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow
+[5979906d8ef4] (2026-10-22T21:39:48+00:00, gnews_brent, en) AAA: National Average Falls 6 Cents, But Crude Oil Nears $100/Barrel - Red Book Lumber Data || AAA: National Average Falls 6 Cents, But Crude Oil Nears $100/Barrel Red Book Lumber Data
+[b223eade181e] (2026-10-22T21:38:58+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow
+[c434136ed7d0] (2026-10-22T21:30:00+00:00, gnews_brent, en) How rising crude oil prices could impact the U.S. and global economy - Marketplace.org || How rising crude oil prices could impact the U.S. and global economy Marketplace.org
+[70e83850ac1c] (2026-10-22T21:18:33+00:00, gnews_brent, en) Update: US Equity Indexes Mixed as Investors Rotate From AI Trade to Government Bonds; Crude Oil Surges - Yahoo Finance
+[242354936127] (2026-10-22T21:02:11+00:00, gnews_supply, en) US aims to loan oil reserve to tame prices - Borneo Bulletin || US aims to loan oil reserve to tame prices Borneo Bulletin
+[cec23239da66] (2026-10-22T21:00:49+00:00, gnews_brent, en) Oil Prices Surge Above $113: Are U.S. Farmers Facing a New Cost Crisis? - AgroLatam || Oil Prices Surge Above $113: Are U.S. Farmers Facing a New Cost Crisis? AgroLatam
+[b76a2e23d927] (2026-10-22T21:00:00-05:00, oilprice_main, en) Why Trump Can't Afford to Lose The Rare Earth Race || For years, the West has searched for a technological escape hatch from rare earths. Engineers have developed new motor designs, alternative magnet chemistries, and materials that reduce or even eliminate the need for some critical minerals.
+[a0188eaf45f7] (2026-10-22T20:53:07+00:00, gnews_supply, en) Washington Offers to Lend Up to a Third of the Northeast’s Heating Oil Reserve. Here’s What It Means for Your Tank - Energy News Beat
+[06539d466e8e] (2026-10-22T20:51:43+00:00, gnews_supply, en) IEA chief warns energy is becoming a geopolitical weapon - Al Jazeera || IEA chief warns energy is becoming a geopolitical weapon Al Jazeera
+[c07403929a96] (2026-10-22T20:38:45+00:00, gnews_brent, en) Oil prices climbed 3% on latest attacks on tankers and Saudi Arabia - Oklahoma Energy Today || Oil prices climbed 3% on latest attacks on tankers and Saudi Arabia Oklahoma Energy Today
+[540479d0d7dd] (2026-10-22T20:27:32+00:00, gnews_brent, en) US Equity Markets End Lower After Meta, Tesla Fail to Meet Expectations, Higher Crude Oil Prices - Yahoo Finance
+[29ab23882278] (2026-10-22T20:25:00+00:00, investing_commodities, en) Oil Prices Test $115 as Saudi Bypass Routes Face New Attack Risk
+[1f7d965481b6] (2026-10-22T20:24:39+00:00, gnews_brent, en) Latest report shows Arkansas gas prices dropping even as crude oil prices stay high - KARK
+[ac9c1fd37193] (2026-10-22T20:05:42+00:00, ft_commodities, en) Nasdaq tumbles while Treasuries soar as Meta rekindles AI spending fears || Social media group’s market value sinks by $124bn after it says it will raise ‘hundreds of billions of dollars’ in coming years
+[b8a8b0b28542] (2026-10-22T19:52:51+00:00, gnews_brent, en) Update: US Equity Indexes Retreat as AI Trade Falters, Crude Oil Surges Amid Iran's Invasion Warning to Mid-East Neighbors - Yahoo Finance
+[e73620c45cee] (2026-10-22T19:48:24+00:00, gnews_brent, en) Oil Prices End Mixed as Traders Weigh Demand Outlook, Hormuz Shipping Risks - WSJ || Oil Prices End Mixed as Traders Weigh Demand Outlook, Hormuz Shipping Risks WSJ
+[dffba5b22982] (2026-10-22T19:46:56+00:00, gnews_brent, en) $80 Million Tanker Bills Are Crushing US Oil Exports to Asia - Bloomberg.com || $80 Million Tanker Bills Are Crushing US Oil Exports to Asia Bloomberg.com
+[42f7f26b5413] (2026-10-22T19:39:00+00:00, investing_commodities, en) Gold Selloff Shows Why Oil-Driven Rate Fears Are Overpowering War Risk
+[338bfb317fa2] (2026-10-22T19:29:00+00:00, gnews_brent, en) Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist - WSJ || Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist WSJ
+[64fa5d29626d] (2026-10-22T19:11:55+00:00, gnews_brent, en) Oil Rises as Deadly Saudi Attacks Fan Middle East Supply Fears - Bloomberg.com || Oil Rises as Deadly Saudi Attacks Fan Middle East Supply Fears Bloomberg.com
+[fe4a6bca2fbc] (2026-10-22T19:00:00-05:00, oilprice_main, en) LNG Canada Doubles Capacity as Asia Looks Beyond the Gulf || Last month, Shell (NYSE:SHEL), alongside Malaysia's PETRONAS, China's PetroChina, Mitsubishi Corporation and KOGAS, officially approved the Final Investment Decision (FID) for the LNG Canada Phase 2 expansion project, doubling the facility'
+[73c3782b31eb] (2026-10-22T18:45:16+00:00, gnews_brent, en) Houthi Attacks Drive Oil Prices To Five-Month High - Marine Link || Houthi Attacks Drive Oil Prices To Five-Month High Marine Link
+[9877ef476f4d] (2026-10-22T18:32:18+00:00, gnews_brent, en) Current price of oil as of October 22, 2026 - Fortune || Current price of oil as of October 22, 2026 Fortune
+[ddcfde2071c7] (2026-10-22T18:25:02+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[adbe623aa966] (2026-10-22T18:15:00+00:00, gnews_brent, en) Oil price rises 4% to $113 a barrel after Houthi attacks - The Times || Oil price rises 4% to $113 a barrel after Houthi attacks The Times
+[6f9b4a3a5b15] (2026-10-22T18:12:56+00:00, gnews_supply, en) Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983 - EnergyNow.com
+[352c78994d79] (2026-10-22T18:12:51+00:00, gnews_supply, en) Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures, New Oil Investment - EnergyNow.com
+[a86b34545a18] (2026-10-22T18:02:54+00:00, gnews_supply, en) IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com || IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com
+[7eb4e725a1d8] (2026-10-22T18:00:53+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[05f259441b2d] (2026-10-22T18:00:00-05:00, oilprice_main, en) Rising Crude Oil Imports Reduce China’s Need to Draw from Stocks || China has relied on its huge crude oil inventories since the Iran war hiked oil prices to above $100 per barrel. The world’s biggest crude importer has drawn from its 1.3-billion-barrel stash for most of the months after March as it slashed
+[5884e05fffc6] (2026-10-22T17:51:37+00:00, gnews_supply, en) Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says - EnergyNow.com
+[859137808553] (2026-10-22T17:41:30+00:00, gnews_brent, en) Update: US Equity Indexes Drop as AI Trade Loses Shine After Meta's Results While Crude Oil Jumps as Iran Warns of Invasion - Yahoo Finance
+[55f6221afa9a] (2026-10-22T17:39:47+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+[ccd4bf8e45a8] (2026-10-22T17:36:01+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[3a90e7af3e4f] (2026-10-22T17:32:03+00:00, gnews_supply, en) Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com || Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 EnergyNow.com
+[ec973fa865ac] (2026-10-22T17:30:11+00:00, gnews_supply, en) Watch White House releases heating oil reserve as Trump warns of economic depression - The Big Money Show - FOX One
+[80880aa0af5d] (2026-10-22T17:02:12+00:00, gnews_brent, en) Crude oil rises on Middle East tensions. - CME Group || Crude oil rises on Middle East tensions. CME Group
+[88811b053b91] (2026-10-22T17:00:00-05:00, oilprice_main, en) EU’s Arctic Strategy Excludes Oil and Gas || The European Union will shun crude oil and natural gas produced from fields in the Arctic, recommending that these “stay in the ground” under its new Arctic strategy released this week. The reiteration of the EU’s stance on Arctic hydrocarb
+[0519ca6f6ec3] (2026-10-22T16:45:00+00:00, gnews_zh, zh) 美封鎖見效 伊朗對華浮動石油庫存耗盡 - 大紀元 || 美封鎖見效 伊朗對華浮動石油庫存耗盡 大紀元
+[8f336529d7b3] (2026-10-22T16:29:54+00:00, gnews_supply, en) Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com
+[38333adcd65c] (2026-10-22T16:23:00+00:00, gnews_supply, en) OPEC chief to attend Libya energy summit as Tripoli seeks to boost oil production - AzerNews
+[670a0ac687f7] (2026-10-22T16:19:25+00:00, gnews_brent, en) Update: US Equity Indexes Mixed Amid Sliding Technology Mega-Caps, Crude Oil - Yahoo Finance || Update: US Equity Indexes Mixed Amid Sliding Technology Mega-Caps, Crude Oil Yahoo Finance
+[27b8301f84dc] (2026-10-22T16:10:00+00:00, gnews_brent, en) Oil prices jump to five-month high as attacks threaten global supply - The Guardian || Oil prices jump to five-month high as attacks threaten global supply The Guardian
+[be3b9498edf5] (2026-10-22T16:07:34+00:00, gnews_brent, en) Crude Oil Prices Rise on Saudi Tensions - Yahoo Finance || Crude Oil Prices Rise on Saudi Tensions Yahoo Finance
+[8e294e6364b0] (2026-10-22T16:00:00-05:00, oilprice_main, en) Electric Giants Say They Already Have the Tools to Fix the AI Power Crunch || The energy demand boom being driven by the artificial intelligence era is placing unprecedented strain on global energy infrastructure. Not only are the world’s energy production capacities – and especially clean energy production capacitie
+[b0dcae7f1e93] (2026-10-22T15:36:00+00:00, gnews_brent, en) USA Crude Oil Stocks Drop 3MM Barrels WoW - Rigzone || USA Crude Oil Stocks Drop 3MM Barrels WoW Rigzone
+[c08afb2360ab] (2026-10-22T15:31:12+00:00, gnews_supply, en) Feds opening access to oil reserve, but putting a plug in for gas - State House News Service || Feds opening access to oil reserve, but putting a plug in for gas State House News Service
+[471db07f4954] (2026-10-22T15:26:00+00:00, investing_commodities, en) Silver Demand Is Picking Up, but India Holds the Key to What Happens Next
+[e23595edbe19] (2026-10-22T15:20:33+00:00, gnews_supply, en) Natural gas and low-emissions gases security revie... - ASEAN Energy Security Review - IEA - International Energy Agency
+
+请按系统规则输出 JSON。

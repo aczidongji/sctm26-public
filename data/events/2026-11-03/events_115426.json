@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-03",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 9,
+ "event_score": -0.1475,
+ "run_at_utc": "2026-11-03T03:54:31.185429+00:00",
+ "prompt_sha16": "fb3d66085c0d6b41",
+ "raw_sha16": "6f0af2c60400cf18",
+ "events": [
+  {
+   "event": "伊朗释放谈判意愿、美伊和谈预期升温，油价创7月以来最大单日跌幅",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.85,
+   "confidence": 0.85,
+   "horizon_hours": 48,
+   "source_ids": [
+    "58c64f68331d",
+    "27cf2bf66378",
+    "4b75fdbbf517",
+    "3460c0e5d3e4",
+    "856cbdd53691",
+    "06d69b1da278",
+    "0ea7617dacfb",
+    "70196ed8e7c3",
+    "0dc5add1d5e7",
+    "bcf406ab7fe7"
+   ],
+   "evidence_quote": "Oil Holds Biggest Drop Since July on Optimism Over US-Iran Talks"
+  },
+  {
+   "event": "报道称美国打击伊朗格什姆岛，油价一度反弹",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "449f126e349b",
+    "448ef258481c"
+   ],
+   "evidence_quote": "Oil rises after report of US strike on Iran's Qeshm Island"
+  },
+  {
+   "event": "IEA称霍尔木兹海峡若数周内不开放将危及全球能源安全，并称必要时可再释放储备",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "8f336529d7b3",
+    "198db5cdf9d4",
+    "3025286a4d30"
+   ],
+   "evidence_quote": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks"
+  },
+  {
+   "event": "IEA称因伊朗战争全球石油供给将低于需求，沙特供应降至三十余年低位",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.55,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "100f1c74ef20",
+    "5884e05fffc6",
+    "8da5cd82dd84"
+   ],
+   "evidence_quote": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War"
+  },
+  {
+   "event": "OPEC下调2026年全球石油需求增长预测",
+   "category": "需求",
+   "direction": -1,
+   "strength": 0.35,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "68e072c072cf"
+   ],
+   "evidence_quote": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast"
+  },
+  {
+   "event": "OPEC+同意11月维持产量目标不变",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "38d95f4c3798"
+   ],
+   "evidence_quote": "OPEC+ agrees to maintain oil production target in November"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，并再出借850万桶SPR原油",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "e4542bd2d007",
+    "c9db414f15d1",
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "Crude Stocks in US Strategic Reserve Fall 3 Million Barrels to Lowest Level Since 1983"
+  },
+  {
+   "event": "阿联酋退出OPEC配额后石油出口上升",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "858f31f83e51",
+    "2c06c29ac482"
+   ],
+   "evidence_quote": "UAE Oil Exports Rise Since Leaving OPEC"
+  },
+  {
+   "event": "摩根士丹利在美伊和平协议后下调油价预测",
+   "category": "其他",
+   "direction": -1,
+   "strength": 0.25,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "f645b38c65cf"
+   ],
+   "evidence_quote": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal"
+  }
+ ],
+ "dropped": []
+}

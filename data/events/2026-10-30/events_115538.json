@@ -1,0 +1,162 @@
+{
+ "date": "2026-10-30",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 11,
+ "event_score": -0.09,
+ "run_at_utc": "2026-10-30T03:55:42.447556+00:00",
+ "prompt_sha16": "d32b82049bad87b6",
+ "raw_sha16": "ef0fa9d22d7f4b1f",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特炼厂，供应担忧推升油价",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "7f2ebe4ed933",
+    "bc122ad3a59d",
+    "a132b232f3d2",
+    "338bfb317fa2",
+    "950097a956bc"
+   ],
+   "evidence_quote": "Houthi attacks on Saudi Arabia stoke supply fears"
+  },
+  {
+   "event": "美国可能恢复对伊朗军事打击，油价上行",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "5dfdfe0847fc",
+    "b16fcb2acbdf"
+   ],
+   "evidence_quote": "Signs US May Resume Military Strikes Against Iran"
+  },
+  {
+   "event": "美国寻求与伊朗重启外交，油价回落",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "7427ecbc6054",
+    "b9b556c0d11f",
+    "ff1c8d4ceb61",
+    "1c947a81b7db"
+   ],
+   "evidence_quote": "Oil Prices Ease as U.S. Seeks to Renew Diplomacy With Iran"
+  },
+  {
+   "event": "IEA称不讨论第二轮战略储备释放，但随时准备进一步动用储备",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3025286a4d30",
+    "198db5cdf9d4",
+    "42dc13b7f198"
+   ],
+   "evidence_quote": "Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "欧洲将释放4200万桶石油",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "0e0ec44d0c4a",
+    "6d6bbde6eef8"
+   ],
+   "evidence_quote": "Europe to Release 42 Million Barrels of Oil"
+  },
+  {
+   "event": "美国以出借方式投放约1700万桶战略储备原油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "248d192ef9e7",
+    "3a1257469fc6",
+    "175cd878435e"
+   ],
+   "evidence_quote": "US Solicits Exchange of Up to 17 Million Barrels of Oil From Strategic Reserve"
+  },
+  {
+   "event": "OPEC+维持10月产量政策不变，周日会议预计维持目标",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "8bf625dbab15",
+    "640f82199dcd"
+   ],
+   "evidence_quote": "OPEC+ Keeps Oil Output Policy Unchanged for October"
+  },
+  {
+   "event": "阿联酋退出OPEC后产量逼近纪录，明年或超500万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "b223eade181e",
+    "7a6c65941b52"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit"
+  },
+  {
+   "event": "IEA称伊朗战争致全球供应低于需求，柴油短缺或持续至2027年",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "100f1c74ef20",
+    "0cca6fabd5a4"
+   ],
+   "evidence_quote": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War"
+  },
+  {
+   "event": "内塔尼亚胡阵营赢得以色列选举，油价走高",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.4,
+   "horizon_hours": 24,
+   "source_ids": [
+    "2eb18bce311c"
+   ],
+   "evidence_quote": "Oil Moves Higher As Netanyahu’s Bloc Wins Israel Election"
+  },
+  {
+   "event": "新泽西州长威胁阻止俄罗斯柴油货物交付",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.35,
+   "horizon_hours": 24,
+   "source_ids": [
+    "f1cff975f856"
+   ],
+   "evidence_quote": "threatens to block delivery of Russian diesel cargoes"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,1175 @@
+{
+ "fetched_at_utc": "2026-10-04T18:43:47.938168+00:00",
+ "window_hours": 36,
+ "raw_count": 151,
+ "kept_count": 73,
+ "new_count": 0,
+ "feeds": {
+  "ft_commodities": {
+   "status": "ok",
+   "items": 25
+  },
+  "wsj_markets": {
+   "status": "ok",
+   "items": 20
+  },
+  "oilprice_main": {
+   "status": "ok",
+   "items": 15
+  },
+  "investing_commodities": {
+   "status": "ok",
+   "items": 10
+  },
+  "gnews_brent": {
+   "status": "ok",
+   "items": 40
+  },
+  "gnews_supply": {
+   "status": "ok",
+   "items": 40
+  },
+  "gnews_zh": {
+   "status": "ok",
+   "items": 1
+  }
+ },
+ "items": [
+  {
+   "id": "453e295cc12b",
+   "title": "Crude Oil Price in Focus as Saudi Arabia-Houthi, US-Iran, Ukraine-Russia Tensions Escalate - benzinga.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcWdCNDVJS1I3R3BUTVl3N3czd2tSc044cEZNc1lBUWZwdl9OUDQtWlVjZVgweW5UWGRSblk5MTZqdndWMV9fNllkS3kzQ21NNFU1VTQ4NUhKNHhlUnJjcUR2eHFiMzVySlY1M2wwQjdfa0xyaUx2Y3d4ZjBBeWhrRUZ6SkZQd0tJYTRZRFk5MEtBNzktczhSdUtDZmQyYmV5Ump6NnJpRENJeV9JTF9jY3NsMndrMkkwQXk5cUtqdnNNRW9GTzhobS1MUVl0OGpOMVFsenNsUVU4WENEaDJCMll3?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T18:20:06+00:00",
+   "age_hours": 0.4,
+   "snippet": "Crude Oil Price in Focus as Saudi Arabia-Houthi, US-Iran, Ukraine-Russia Tensions Escalate benzinga.com",
+   "matched": [
+    "crude",
+    "iran",
+    "oil",
+    "russia",
+    "saudi",
+    "ukraine"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "011596c1313a",
+   "title": "Oil Prices Lower On G-7 Fuel Release Plan - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnBHZHk3blRobW1RR1dhMnZOcjBhNHhXN3ZWZHdpMVpkTHRiU1dSN1c0TjVEUWxPVDFacG84LXc5aDEwQkNhWF9JUjVZTTNaTG5Rb3JBNUVoa1ZvVjhEajBxdlBVTWYzTXl2X1I2TGllakdEQkNNcGt1UzZDaUZnbkprMENuVkpZMWlfYmhCUDI1bjhEc291U25Mc0R0TFpzVlQzMkZOZGVZTldLUWFHMVJ5VGN6RG1Jal9qNXF1MHZ3QzUwc2c?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:48:11+00:00",
+   "age_hours": 0.9,
+   "snippet": "Oil Prices Lower On G-7 Fuel Release Plan WSJ",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1c29e149ede5",
+   "title": "Major oil exporters agree to keep production steady in November - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd0JTWTM2VnRTUFVDdDhHRkRDUmt2NUtFZjdLNXVtUDFBSkRNT3BGMnJhTGVXS3lOUFJHVFB6NzJvbWxOOVNMRmVQcXVIYzZtdURUVEtSempXR29teWw2cTRydEdPRWcydHg0OWlrZndMMEdyVEZnb2IzNWZhVXRWQVBTejA3U2VzNnJIdE05RU5BVWpldkdkWTBSazRMN0RyUGk4d2NnR29OTW5jZGNaaTNacUI0LUhfQVNkTU01dHJPVzNqaWVYVXFlZjR2RmY0X1FVWDEzMXkzY1pNczdZelBoVThVUW13MHZFeHl3cEFicVVXZ01pVQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:47:39+00:00",
+   "age_hours": 0.9,
+   "snippet": "Major oil exporters agree to keep production steady in November Bozeman Daily Chronicle",
+   "matched": [
+    "export",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "548a95165f60",
+   "title": "Big boost for global economy as OPEC+ cartel agrees to keep oil production steady amid attacks in Gulf - India.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakRWa3BTMmpHbzFtYTlQTzZ3c29hb1htaFZyaGNjeXlRMTNiOEM1UU5NanktYU9lbFBXdVdBVl9JdFhaNVV0bnFsMmY3ckx0OGc1SkZaUkRNQzJOVVdqSnhLM1FVN093Z2FKSG9FSVVDNTlpV1hpMzdNQy1JV1hXdlg1MUh1dWRBaC1JUVBybzNOaVNwUUtvVWtDX2g4MXY0bTRxOVp3cHFyRnNBazlRXzAyeENQMGc3a0IzT0szdTJ1ZTlUV1l5MHVqR3YwRFlKNlVKWml6el_SAd4BQVVfeXFMTnk3ZzA0WGZUckhGdEVQMzQ4VVNUWGFNYlZiTXk2QmF2OEJCeEd0WkhKY2pHSGxoZUJxa2F1V3l0VE1rZlRuT2dURElFR0FrR3JETVdfb2NfbnhCRDBDSzVCcjV6QWtYZEJ1TWFNcEpudXNHMHpSNVBkYTNpT2k4RzZxVGc0MHNBU3RMbnJtbnBlVVl2UVcwN05YaThSaE1DQkFRTlY0MjlPR2pQUWpvbHhGWkUzcDF5NkRRYWVGQUE5SjJjcnpFNUNZSDB3MThvR2FyX1VuWkJjT0pDLVVR?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:31:27+00:00",
+   "age_hours": 1.2,
+   "snippet": "Big boost for global economy as OPEC+ cartel agrees to keep oil production steady amid attacks in Gulf India.com",
+   "matched": [
+    "attack",
+    "economy",
+    "gulf",
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "bf4e985bd249",
+   "title": "Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSW1XTG1LSlBuUmVqYjdOMllyeEtpRE03bTFpdHFrT2tfMzVMSHl0T1RKWG5tMDZHLWNjclppMHZpMnVzLV9yLUE5VnMxVE9DVF9zbnh0NDU0STNzeFJRRDlJRGdCYlE2SVM4Y0FENXNQWGhmWjRWM2JRb2RyVkRmeEN1cG9TWFdxcElONUZkYWZTR1hfdHBFLU1ZNGUxUDRoLS1CX2ZoVktGV2haakhzczlJTHFBOWpyajZfS1RMamNzTmJWQUhVaVNiVTVueDFTdnZUWFNxc2Y?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:25:50+00:00",
+   "age_hours": 1.3,
+   "snippet": "Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm FXEmpire",
+   "matched": [
+    "brent",
+    "diesel",
+    "oil",
+    "opec",
+    "wti"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "352c78994d79",
+   "title": "Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures, New Oil Investment - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1RWT0NzcXJieEZJODl0UmtDY05jM2Z6VUNybTc3MzFMTWgtbWlWUk1WQzhjeTlkZy1rOHFrOW56YnN1STJXSWZObW1zNmM4dUlSajdoYm9ZWXNfUkcxbW9xcjhoV3lxQV92NEJpLTlaZmN5eVZtTVhmOE13c1lhenlIWmxFNUlFR0VySG1wUFpXRDd4SXRpUEo5eTJDdm5pcXota1VYVlkzQVYzNUxr?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:13:39+00:00",
+   "age_hours": 1.5,
+   "snippet": "Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures, New Oil Investment EnergyNow.com",
+   "matched": [
+    "iraq",
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "bc9000f109a5",
+   "title": "Iraq, OPEC+ members agree to keep oil production unchanged - IraqiNews",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhoVVRwNGExWWpSQlJpMzA3RGVzRVcwWDVIczhxeHhGNHFCRFhkMXJWZlpIOFZkTkViV0FDblNhbVhGVkp5VmNFclpyQUZCbElybVBWcDktYXYxQUdsdU13ZGdGOTBZQzlOQXoyQlphOHpxbHZRaUxZUmR4dktfaEdfcE5rZ1lwTENSdHdUd0hRUQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:10:05+00:00",
+   "age_hours": 1.6,
+   "snippet": "Iraq, OPEC+ members agree to keep oil production unchanged IraqiNews",
+   "matched": [
+    "iraq",
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "76f224d27045",
+   "title": "Iraq transits 2M barrels past Hormuz on VLCC in decades-first shipping shift - IraqiNews",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckV5LThxcHVacmhRbEljeVhKZ0Q2N2xfNEZBak9Wdi10NmhDVUpJTnJ3T1Q5Z0ZNdmJOQzNha29ZWUVOd0lDbDN2V3hQOXN2bnBPdk1qOVBUYm1UR0EtOFZZalI1ajNadk5zYXpUa0szRGxpSDczWk5abmptZ1NmV0xTVWFTbnhEZWlVWHQ4QXdkMmdiLVBDX2dNSkEyLUpzRy1TX3FR?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T17:01:35+00:00",
+   "age_hours": 1.7,
+   "snippet": "Iraq transits 2M barrels past Hormuz on VLCC in decades-first shipping shift IraqiNews",
+   "matched": [
+    "iraq",
+    "shipping"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "767f5d378a28",
+   "title": "OPEC+ to keep oil output unchanged for second straight month in November - United News of Bangladesh",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmhSU3NxQnJUOXJ5aHRreVFPX3dPQTNYWXJsM0dxM1FyZzVJeHd4WkhpelNSd1RjTXJoa1Bka1hVeFA3UVdLd2VMcXd2VWdOTTJQNWl6VHZfMTNGYWpSUHBoUmNyX0s0c01pOHZpdlFyQjkzeDRtRW1Zd29kNXVYZmNSVzlkTzgzU2RnOEljTnVSSlpSZXIyWE9fNWd1UEVPOXFuaXFQODk5Y2g3MUxtYmhB?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T16:40:46+00:00",
+   "age_hours": 2.0,
+   "snippet": "OPEC+ to keep oil output unchanged for second straight month in November United News of Bangladesh",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ec165979e0e0",
+   "title": "Domestic gasoline, diesel prices to stay unchanged - Taipei Times",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyakg2NUVyOXJSY0pXS2x0NHVmNWViRHVKZmFUaUpmOXk2VFpKc1RZVXVKRjZVSmpudmpEdDgyaUYzQ0FiWkxFVU00TzcyNDdGcE5Tb21xU1pNbjhHVFE5ZnpoazZkUVBfcF9pNm4yNnhIbVlGN3c?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T16:00:00+00:00",
+   "age_hours": 2.7,
+   "snippet": "Domestic gasoline, diesel prices to stay unchanged Taipei Times",
+   "matched": [
+    "diesel",
+    "gasoline"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "12d420ebed21",
+   "title": "US Seized a Ship with Crude Oil That Was Headed to Cuba and Sent It to Mexico - Mexico Solidarity Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWYm85RlJ0eWZfVUViZXgxU0RTV3NVSnlFRjFoRmQxYzJtaFpvYmQ1TEM2QWFsRXBQNW5URnNJVHJiekxEU0hscGVWX2lDbHBUOTRPUVhrTllENXBsLWc?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:58:10+00:00",
+   "age_hours": 2.8,
+   "snippet": "US Seized a Ship with Crude Oil That Was Headed to Cuba and Sent It to Mexico Mexico Solidarity Media",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a26f7005b712",
+   "title": "Who is Jay Clayton, the man leading Trump’s AI push? - TRT World",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YN1hFbUlIRTA0UUNZZXNBUHF0a1dVVDBqVmhkcWdBWlpYdzQ5OEYyTERCQ0o2Vnd6V2E2NHIyazZ1dE9rYWFuRGxFYTAwSUk1ZjgtX2pfSks?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:49:26+00:00",
+   "age_hours": 2.9,
+   "snippet": "Who is Jay Clayton, the man leading Trump’s AI push? TRT World",
+   "matched": [
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "528398c767da",
+   "title": "G7 agrees to coordinated 100 million barrel release to stabilise energy markets - Gulf Business",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0RTV09fNWtHZVp2Zk16MVF5OHZNRGRkNERWOExMMVdZN2xfWk5vQ2ZBblJPY1JkdVI3LVE4aGRzMFhKNGc3MkhmRXoxSmdvcXlJXzNsS0EtUzY3OC1SX3J1WlFvcHhZLS0telpfSGRvQ09uQUhPWE9xYzVudVdkaDZ4UVptWkhzd1p5Zmt2ck0yUTZwSFNTTV9VeEItUUZubzI3UlRiWUlCTnp1eVVtS0daWkIwNU1G?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:45:43+00:00",
+   "age_hours": 3.0,
+   "snippet": "G7 agrees to coordinated 100 million barrel release to stabilise energy markets Gulf Business",
+   "matched": [
+    "gulf"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9fbfee124dab",
+   "title": "Iraq ships its oil through Strait of Hormuz as US-Iran war chokes exports - thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaXZVVFhoTUZGY1RWeUlxNVRnZkFWNU5McVR1eHpBaHFQcHUwU0IzckVRVHNlTzZkV3hqdVkzQXE2SlVpdFl4V01rc0RIZHp5bnhYZVdUTHNpOGNQcldibGJTWHJLOWlRdjloeXVvQzMtd1JEZGFKWUlBMTVLYnlRd3dCd0JKVDg3aXMyYzVsTU5LUnQ0dzFtWXZFT1kzcWt6RGdReGlIMGJBWURKQ1RtLWhWbVZHLTlfZV9yM2xQTGlleXMxOFp2NlI4OEx6X19nN25SZC1Ham9KdFhRVmN4U3NYdmtBb2F1?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:45:00+00:00",
+   "age_hours": 3.0,
+   "snippet": "Iraq ships its oil through Strait of Hormuz as US-Iran war chokes exports thenationalnews.com",
+   "matched": [
+    "export",
+    "exports",
+    "iran",
+    "iraq",
+    "oil",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9b8a727b5055",
+   "title": "Opec agrees to keep oil output targets steady - Irish Examiner",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HcS1OYkd6V3RZd00xSkdiTFZjSU1TUk5GaDg1MUl6T0sxQldmTzZ5aVF1UTFPak9wODlrYVV1SUhycnU3X3lTdW1ISExCamFXcWlVUndrOTNjVDV6MHVaMG1EYXVhZi1QcWNRRkFNX3p6RGM?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:45:00+00:00",
+   "age_hours": 3.0,
+   "snippet": "Opec agrees to keep oil output targets steady Irish Examiner",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "bd0d7c46c9a3",
+   "title": "Crude Oil Cuts Losses as Traders Eye G-7 Fuel Release - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnJNODFJQ0xlUm8zN2FkRzN6RUZRbzhPRlg2c3h3QmpyOUhKNy1UY3IwQ2d5OUltaDNIS1BjdmVQZ2RSLWsxb1hwRkNESFBSSXdOVXNOU0RNd1d4ZWY1N0JMY0M4VFNBYkpYRUE4VzdJVnB3Z0VidGVraER4SUctdk10cGFxZnYybmpvTFAxdW84MXVYOU9nTGp3WGY4LWpjcmxHMQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:41:46+00:00",
+   "age_hours": 3.0,
+   "snippet": "Crude Oil Cuts Losses as Traders Eye G-7 Fuel Release WSJ",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ef45ceaf66c4",
+   "title": "OPEC+ Decides To Keep Its Oil Supply Frozen in November - teleSUR English",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSW5aUGYzbDV6UndjanVFVkJJdEdaUWxxdE5IX1A4VkVxNDhhUnpqYy1DSHJuSG43dXJkSF9yWDlERzctXzZDYnlmZm5xYnZvajB4SUpTNlI3WmRWODYwb3ZQNzdNcllYaVZsLTYteG1XWDFIRVBNa0dZbUxFcVZGaUVhY04wWDJFalRzSXZoTQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T15:07:47+00:00",
+   "age_hours": 3.6,
+   "snippet": "OPEC+ Decides To Keep Its Oil Supply Frozen in November teleSUR English",
+   "matched": [
+    "oil",
+    "opec",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "6c0fba874180",
+   "title": "Diesel Shortage: PIF Energy Plan $2bn Investment in 15 Oil Tankers - - Insurance Edge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzdpVi10Ql9SQ2hSc2c4X2k4TmF4aGNUekRxUDFfUVJiRW4xMkVFRWgwS1duTXlXME1JTTdOcHFtRzNBR1U5aTZjcnNGbkJOdmZvVHEwYlVtekw1Rlo5OU9iR3Q1Wll4NlU1T3AyZ2xIdWxjUl84VDROZlZDcmNtZXIxTjFWSU54SHJrMWJ4dktDVFkxVFhvc01xcWNKVmszZ2dQcHFB?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T14:03:45+00:00",
+   "age_hours": 4.7,
+   "snippet": "Diesel Shortage: PIF Energy Plan $2bn Investment in 15 Oil Tankers - Insurance Edge",
+   "matched": [
+    "diesel",
+    "oil",
+    "tanker"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ea2a24471fd6",
+   "title": "OPEC+ To Maintain Oil Output Levels Unchanged In November - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHZQejlwNTAwaUlwdDdWa1BvQTAtZEpsTjdDRTVULThuNWRCZndUaVVNdkdDWjJMNXM0dlJpcmlCdE1DbDQ0ek1Kd1E2RGd4RW85dldON1FIYnB4Um5sZ1dYMmtTQVo1SzlqUHctWlNnMDVmb0VMMndxbFV6dXpjY3hJS2ZZcV9XVHFGS3pEV3hRbUhadGFkWGhDcGtnOEozRmww?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T14:03:31+00:00",
+   "age_hours": 4.7,
+   "snippet": "OPEC+ To Maintain Oil Output Levels Unchanged In November BusinessToday Malaysia",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7f603c68c2b6",
+   "title": "OPEC Plus Delays Production Review Following Middle East Conflict - suaragarut.id",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jbDlfX2JMb3FCV2ZjYnhaVDREV2VldDhkUm9nR284dEdhU1YxQlViZFhuWVlEVDMzVlBOU0ZqYnN4TGJUSXJESFI0Qkp5UTB2VFU0UC1fQTdsdDJJQTMtdjg5NW5HWjNDdHBr?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:52:46+00:00",
+   "age_hours": 4.8,
+   "snippet": "OPEC Plus Delays Production Review Following Middle East Conflict suaragarut.id",
+   "matched": [
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3fe5f7fc0fc4",
+   "title": "OPEC+: No Change to Production Quotas for November - دزاير تيوب",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMkMyQzc2MkdXY3hkVkRVUlFyLWdtdndxVnB2MUFzd0ZOMTdldGVncEp5cUdwU2tfWlhKd2czYTdnQjRCdjVQejZPWTRicV9LeDRObGs5dlpqQ0d1U3BsVTZESDdJSDlabm53VzdjNUxCaHpmZFpqcFhvUTJtS0VDV3dGX18?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:49:35+00:00",
+   "age_hours": 4.9,
+   "snippet": "OPEC+: No Change to Production Quotas for November دزاير تيوب",
+   "matched": [
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f6553e8ed247",
+   "title": "IEA releases 80% of pledged 400 million barrels | Tap to know more | Inshorts - Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVFc4ZXJJd1FQOTFod3pGVEF3ZGRCZmNpVkVqVVZKd1dBcnd6ZnU5TW14bzYteEE1ZG1yWjBZTmNqLS1EZWNHTTBKZlZqOXpfT0V3SUxacVRMSzJyYmszTkNxb0JIWnF5RmJXYWU5YkJ5LWRxZ19SNnZRU1hhZkVCMGxBcUhhZ1dPYllnd0VfMk9JS0XSAZMBQVVfeXFMTlRXOGVySXdRUDkxaHd6RlRBd2RkQmZjaVZFalVWSndXQXJ3emZ1OU1teG82LXhBNWRtclowWU5jai0tRGVjR00wSmZWajl6X09Fd0lMWnFUTEsycmJrM05DcW9CSFpxeUZiV2FlOWJCeS1kcWdfUjZ2UVNYYWZFQjBsQXFIYWdXT2JZZ3dFXzJPSUtF?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:47:23+00:00",
+   "age_hours": 4.9,
+   "snippet": "IEA releases 80% of pledged 400 million barrels | Tap to know more | Inshorts Inshorts",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "dfc95c1db0b0",
+   "title": "Most Gulf shares end higher on firmer oil, US rate bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFU4dWNfNXhnZHRuZjJSVFZXd1duaHUzSVlLTThwSm9aVW41ZnRKcElHZXFON2taVWJ0eXZvU1F6SHpuVHhRMGhsQzFvWFJIQkZJN0FtRm5FTnRVR0tkTm1VaHpTakxncnNlb2hYQk40ZWZDc3h5RkZaNkV1eU00dkw3U0liSlFTcjhWd3VTQXFKVEdZWm4xTTkwTDZlbERiRWJEZ2FCOVo?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:28:09+00:00",
+   "age_hours": 5.3,
+   "snippet": "Most Gulf shares end higher on firmer oil, US rate bets Reuters",
+   "matched": [
+    "gulf",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a700e7b5416a",
+   "title": "OPEC+ to keep oil output targets unchanged in November: Report - ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WanJWejFCakROb0hfOWJzZWlCQU1YRm0tMUVxUHhpWmZwUFN0TGdGWUkwdi1qUHNsSFlEU3ZHNVE5anlPSVNzcEh3MFBKeDlpa1oyNkVDclhGX1dJQ0hzYTJVR01DUTh1b1JjRHRaZw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:25:38+00:00",
+   "age_hours": 5.3,
+   "snippet": "OPEC+ to keep oil output targets unchanged in November: Report ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "d7e3a9a4330d",
+   "title": "OPEC+ holds November oil output targets steady amid supply squeeze (CO1:COM:Commodity) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWo0RnhicV9MMWgzZkJjdXVHcUFRYU5aVUl2c3hiY1dsYkpuXzNiNXlsLXBRS0hEd19PY05PQnd3bVJSOXdqTzh5ZktneER0WS1FSGdHWXduTFdJZXlDeW9VM0hOcXVNb1VUc0ZpaVJ6Qzlha3RFdVRRdjdKSkJ6WXlfWEc5dDh5ekpOZTNoNWMtTl9LaWFVb2JGZXNkWldTU1VBYlFB?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:06:59+00:00",
+   "age_hours": 5.6,
+   "snippet": "OPEC+ holds November oil output targets steady amid supply squeeze (CO1:COM:Commodity) Seeking Alpha",
+   "matched": [
+    "oil",
+    "opec",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f6891bd59b92",
+   "title": "OPEC+ agree to keep oil output level unchanged for November - Saudi Gazette",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWJ4Um83U2ZLYWMzYWVHNHVpZVJ4OUgtZkhWMXNkMUVad0c2eHRmNFpqR0w1djI4TmNXMk1nTW5OYjZSV1dIbTdiWktxVkdhejJzUi1DaHpVS3hOTzdlM1RaUXZzZWVnV1I1SWhMMDRzZjNNMHp5YU5ueDVHa3R5d0V5aW5qNUdud2E3Q21oMXYzZlNwN0xQUkQxcnlkbHdTU1U5WDJVLUhKV0t1RV9lZUZwd1E?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:01:00+00:00",
+   "age_hours": 5.7,
+   "snippet": "OPEC+ agree to keep oil output level unchanged for November Saudi Gazette",
+   "matched": [
+    "oil",
+    "opec",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "e8d01bde6f91",
+   "title": "IEA’s Birol says oil prices starting to fall after reserve release decision - Malaya Business Insight",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUdNSkNRalM2bmZCd2t4cDVyWmY4cEliQ1RHOTFqUjBRMjFncjY0aGhfLU5SanlJbDFUdjBZWlFHejlxclc4VDBUOTlrYVJyX0FURndlVEctS2h5RnpwalFRbVJ1d29mcjNHSmdxXzdFU0hfdmJBbWJtYVZkelZ6bXQ3eGFYajYzZmQzdE9qZjd1cDlFcXRJdlNmdHNZUUhTcWRiUWM0MUVFclJJWll1VVRHUHNFd2tfZjVvMWgzSUVsaGpqQUVpVFdB?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T13:00:00+00:00",
+   "age_hours": 5.7,
+   "snippet": "IEA’s Birol says oil prices starting to fall after reserve release decision Malaya Business Insight",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9f8cc55a2115",
+   "title": "The G7 has agreed to release 100 million barrels of oil and reserve diesel over the next four months.. - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83S2F0a3UtTm4yS1BsaUJUV3p1N0hrbk1uZFZsU0pVXzJpcDBoeDhRdVduVTBUOXdrMDBMWjlMMWxHZWRVbUpWQXpoSGhhc1U?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:56:46+00:00",
+   "age_hours": 5.8,
+   "snippet": "The G7 has agreed to release 100 million barrels of oil and reserve diesel over the next four months.. 매일경제",
+   "matched": [
+    "diesel",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "6fbbd63efa51",
+   "title": "OPEC+ agrees to keep November oil output targets steady - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOempIUkZ0eTF0S01zTDE4OGo3cUNxT1I0MjVDeGpoOEhPZzRQTEhSZ0NYZzRHU094WE00aHNIcENDR2txMmR5dWF2YTdTLVJDVUdlaWRXbW9MY0ducm1QcE1sU2FDTldEcWFIU1gxWkxiRzg0ZTdBNmR6N3diWmhoWWhKanlSWWlyS3FzemFnQnBpRG5HdnfSAZsBQVVfeXFMT0tUdUs1TWpkSkFDWGpEd2NTc3VZOHF4Rm55VERuVmNpZXZyZHY1S2ktTzVRYUlfNHpDdGZuaE5IYmxfTHpsOG9rNUM5TTNiYjJ3Y3pNbW1CcTI5c1hDcjAwZmxiZkh1TU9Sb213WEEwLVdVaGQyOXlBSUNRakdIZVo3dkNxYTFmc1dTTHFkQVBQWkZZUlItakZBX1E?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:54:18+00:00",
+   "age_hours": 5.8,
+   "snippet": "OPEC+ agrees to keep November oil output targets steady CNBC",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "39c50f919475",
+   "title": "Iraq Moves 2 Million Barrels of Oil Beyond Hormuz... - jordannews.jo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnV4cjkzMC1DZDBOVU9MdmRyZGlmaG55ZVp1UEgxb25iUTdEMks0S1phRmxHRU5ISklONzMtR1lqNGtxRDJMUGxzaXhuR1NOU0NyZVdjLWwxVFp5bi1FRVZuZzZwcC1XVzdiTC1Pb0lFOGlRX1Nac1Z1VnJRd2cwelJ2NUhWdE1VX1hlaXhfX0RNczk5UjZCaEpIWGQ4alRMV3dj?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:45:20+00:00",
+   "age_hours": 6.0,
+   "snippet": "Iraq Moves 2 Million Barrels of Oil Beyond Hormuz... jordannews.jo",
+   "matched": [
+    "iraq",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9b4576974631",
+   "title": "RBI May Hike Repo Rate In October As Inflation, Oil Risks Rise - tradingview.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak10Rl9hX2hSajVMVWRBWnc4a3RFVXgtWF9ZTjFCLXg2bGpIU1RPQzByR0ZfelVUY0R1eGUwTk1NX3phS1lKQ25MZmliWXNCMWhkQzBWNUt5RFlxVS00ZHdaVDlaWDVYM093bjlZMGI4WkYxZUU4SWY3T1ppS2RfQ3FCaHBfM0dRM2FNbFFSWWNpVlJnai0yVUpKcV9PTHBINUFhb0xfelMtc1czREszRjlocFBJTFR1cHc?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:31:20+00:00",
+   "age_hours": 6.2,
+   "snippet": "RBI May Hike Repo Rate In October As Inflation, Oil Risks Rise tradingview.com",
+   "matched": [
+    "inflation",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "fee3456055cf",
+   "title": "Opec+ Leaves November Oil Production Targets Unchanged, Extends October Pause - News and Statistics - indexbox.io",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk51bXlGdTVsZHBhSGZXWTdxUjluczJGeExFYmJJTG1vN2tMQWJWZWpERnlZVXlzSzdVWk83MXhENXEyWGVVdGtPUnl6UGhBT05kc0pBdjB0MGV5Z0o4aWg2UjNBNzZCNXZHaGNZbDcybXhjWEVsYTIza1dwYVZHYXRRTnYtdnd1TmNrN1FhV2RjcFFvUENfOEpNQmxuQXlXby02S3ZaRTVIQQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:30:29+00:00",
+   "age_hours": 6.2,
+   "snippet": "Opec+ Leaves November Oil Production Targets Unchanged, Extends October Pause - News and Statistics indexbox.io",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "aa6403bfd931",
+   "title": "RBI's Rate Decision, Crude Oil, Global Bond Yields to Drive Market Trends - Rediff",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGlhM2Qxa1VrY2c2aVprM3NudkxIeFFNLXJPdUZCbE5PbTE1c0hOTFJSbTAzOTlwNy0taXJqMEV5WWhBOFlud1JlWTRJWkg3WEtRWkZoMEFUbWdFelBlRnlkaVo5YUFoUUVkTmlOX1dXNEpYRm90Q0ZkQ0l4blZtQ0VNSFd2SWlqRUJVenJScXVmelp6aVV3dXFVWDhzZWo2ZWpZaWpHU3BJMl95QURaM3g5eUFPcmxzMjdCZjlDWDYyQm9sMXhlTHlTaE1DWndsYnE3X3JlSdIB2gFBVV95cUxPZVd3OHd5VHB2UURRWU9uZXZ2WEVMZWFPSHg2YnFsWUR3MzVoZFJ5QVBud3Ntb1Y3U3JHQnlWem1DWkNGRVVTTnRZc2xGaHpXV09RQXlPRThkdDRRSWp2S1Nqd2FFbTBBdk5yTkZKcm90LWgtcmNQQ0ZXd1YzaTVoY0VhSzdwRWt6dk85Zk9zX0FXeTdNc05EX1I1bWdEMVdDUDg2czVWSy1sQkE3QXcyeXNla0JWWUhvR0RIYklqTFZqQzFreGZOVk9NYnlDb3d1T29pdTdURFFldw?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:01:29+00:00",
+   "age_hours": 6.7,
+   "snippet": "RBI's Rate Decision, Crude Oil, Global Bond Yields to Drive Market Trends Rediff",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b5959f4ab4b2",
+   "title": "Floating Power Plants Are Opening a New Energy Frontier",
+   "link": "https://oilprice.com/Energy/Energy-General/Floating-Power-Plants-Are-Opening-a-New-Energy-Frontier.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-04T12:00:00-05:00",
+   "age_hours": 1.7,
+   "snippet": "The renewable revolution is running out of space. Utility-scale solar and wind farms take up enormous tracts of land and are facing increasing legal pushback from many of the communities where their development is planned. However, an enormous expansion of clean energy resources is still needed to stay on track with any feasible pathway toward keeping global warming within 1.5º Celsius of pre-industrial averages – the threshold to avoid the very worst impacts of climate change. Moreover, the expansion of renewable energies is becoming…",
+   "matched": [
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b6cbe8372bb6",
+   "title": "Opec+ keeps oil output targets unchanged for November - thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHZsUm5DS0VsbzNBNTJNQk1nMGZBNzdISW41NWtKR3BZTmVQeGhGQjdIaEFJQXpKWjhiaDZiZ0xDV0RST1J3a3ZFNmFjNkhIOVlFQklyNWJsc2JEUldDRGdDU1k1MTBObk54SlVKN0o3XzZObUk0LXdxWnJCYk5tdXVrQTQySGNSaF91TVc0SzBJOUplTnBEeTFFd3hvUWtnS05KUkJMMTJUckJINlhNVHRn?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:42:36+00:00",
+   "age_hours": 7.0,
+   "snippet": "Opec+ keeps oil output targets unchanged for November thenationalnews.com",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9431eb2315a7",
+   "title": "IEA Releases 325M Barrels of Emergency Oil as G7 Adds 100M - Menafn",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmFvNkNZM21sdGhPRHhCNk1ySkxiRFdjVENSQUwzWEZFcjkyS0h0LURWLW1IaTdMZW1NQmdCcmZ0UE9kUDhpODAzT3ZRMU5VZGZqeC03RkpPX29ra1NETWtOVzJ6Z2t2RTRtR1llMGVoNmVqeUlxN2tJMzNNeUxMYUgxaHhkczR2eXMyU2JwMm1JZw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:37:34+00:00",
+   "age_hours": 7.1,
+   "snippet": "IEA Releases 325M Barrels of Emergency Oil as G7 Adds 100M Menafn",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "dc619527eccc",
+   "title": "G7 Unveils 100 mmbbl Reserve Release to Ease Energy Market Pressures - Egypt Oil & Gas",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUU11WnFqV3dVQ21mYTBUUExMNnpETkkyV1hFLV9GMHVPVGNNc21XQU5neFlvV3VQMFJLN2I0a1FIZ2RlbHBQNFdRa0dxMmV3ZnVEQ0w2ZnpmQzRDYkthX0dKaWNyY05sc20tcmFDMW9lTk9CUGxTUkluQnRSQno0cV9Pc21jMkJiNzZpU01fOHFrODg3aWlvNnZTMUpkYlpi?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:33:20+00:00",
+   "age_hours": 7.2,
+   "snippet": "G7 Unveils 100 mmbbl Reserve Release to Ease Energy Market Pressures Egypt Oil & Gas",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "0471f8c92222",
+   "title": "OPEC, Allies Hold Oil Output Steady Amid Middle East Tensions - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmFlX3pxTllubHhKWkgycEVOdlZ3c2F3TzA5OUU4RmFmWmQ2dWlaY3B1TlFfek85dHhZakt3aFJHZjlEUEJ2Zk9MVldfeTdUVkxoUzN1MU9wUWlUdGhFd3M4T3dNamMxbGprT1A3R3g4UGI0Q2RyU3hrczI0WExYWlpNa3N4RjlNRzFGN0U5d1NPN3p4VlN2R2MzRkc4WXlyV3Z4Z21ZZHVtY3FzYmc?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:32:00+00:00",
+   "age_hours": 7.2,
+   "snippet": "OPEC, Allies Hold Oil Output Steady Amid Middle East Tensions WSJ",
+   "matched": [
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ae3191f1c24a",
+   "title": "OPEC+ To Keep Oil Quotas Unchanged In November As Iran War Continues To Impact Output, Keeping Crude Prices On The Boil: Report - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPal9HT1l3Ym9CVUlfcFhnZ1lJMUFfbmh3TFdLd3A1OE1zd3EzUEFZbXI0RzVpYWpweUxRQTduS2hIa0ZDZHYwSndrN0plUS1jeDdfX0ZiZEJPcG50R3BaRmpNejlQRHpzYlBxUnU5Sl9kb1pFejFiTU1zbld5dXhiR3V2eWhhY3ZMRkpEVnJFT0k0Vi13V3JFbmNERnkzV3ZqQktpSjBTQ3dlZlRqYmZDb2puR3VkMS1BVUNYajdUN3VTVjAxb25sZC1LemRra215SDdPb05HNUVWdFd3WmthOGlRaTVTal9NVGVWdDZGMk1wZmdnLWpSYlRBMHFPeU9lN21mTkJpMWFNbHEtaGFxR1ln?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:26:23+00:00",
+   "age_hours": 7.3,
+   "snippet": "OPEC+ To Keep Oil Quotas Unchanged In November As Iran War Continues To Impact Output, Keeping Crude Prices On The Boil: Report TradingView",
+   "matched": [
+    "crude",
+    "iran",
+    "oil",
+    "opec",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b7555c8463ab",
+   "title": "Organization of the Petroleum Exporting Countries - Organization of the Petroleum Exporting Countries",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NRGtCc2E0NXplZl9UOHFrMVl0OUNfcFRaX1RIdTVTUlFEVTJveS1DT3NENS0ybW1STkFxU2Nsa2JlSVppazFpVlpIZFJ5NlViYmE5MXk2WUhPZWhITHBoT3Y2bk12bWtNUVE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T11:14:15+00:00",
+   "age_hours": 7.5,
+   "snippet": "Organization of the Petroleum Exporting Countries Organization of the Petroleum Exporting Countries",
+   "matched": [
+    "export"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "64c09ad59f0f",
+   "title": "G7 to release 100 million barrels of oil and diesel, will it curb prices? - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWE16VFQ0OUl3bzdndnJJWThfVk44RkJpSW5DVnNhVlpvUEVXRERibG9uY1JHRjJfUDd3NWJjN1RKSjl5UWlzN0dfLTFOY1hWQTJRZm9YUDhOMlJldWNJbzdYRVgzUDFud3RCVzJURDU3bnNHZEpWaWNudGFZcXpfa004eTFPY1d0dkJ1TWZadWJyT29pd3M5UktYX3AyX2RydkJxZUxNak40b2t0YU9XdEVR0gG3AUFVX3lxTE5SbFhyWHIxSVZyTDJxQkQzeUo5VWRJYlBvN0ptQ0stVXNTN1lNbXh1X2xRMUVTWDl6akZEYlZYcmRWdFdIbWROQVBOX0hPc1NjRDFyM1hBYlloTXNtb2xocWZXWnA4SWNxTVNCVno3N042V3V1U195bjU4cWlZSWx6SGJXQ1Y1UlFtX0RSaEZ0T0UxemhCTzgwS0VuWUF2bkhldEt5UkRZZVJ6VWsxaTBRNGJScVNQdw?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:54:13+00:00",
+   "age_hours": 8.8,
+   "snippet": "G7 to release 100 million barrels of oil and diesel, will it curb prices? Al Jazeera",
+   "matched": [
+    "diesel",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1d3514c79830",
+   "title": "G-7 oil, diesel reserve release seen as short-term relief only - Daily Sabah",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3R3VXA2eUxZODVINVk2RG9nS0YwUWx4ajEwZk9YcnBhSWJoM1A0T2NzQkRWWllIRUdNOFY3TDdIVW1YQTBNZlhwdFZjWHp2Y1NrYVdwa0pGV0w3MFJ5WW9tYkQ4QnlSd3ZETDJLblJCRWZKOUl4UGp1TGsxVmlEUl90VGFqaDY2dXF2NVkwV3FpQTBaaUJVdUJ3Vzh6WHUyb25jdmFCU2RsUjhH?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:50:59+00:00",
+   "age_hours": 8.9,
+   "snippet": "G-7 oil, diesel reserve release seen as short-term relief only Daily Sabah",
+   "matched": [
+    "diesel",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f16396a9388a",
+   "title": "Iraq Reports Export of Two Million Barrels of Crude Oil Through Strait of Hormuz - 8AM Media",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWozVll6WXZyYmNaajBJbElhX0FwU0VLME1xbG1wbUdDVmN0YmdiNUs1X3ZyNmxMNWdneTZJTWM2R2VSUFMwMXl6YlUwcnJZbThHdjZYTktnMnEtZDZjc0VNa3QtVzlHWWtvNFFPQmhXRm1YZFM1TlRoSlBIYmR2VWJZTlAxZXRqOXo3ZmJiNkVtUGFMOW43WVducFYwVXZPdmpQOERR?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:45:01+00:00",
+   "age_hours": 9.0,
+   "snippet": "Iraq Reports Export of Two Million Barrels of Crude Oil Through Strait of Hormuz 8AM Media",
+   "matched": [
+    "crude",
+    "export",
+    "iraq",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a86b34545a18",
+   "title": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG1iLTVtMXZRdklSMENMOHdXQkRwWk00elVVc0NCUEoxYUo5dU9EcmdWd1RMNWRvVHdHVFZUU1FjYTFjNS16c2swbklEZV9DZ3UxczY5bHZ1bTR0TjNYdkFuLWFtRE5qQTY1YUdtaGRLdmRVMlo5WjRUd2s1RzNDNFBXWkppRFo4bFJiNDBpRThjeXc5WlpHZng4dUhleUFx?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:25:50+00:00",
+   "age_hours": 9.3,
+   "snippet": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com",
+   "matched": [
+    "iea",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "cce5a86979d7",
+   "title": "G7 and IEA release oil reserves amid global energy crisis - Daily Times",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjZDODFfOWpWOXdxUmlfcmtxakhvZmFsQUFXN2FNS1V0Mksza21GMlZpdjM4eVBMTzNibk1acHNGeTJkWHFmX3lydHZEd3dWMlhqTnJ4am0wMzhVUHRwbVJMUThvbk9lY3B0NExTc3RBSUFaNXJKeHpZUkQ1VXJiR2t3S3liYVI4UFdSbTQxNjBHT0J0djhN?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:23:24+00:00",
+   "age_hours": 9.3,
+   "snippet": "G7 and IEA release oil reserves amid global energy crisis Daily Times",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "4d50999aa2ae",
+   "title": "G7 to Release 100 Million Barrels of Diesel and Crude After Trump Pressure - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sMGV4UXNLNHhwNnljZzJkRE5sLVVXdVRCUFU2a0ExMlZJSzVlbEVpVElRMEI0N2hiZUdUWUZncDdiYnRGdEtyTHl5Y2U4bTdVaGVFMQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:20:24+00:00",
+   "age_hours": 9.4,
+   "snippet": "G7 to Release 100 Million Barrels of Diesel and Crude After Trump Pressure bloomingbit",
+   "matched": [
+    "crude",
+    "diesel",
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ecfdd7d1fc68",
+   "title": "325 Million Barrels Released From IEA Strategic Crude Oil Reserves As West Asia Supply Disruptions Continue - Swarajya",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYzJtTGJwVGpHdVNJRmhKWUFtd0R0M1g1TURBRlB5VWNkd0dEUjFQdlpVOHpIRnZYUXpzSG1uTVlXMllkRjQxQ1QwczRrMXpYdGlLTmlvYV84cTJHQ3R0UlVUdW53QXhzTlFON3lVb0hUZlFMN0JnZUtyR0dFVnBrTXNRNkJmekV2ODJqNE9wOXVqdi1nX1N4bS1jUFFMV0Fmam5WTTVmb1RKVTF5cEFkd185LXRrLVlRV09TRHZOM0V0WnJDM2l4U19RTXZ4ZWc1QWZ30gHjAUFVX3lxTE4tOXNuQVZIVEs5TWt0cGEtWjFHQ1h5QUJXZzFyQmdYRTJncTBtY3JnQ1RHclYweXJJX3dXWHE1LUQ4QWVEM0pINGxlU2kwMXZyakVWUjNHMGpXbGZ4OGF2MzZacUswUzlrOEswQl82Y1RBZ3lUUjFUTkM1RWk5UzgzVjlCakVvRGRlc0h2MVo0eVgzdHhyQS1VOVZIVlp2VXM5aVRNVHBTWFBISjNINzR2M285VTQ5WFFiR0prN0Y1c3g2QVdOTVZfcVRBRnVubjFEMW01ZnNNWnVUaVlCZHAyUERj?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:10:26+00:00",
+   "age_hours": 9.6,
+   "snippet": "325 Million Barrels Released From IEA Strategic Crude Oil Reserves As West Asia Supply Disruptions Continue Swarajya",
+   "matched": [
+    "crude",
+    "iea",
+    "oil",
+    "reserve",
+    "supply",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b604eeebaaca",
+   "title": "US to receive potash shipment from Belarus as relations thaw",
+   "link": "https://www.ft.com/content/9cbc0aea-259a-41eb-bbf4-ad8a674ca8b7?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-04T09:00:07+00:00",
+   "age_hours": 9.7,
+   "snippet": "Washington has begun to ease sanctions on Minsk in exchange for the release of political prisoners",
+   "matched": [
+    "sanction"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "6c98794b0c8c",
+   "title": "OPEC Set to Keep Quotas Steady in November, Delegates Say - livemint.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTNYYklGRHg2cXVzNy1YWUlrbHYySkNqLVYyYW5RUW5URHZEdGZSUXU0dmNvYjhvdkkzNm9KSkhSTEl3M1VKM1FtNFRBLVRDaGl1TVlNdllnNTNsd29RaVdJOEVnb1RSVDNUbWR3TjYwaUVvZkQ4eEtOZTJtX0d4dVhmMUQtN0NQNm11bXQyZFFmRDBRR19TMXVfMEo4X09IYmRmbXZiQURrU0NIbUxFRGZn0gGyAUFVX3lxTE5hM1hiSUZEeDZxdXM3LVhZSWtsdjJKQ2otVjJhblFRblREdkR0ZlJRdTR2Y29iOG92STM2b0pKSFJMSXczVUozUW00VEEtVENoaXVNWU12WWc1M2x3b1FpV0k4RWdvVFJUM1RtZHdONjBpRW9mRDh4S05lMm1fR3h1WGYxRC03Q1A2bXVtdDJkUWZEMFFHX1MxdV8wSjhfT0hiZGZtdmJBRGtTQ0htTEVEZmc?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T08:50:09+00:00",
+   "age_hours": 9.9,
+   "snippet": "OPEC Set to Keep Quotas Steady in November, Delegates Say livemint.com",
+   "matched": [
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "cff976ba248e",
+   "title": "Iraq moves to give state oil marketer SOMO greater flexibility in crude sales - middle-east-online.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmNLZWpaaGhFY1NGWlE4Q0VlMF9tQkV5UE9nUjRKUTFFSGN4bjBfdW44WTdhVWQ3cnY0U3k3Yi1nLXI1a29sUmdacW9XbW94alVGU2pwX0V2UDFJX1hJcUd2T1VFSGxpZ19GU05NMVJCRFBHekxYRU5jQV8zMTdPYUs5V2htSHNyRHVNbDRLM2hYYm1PZnZJSHBnRk5LNjc2RGJ3SXFNN0M?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T08:01:49+00:00",
+   "age_hours": 10.7,
+   "snippet": "Iraq moves to give state oil marketer SOMO greater flexibility in crude sales middle-east-online.com",
+   "matched": [
+    "crude",
+    "iraq",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "20ffb7ef5e09",
+   "title": "OPEC+ Set to Keep November Oil Output Targets Steady, Sources Say - themoscowtimes.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGR4cEt2X0poX3lkd1UyWUpMSmtZRFB5ZE9yeDM1eEtlVmo3MkpHa3JhZFhsLVh3a0dpLU0yMVVISXF0TzQ2ZTF2d3dkTkdkbVBYaV80OEJyenptb0hDUlEzZHBaNWx0UjdBWVpXTU5ZOWU1cHZnRUpIVjN6SjVrcjBDS1NqN081XzhZcDc0bjN5SXJNTnhJME9FWkpqUkUzSDJwdDhUV0t5NVIwNEtIelBR?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T07:53:24+00:00",
+   "age_hours": 10.8,
+   "snippet": "OPEC+ Set to Keep November Oil Output Targets Steady, Sources Say themoscowtimes.com",
+   "matched": [
+    "oil",
+    "opec",
+    "wti"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "0478d98ab885",
+   "title": "Shafaq News..EIA: US records zero crude imports from Iraq - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxTTREMThlUmtfa0dzNjM5Z2RhZ2pJS3VoM1ZQTVExLUpxaFk1V3JHTDF0dno2WENIOExUYVZCWTBrblJQU0V0endlSTYxOFlISTl5Vm5nME1GaUlqRWhsaEpJSWlrLXdxczhxVEowTVpUOU5XUlBsT202VWl6QQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T07:17:46+00:00",
+   "age_hours": 11.4,
+   "snippet": "Shafaq News..EIA: US records zero crude imports from Iraq شفق نيوز",
+   "matched": [
+    "crude",
+    "import",
+    "imports",
+    "iraq"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b79a9964bb9f",
+   "title": "IEA chief says over 80% of emergency oil stocks already released - Yeni Şafak English",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2RaNnBBMkpOZ3ladzQ0V1JGNWpuZWx6aGdLcGRJYzF2MGt2TDNGTUhya09RdllsU3BPWmJiT2pnTGdmVUdmZWk4MXJrUWZ5ZWJSXzVaSTJ5MjdpeThWdFJJVDAzQjhvUDNHRmVyNmFzSHZWXzRjUGd1TmkzSzRISXkzaW1aMnBZekVYV2VmaEQzZFVianV1VFlOaWxHM055eVRjLXFOUQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T07:14:03+00:00",
+   "age_hours": 11.5,
+   "snippet": "IEA chief says over 80% of emergency oil stocks already released Yeni Şafak English",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "d2b65da122ac",
+   "title": "325 million barrels of oil released from strategic reserves: International Energy Agency - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUpXRnRlU09fYVRiM0tYWTdmc01HcWJ3MkhkNlFHNU5Rc3d5dEx5ZUIzbFFtVlVDTVZjaURUQVFxa1ljM1dHck9qSlFTa21INzlrdXB1bUJMaDB4elliLUFUQTZhbzM5UEtETDdKaWlIRHFxLWFDMHBQVWR3UGQ3dWFqa1BDaVVvbmNnV1ZvWVVJR1piS0lmUnYxYXlvTFlMV2U2UHdfNm1aaGxvcGNRWFJMVG0zVVpxRmotV1NfTUNDUk9qOXdhcUxqbWNtemNFdzI3V3RKZmY0aGEtRURjT1E4VFRhTUh1U3U2cG93bVc3eDBIOFk5NWxVc3RYeEYwMUFR0gGDAkFVX3lxTE9lSldGdGVTT19hVGIzS1hZN2ZzTUdxYncySGQ2UUc1TlFzd3l0THllQjNsUW1WVUNNVmNpRFRBUXFrWWMzV0dyT2pKUVNrbUg3OWt1cHVtQkxoMHh6WWItQVRBNmFvMzlQS0RMN0ppaUhEcXEtYUMwcFBVZHdQZDd1YWprUENpVW9uY2dXVm9ZVUlHWmJLSWZSdjFheW9MWUxXZTZQd182bVpobG9wY1FYUkxUbTNVWnFGai1XU19NQ0NST2o5d2FxTGptY216Y0V3MjdXdEpmZjRoYS1FRGNPUThUVGFNSHVTdTZwb3dtVzd4MEg4WTk1bFVzdFh4RjAxQVE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T06:33:00+00:00",
+   "age_hours": 12.2,
+   "snippet": "325 million barrels of oil released from strategic reserves: International Energy Agency The Economic Times",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a9e2edf004b8",
+   "title": "IEA: 325 Million Barrels Released From Strategic Reserves - srpske.rs",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzhrTUt6dWJiT3VCQ2RvTG1lTk5tTHFmck4ybFpPZ3FmeVhtMWQ3aFRNODNvWnFJcjUzT0FQRUN4RHlBVFhrN0EzX1M0NlU0LWZCblJhMnVYWXJ1aEZkMUVhNjVGX2pzT19idW84QUwwY3FiaFFUaS1HWE1PZ3JFRWo3XzF3V1o3OUIwcWVOYm00NmRWa3FaNUtTUHNlTG5ZdGg4?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T06:31:00+00:00",
+   "age_hours": 12.2,
+   "snippet": "IEA: 325 Million Barrels Released From Strategic Reserves srpske.rs",
+   "matched": [
+    "iea",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "92ea1c20775f",
+   "title": "325 mln barrels of oil released from strategic reserves: IEA - bastillepost.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjV6aVdZR0c5U1lxdjBxMEZKbE9xYmlzRl9iSS1DeEVneTViX0pTcEFEWElHWEJObm1zSjIwNzZFMnlOdjRvbk13YlNVZGRRbk00LVlndkhOc0xOaEJ2cDFoMzlNRlVxX1lMUTNsNE1rWWVxUktRZUNYRWw2bU9xZ1JfUmp4anBiX08tN0tFeXZXNVhWRVpWWTM2cDluTW5rc1RuQ0EzZUN2TGJtTXB5dA?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T05:47:08+00:00",
+   "age_hours": 12.9,
+   "snippet": "325 mln barrels of oil released from strategic reserves: IEA bastillepost.com",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "430e6cbde78f",
+   "title": "Iraq Transfers Two Million Barrels of Crude Oil Outside the Strait of Hormuz - yaffaps.com",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2dHdhajl4emNzR284OWFYa1kyVkhSM1pHeEZLVzFYdGZXWlRNeVBNbE45bUE4NUxUU3JMWUlJazRLWlp5ZXN1a0pDOVAtX2JH?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T05:31:31+00:00",
+   "age_hours": 13.2,
+   "snippet": "Iraq Transfers Two Million Barrels of Crude Oil Outside the Strait of Hormuz yaffaps.com",
+   "matched": [
+    "crude",
+    "iraq",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a711d301cb7e",
+   "title": "IEA releases about 325 million barrels amid West Asia conflict - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUEwUXFmZThCVTA4TlFtSTR0QjIxVVZXajY4bm5CNzhFM3ljb1BkeXBiOGl2bkZNRG96SE05M1owQV8zbHY4NWdYMzcwNVZZYlhaOFdrZVNyRGRteTZWcGQ4c3ZtMm9wMEFQcm5vT2hKbHRxcV93YmItdTMtcS15UzVjQ09OY3J0b0Z1TDVYb2lIOGc5bW5weUN3U0xaamtvcTV2MGtNLTJBQWlPSmVR?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T05:30:41+00:00",
+   "age_hours": 13.2,
+   "snippet": "IEA releases about 325 million barrels amid West Asia conflict NewsBytes",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3a64d11c27b7",
+   "title": "Iraq’s state tanker firm moves crude through Hormuz strait - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU2ZNRks4Sy1xczVVSTJHMEVpbU1nSWRLVjZLZzcteGJOSTlQQy1KUnhZak9zOTVwVC1Hb2FTMmRwa0tEX3FiN0wxYTRrM0pNTzluRXgzUXg5SnozNlkwbUIyWEwwWGlyS3F2VGpZaXRHRFlEZXNHLVVTSUVtVlY5T2hRNjlQTGdBX3ZZckxMRG9ybXAyZ3dLRVlGSWtJeTJzWDZaVmVTUkN3T0psSHN5UkI1TWVnRjU3Unc?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T04:46:27+00:00",
+   "age_hours": 14.0,
+   "snippet": "Iraq’s state tanker firm moves crude through Hormuz strait Investing.com",
+   "matched": [
+    "crude",
+    "iraq",
+    "tanker"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "32f4ff9c8a2f",
+   "title": "Wang Chuanfu: Oil Will Eventually Run Out - IEA Forecasts 6 Million Barrels Daily Oil Surplus After 2027 - eu.36kr.com",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2WUFaamQ0dEdrM3RCOXBjOUt4Rzd0RVVsY1YyS1Y5Y3ItaVFtVk5UbHVqNlZSX3NCYzdIOXlVN0xJcFpVUWlGQUNhQWtCdEZWSWFV?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T04:34:08+00:00",
+   "age_hours": 14.2,
+   "snippet": "Wang Chuanfu: Oil Will Eventually Run Out - IEA Forecasts 6 Million Barrels Daily Oil Surplus After 2027 eu.36kr.com",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "0571ec183825",
+   "title": "IEA: 325 million barrels of oil from strategic reserves released - Hürriyet Daily News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXhUN2RBd1ZxR0dYcEF6RElSTFk5OW1LQW9qWk1neURHVFZtRzJsejlEdHJyamJMNGhLZERYODlRMEdNelo4emdCSEQzWUdqSUxuekpqYVJ4QjdKSUdpc3JZZTc2YWZidkluQ2lEQ2NkSWtPdXM2ZDE0RUJqUE1uYnJ6QW1rR0J6bnFEcjk2alRVeHB4SXZSVkVxYnYxUUhtY2JoTmthYw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T03:28:00+00:00",
+   "age_hours": 15.3,
+   "snippet": "IEA: 325 million barrels of oil from strategic reserves released Hürriyet Daily News",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "d24d0fdc99df",
+   "title": "325m barrels of emergency oil released, says IEA - Investify",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW9nemxNTzVLSDdRMGw3RW9KYXc1aW9tMjBLa0ZkNXJ3aEdkUWlEWFN2RTRFWGJ6XzJSMHFHMENFRTZmdk1mRDdSODFueFk2WW5tb21fV0FmanFUdHhCYnNoamYwOU5JS3dadU1qR21hUnJiQXJDNGhiTzNZQXFyRFBjZ01HRVh6dnFqbzJGWmtUV2F3?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T03:20:10+00:00",
+   "age_hours": 15.4,
+   "snippet": "325m barrels of emergency oil released, says IEA Investify",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7898b35deb40",
+   "title": "Weak performance, weighed down by rising crude oil prices and higher long-term interest rates. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFZHWDlHZF9idkN5SllnUmVWWkdFQjU3ZUxJM2VlalJYTE4wZjE5RHpmYTd2LS1kLVVSZU8yRGp0X25aM1Npc2lRY3YyRWRjLU5SNExnYm8tTG5wYy1GYzE5bWczSVVrcGJ2RzhQT2dHY1NFSmtyU21aTGVvOExWV3N1a1YxMVZwd21oeUJVOGNpOVVwdzhUOG12bEZUdWFOVHdueFFEOA?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T02:54:32+00:00",
+   "age_hours": 15.8,
+   "snippet": "Weak performance, weighed down by rising crude oil prices and higher long-term interest rates. Moomoo",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "be10c22651bb",
+   "title": "Oil Prices Slide As G7 Announces Strategic Reserve Release - Trendsnafrica",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnMyVGhVVElHSklQSU0ta0QzdXpQTFJ2VmlNc0pIZEJOLVRfcnE5V2lER1dUOWZJVnpYWGJtVVlNX2lWTHEtaXlQUFN6c1BLenVpRzBtTHRlNlVGVG9qcmJ0ZWxVSVR1Z2ZiNjB2cXVLSW9BSEN4Z1hMeEhaTE12U21xcWZaMGxYSVJkTFlB0gGWAUFVX3lxTE81YWVEOC02b1VHQ3M3Mm53MG9Gc1J4U2J3ank0XzFmYlhwMTZONnhOM25kZ2c0OUtfdm5RRHZ2dmFKc0JHZTBzcFdhZ2I3LUtHTzQxc0RSUjBjS2lSaHlnRnJtWVB5NHljUm5vQVVKcV9RbXhTN2FyeHVGZTZGVGdsVEJSLU5GV012aVFoeEFqZFhpZ2FzQQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-04T02:52:30+00:00",
+   "age_hours": 15.9,
+   "snippet": "Oil Prices Slide As G7 Announces Strategic Reserve Release Trendsnafrica",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f79d0f052054",
+   "title": "Markets are showing signs of weakness amid caution over rising crude oil prices and yen buying. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGVLZXhjUlBIUm5GaDRGTWRaTEp4M3JsZHkyYWdNY2gxOWFzRzB4UkN5Z0xucHloYzBIUW15UjVHTTVtMHdUNlJhb1AtVi1WNjdkX2lENHVGTllYZzIydFc1VU4yUjJYM3ZuMUNaVGFNbFBPY1ZiUVhzLVpiN1Q3LWdWN3ZyelVUQVpLRnRwbzg3Q3NWcXFwcmpGX19QcUp0LU5MX1kwd280QQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T02:21:25+00:00",
+   "age_hours": 16.4,
+   "snippet": "Markets are showing signs of weakness amid caution over rising crude oil prices and yen buying. Moomoo",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3bf83f3d31e9",
+   "title": "Middle East crude exports recover to near pre-war levels but oil products still lag, analysts say - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQjhWYU90ZU1kUVdvWllQR3NjMnRSX2NJWGVhamdPeTdPbkpsekotNHBvODZmdHJibjFJeDdXOXZJVEVDMUtGLUIxZHFRSVE1Tlh6S2FRZVZJTlR5YlMyR3IyVVpXLWdrX01PV2xOaTJJYkRzVmNKMFBTYzR1S1lVZE9TSmxGRlZxd193SVNiYl94NEozMHlDdkFTZTdDTEdINVNWeHNldlE4Q2NRS01BUzNJYzFuWnllV2tXNjM3TXRwQm5CbFh0R21CdmlxRFk?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-04T00:25:38+00:00",
+   "age_hours": 18.3,
+   "snippet": "Middle East crude exports recover to near pre-war levels but oil products still lag, analysts say Seeking Alpha",
+   "matched": [
+    "crude",
+    "export",
+    "exports",
+    "oil",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "17e4f2e280f5",
+   "title": "325 million barrels of oil from strategic reserves released: IEA - The Peninsula Qatar",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlRjYXhGY213T2p3d0hrOHdyRURGNkZMclUwbXhFLXNDbm1Kb3Q0T0x3SVh2MHhTTFh1ZTVwR0c2SzdQcEVqcUh3a2s0VFExM2N1ZXJlMWttZ2hlbmpqWlpqY3BiOTlwMUhZeWxZeWZTMFZmLVJNeS1wd2V2WWFWVGw2TWI0bjhGYjI0X1BpMVJmWjY5OEd3NlZSZEVDblBWSTVGRWhGR3prbVVaZUhNNVpB?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-03T22:11:35+00:00",
+   "age_hours": 20.5,
+   "snippet": "325 million barrels of oil from strategic reserves released: IEA The Peninsula Qatar",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "26136d7264d1",
+   "title": "IEA says 325 million oil barrels released out of 400 originally pledged to counter global energy crisis amid West Asia conflict - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZl9QcHByUG5SZHRnc0ZMdXQ5ZFlQMlZpc3NaWE9MWF8tdjVpUFBSaWRESnk4c0hQVE9tblJTRWJfOE1odkhBOFMtYTBmYkdBb0wzYlg3VjItdng5cHhTVFNXQlRlNldWckN3OXVnY0lZR09Kd0VXSzFOOFE5b3p6bThmYmxIX2t4X2hKYThzMFVlQkRoMDljWnFkb2xlMDdKMmwwX3VkUHMxUzV4SmVMWHBEUEVQajRzblBsTEZOaTFfSFg0OEtuRkVyQTdjLXJYVkN1UkZHSkctU2N4N3VGbl9iekZ0Tks4YVBxYmMyNmJybDctOUE0VDdCclpTZkpw0gGAAkFVX3lxTE5mX1BwcHJQblJkdGdzRkx1dDlkWVAyVmlzc1pYT0xYXy12NWlQUFJpZERKeThzSFBUT21uUlNFYl84TWh2SEE4Uy1hMGZiR0FvTDNiWDdWMi12eDlweFNUU1dCVGU2V1ZyQ3c5dWdjSVlHT0p3RVdLMU44UTlvenptOGZibEhfa3hfaEphOHMwVWVCRGgwOWNacWRvbGUwN0oybDBfdWRQczFTNXhKZUxYcERQRVBqNHNuUGxMRk5pMV9IWDQ4S25GRXJBN2MtclhWQ3VSRkdKRy1TY3g3dUZuX2J6RnROSzhhUHFiYzI2YnJsNy05QTRUN0JyWlNmSnA?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-03T22:02:22+00:00",
+   "age_hours": 20.7,
+   "snippet": "IEA says 325 million oil barrels released out of 400 originally pledged to counter global energy crisis amid West Asia conflict The Tribune",
+   "matched": [
+    "iea",
+    "oil",
+    "rig"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "2fb89886266d",
+   "title": "Iraq says it transported 2 million barrels of crude through Strait of Hormuz - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWFXeUhOM2ZldTc1dEhPdGxOcjZ4MldhbHl1aWI3UE40akNDQnA3SWNHS2FrNjYtTFJDR2VVeUxsWnkxRXpMbU1jZUFlZFg5Y0xpSndJNUs4WTZWdDE1dXFJczJMUEVMRUVkMHVrZnFkdEMtMXZjSWRWdS1fb0R2enktclJCNlMwalZCREplbW5QdXlMT1lGbU43a2llczVqbS1pNW45RjN2ak1LV3JaOGxHWVhzLW56eTN4SGFiUQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-03T20:25:43+00:00",
+   "age_hours": 22.3,
+   "snippet": "Iraq says it transported 2 million barrels of crude through Strait of Hormuz Reuters",
+   "matched": [
+    "crude",
+    "iraq"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7872397aa8ed",
+   "title": "IEA: Members Release 325 Million Barrels from Emergency Oil Reserves - Sada Elbalad English",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2FWYjBqTUJwLVVHUnhhQ1c5NWR1czJoSnlfRURqSUdVRUsycWVCWEdGT1pYY0RGWHRnbF91Rmw5cTFnckNibWJRY0NrUnI5bWpqbklPazY0QXhZbDZmS2txc1ZtbVJid1Y2WnNOd3ZWclRHNDdqa0E0cXFkYzVJUWw0VllDSEREUDlaNQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-03T20:19:44+00:00",
+   "age_hours": 22.4,
+   "snippet": "IEA: Members Release 325 Million Barrels from Emergency Oil Reserves Sada Elbalad English",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "2d041c8dfe11",
+   "title": "IEA says 325 million barrels of emergency oil released, with 75 million still to come - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MQTg5YUpoVkFneUdMbV94c3FkeFZZWWEyLVNHa1ZralV0U2t1SXFQZFFCOHVZM2Z6UGRuZDVjLUdoamJmMmJpVXg2YmNjMVFTaFFPNjgwd296UmlVakNYM3kzMmszNW9RQndpOWFRQkljeVJIbXY5Yw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-03T18:52:58+00:00",
+   "age_hours": 23.8,
+   "snippet": "IEA says 325 million barrels of emergency oil released, with 75 million still to come Yahoo News Canada",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "453b05eb4be7",
+   "title": "Iran Is Losing Some of Its Leverage Over the Strait of Hormuz",
+   "link": "https://oilprice.com/Energy/Energy-General/Iran-Is-Losing-Some-of-Its-Leverage-Over-the-Strait-of-Hormuz.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-03T14:00:00-05:00",
+   "age_hours": 23.7,
+   "snippet": "The flow of crude from the Persian Gulf has recovered to near-prewar levels, but the latest data shows that much of the oil is reaching markets through routes and shipping arrangements that did not exist before the war, raising the question of whether Iran is losing its leverage in the Strait of Hormuz. At least 16.5 million barrels per day of crude left the region between September 1 and 28, matching the prewar average when Iran is excluded, according to commodity analytics firm Kpler. But while crude levels have risen, the refinery bottleneck…",
+   "matched": [
+    "crude",
+    "gulf",
+    "iran",
+    "oil",
+    "refinery",
+    "shipping",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "604967b548d2",
+   "title": "New Research Strengthens the Link Between Warming and Extreme Weather",
+   "link": "https://oilprice.com/The-Environment/Global-Warming/New-Research-Strengthens-the-Link-Between-Warming-and-Extreme-Weather.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-03T12:00:00-05:00",
+   "age_hours": 25.7,
+   "snippet": "There is an increasing body of evidence connecting climate change and severe weather events. In 2004, a group of researchers published one of the first studies linking human-caused climate change to a specific extreme weather event – the 2003 European summer heatwave, which killed over 70,000 people across Europe. The scientists determined that human involvement had at least doubled the risk of such an extreme heatwave, prompting other researchers to investigate the links between human-driven climate change and severe weather. The UK-based…",
+   "matched": [
+    "war"
+   ],
+   "is_new": false
+  }
+ ]
+}

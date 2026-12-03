@@ -1,0 +1,222 @@
+{
+ "date": "2026-10-10",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 56,
+ "n_events": 16,
+ "event_score": -0.46,
+ "run_at_utc": "2026-10-10T06:00:51.648670+00:00",
+ "prompt_sha16": "449ff3b3d1455d79",
+ "raw_sha16": "d34b825e6946cc8a",
+ "events": [
+  {
+   "event": "特朗普在中期选举前排除对伊朗发动打击，中东供应担忧缓解，油价回落",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c9d6581aa955",
+    "b3d993dbab4f",
+    "ac3f431e5c73",
+    "200688b526b9"
+   ],
+   "evidence_quote": "Trump rules out Iran strikes before the midterms"
+  },
+  {
+   "event": "飓风Isaias导致美国墨西哥湾约71%原油产量（约146万桶/日）停产",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.75,
+   "horizon_hours": 72,
+   "source_ids": [
+    "3a9f3338e1fa",
+    "b4ba3ae25bb9",
+    "7af6ce15799b"
+   ],
+   "evidence_quote": "Hurricane Isaias has now knocked nearly 1.46 million barrels per day of U.S. Gulf oil production offline"
+  },
+  {
+   "event": "IEA表示若需要准备进一步释放战略石油储备，成员国支持加快释放库存",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "198db5cdf9d4",
+    "14f6749d129b",
+    "3025286a4d30"
+   ],
+   "evidence_quote": "IEA is Ready to Further Tap Global Oil Reserves if Needed"
+  },
+  {
+   "event": "德国将在G7计划下释放最多1500万桶石油",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.35,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c49af46d4483"
+   ],
+   "evidence_quote": "Germany to release up to 15 million barrels of oil under G7 plan"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，并借出4520万桶储备油",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.65,
+   "horizon_hours": 72,
+   "source_ids": [
+    "e4542bd2d007",
+    "3a1257469fc6",
+    "ccd4bf8e45a8",
+    "cd0c8a5c559f"
+   ],
+   "evidence_quote": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983"
+  },
+  {
+   "event": "OPEC+代表称周日会议可能维持产量目标不变，但另有消息称可能再次上调",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.4,
+   "horizon_hours": 48,
+   "source_ids": [
+    "7f951cda553b",
+    "23fc5ab7470c",
+    "bd93cf87a206"
+   ],
+   "evidence_quote": "OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting"
+  },
+  {
+   "event": "伊拉克计划六年内将石油产量提升至800-1000万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "ee564147d329"
+   ],
+   "evidence_quote": "Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years"
+  },
+  {
+   "event": "阿联酋退出OPEC后扩张，IEA称明年产量将超500万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.25,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "7a6c65941b52",
+    "049316cf2cf6"
+   ],
+   "evidence_quote": "UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year"
+  },
+  {
+   "event": "委内瑞拉石油出口六个月来首次超过100万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.15,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "8c58a76de46a"
+   ],
+   "evidence_quote": "Venezuela’s Oil Exports Surpassed 1 Million Bpd for the First in 6 months"
+  },
+  {
+   "event": "美国石油钻机数继续小幅上升至603台",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.1,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "0f7157ab832b"
+   ],
+   "evidence_quote": "the total rig count in the US rising to 603"
+  },
+  {
+   "event": "全球柴油供应紧张加剧，特朗普威胁出口禁令并释放储备",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 72,
+   "source_ids": [
+    "c8be0909ea68",
+    "f2021605f1a0",
+    "9c5c862d6e22"
+   ],
+   "evidence_quote": "Global diesel crunch in focus amid Trump’s export ban threat"
+  },
+  {
+   "event": "俄罗斯与德国增加柴油供应以缓解全球燃料市场紧张",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "76e7d6560faa"
+   ],
+   "evidence_quote": "Russia, Germany Add Diesel Supply as Fuel Market Scrambles for Barrels"
+  },
+  {
+   "event": "高盛称原油风险溢价升至22美元，创历史月度第二高",
+   "category": "宏观",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3bcd42025d97"
+   ],
+   "evidence_quote": "高盛：原油风险溢价升至22美元 创历史月度第二高"
+  },
+  {
+   "event": "Energy Aspects称原油定价偏低，部分实货价格应接近150美元/桶",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a83f7dd7a00a",
+    "094a5e99ba71"
+   ],
+   "evidence_quote": "Crude Oil is Underpriced, Energy Aspects Says"
+  },
+  {
+   "event": "亚洲炼油商因超大型油轮运费创纪录而放弃美国原油，转向中东",
+   "category": "需求",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "dabc140c670a"
+   ],
+   "evidence_quote": "Asian Refiners Ditch U.S. Oil as Supertanker Rates Hit $82 Million"
+  },
+  {
+   "event": "尼日利亚石油产量从96万桶/日回升至OPEC目标150万桶/日以上",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "96c5e3645536"
+   ],
+   "evidence_quote": "From 960k to OPEC Target of 1.5m and Above"
+  }
+ ],
+ "dropped": []
+}

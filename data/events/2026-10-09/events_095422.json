@@ -1,0 +1,152 @@
+{
+ "date": "2026-10-09",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 10,
+ "event_score": 1.43,
+ "run_at_utc": "2026-10-09T01:54:26.572180+00:00",
+ "prompt_sha16": "26c648ca45fd6e94",
+ "raw_sha16": "df8b915de06ff03e",
+ "events": [
+  {
+   "event": "伊朗加大对霍尔木兹海峡的袭击，油轮运输受扰，布伦特原油跳涨",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.8,
+   "confidence": 0.8,
+   "horizon_hours": 24,
+   "source_ids": [
+    "1f77d6141439",
+    "09a893610f22",
+    "cba376bc2e09",
+    "a15d5c8e467e",
+    "40c9571631f0",
+    "e6beaadc26e7"
+   ],
+   "evidence_quote": "Iran scales up Hormuz attacks"
+  },
+  {
+   "event": "特朗普称中期选举前美国不会攻击伊朗，但未能安抚油市",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "d042958d78e6",
+    "dadb25336c6d",
+    "89d7fb165c0b",
+    "a5f834315176"
+   ],
+   "evidence_quote": "Trump says US ‘will not be attacking Iran’ before midterm elections"
+  },
+  {
+   "event": "美国对伊朗影子船队实施新一轮制裁",
+   "category": "政策",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a0ae7a7de2fe"
+   ],
+   "evidence_quote": "US imposes fresh sanctions on Iran's shadow fleet"
+  },
+  {
+   "event": "飓风Isaias导致美国墨西哥湾原油产量关闭约128万桶/日",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.8,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6d8f4007ed7a",
+    "17161c574ca0",
+    "f6ed5038590e"
+   ],
+   "evidence_quote": "Hurricane Isaias Shuts In 1.28 Million Bpd of Gulf Oil Production"
+  },
+  {
+   "event": "美国商业原油库存大幅减少约320万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.8,
+   "horizon_hours": 48,
+   "source_ids": [
+    "cc134c6eb2f5",
+    "636bfb98faf3"
+   ],
+   "evidence_quote": "美国商业原油库存大幅减少约320万桶"
+  },
+  {
+   "event": "IEA与G7加速释放1亿桶战略石油储备，IEA称必要时可进一步释放",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.8,
+   "horizon_hours": 72,
+   "source_ids": [
+    "ced483e5072a",
+    "e3f59d553e79",
+    "198db5cdf9d4",
+    "ba0be372435b",
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "IEA and G7 Speed Up Release of 100 Million Barrels of Oil Reserves"
+  },
+  {
+   "event": "OPEC+9月原油产量创战时新高，且消息称可能再次上调产量目标",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "cf42c6754a04",
+    "bd93cf87a206"
+   ],
+   "evidence_quote": "Opec-Plus Crude Output Hits Wartime High in September"
+  },
+  {
+   "event": "IEA称伊朗战争导致今年全球石油供应将低于需求",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "100f1c74ef20",
+    "8da5cd82dd84"
+   ],
+   "evidence_quote": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War"
+  },
+  {
+   "event": "EIA上调2026年油价预测5美元、2027年10美元",
+   "category": "宏观",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "934ae5f16868"
+   ],
+   "evidence_quote": "EIA Boosts Oil Price Forecast by $5 in 2026, $10 in 2027"
+  },
+  {
+   "event": "阿联酋退出OPEC，分析称削弱OPEC影响力并可能引发价格战",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "fda167ca1b7a",
+    "acf8b69ceb98"
+   ],
+   "evidence_quote": "UAE Exit Strips OPEC of Clout, Risks Bitter Price War"
+  }
+ ],
+ "dropped": []
+}

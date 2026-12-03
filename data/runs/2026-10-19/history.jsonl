@@ -1,0 +1,5 @@
+{"run_at": "2026-10-20T03:39:44Z", "beijing_day": "2026-10-20", "anchor_lag_td": "0", "pred_price": 109.56000305175782, "label": 0, "position": 0.1, "model_position": 0.1, "profile": "aggr", "flag": "OK"}
+{"run_at": "2026-10-20T03:49:20Z", "beijing_day": "2026-10-20", "anchor_lag_td": "0", "pred_price": 109.74000092082015, "label": 0, "position": 0.1, "model_position": 0.1, "profile": "aggr", "flag": "OK"}
+{"run_at": "2026-10-20T03:55:57Z", "beijing_day": "2026-10-20", "anchor_lag_td": "0", "pred_price": 109.80000611048001, "label": 0, "position": 0.1, "model_position": 0.1, "profile": "aggr", "flag": "OK"}
+{"run_at": "2026-10-20T03:58:39Z", "beijing_day": "2026-10-20", "anchor_lag_td": "0", "pred_price": 109.80000611048001, "label": 0, "position": 0.1, "model_position": 0.1, "profile": "aggr", "flag": "OK"}
+{"run_at": "2026-10-20T13:02:15Z", "beijing_day": "2026-10-20", "anchor_lag_td": "0", "pred_price": 109.80000611048001, "label": 0, "position": 0.1, "model_position": 0.1, "profile": "aggr", "flag": "OK"}

@@ -1,0 +1,125 @@
+{
+ "date": "2026-10-20",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 8,
+ "event_score": 0.9,
+ "run_at_utc": "2026-10-20T13:02:08.703759+00:00",
+ "prompt_sha16": "8b5767b0d48bdb98",
+ "raw_sha16": "71f6411afc905ffc",
+ "events": [
+  {
+   "event": "中东袭击（胡塞武装袭击沙特能源目标、美伊谈判停滞）推动布伦特升至五个月高位、突破110美元",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.75,
+   "horizon_hours": 24,
+   "source_ids": [
+    "f4b700fb9210",
+    "a03225aa26e4",
+    "6138dae433c4",
+    "a8de42ff73ad",
+    "8d1c8fa0fd5d",
+    "642e312d1fdd",
+    "45e20be7bd31"
+   ],
+   "evidence_quote": "Brent Crude Reaches Five-Month High of $111.05 as Houthi Attack Claims Raise Supply Risks"
+  },
+  {
+   "event": "IEA表示必要时可进一步释放紧急石油储备，释放时点由各成员国决定",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "47429ae24cf0",
+    "0b2c38815c28",
+    "f29a413d1871",
+    "5825c01bac44",
+    "13d5ef806c8f"
+   ],
+   "evidence_quote": "IEA ready to release additional oil from emergency reserves"
+  },
+  {
+   "event": "IEA署长称能源市场明年不会回归正常，2027年也无可信正常化路径",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.65,
+   "horizon_hours": 72,
+   "source_ids": [
+    "3ff1d829f6c0",
+    "ffcccffe25ff",
+    "74af427937d3"
+   ],
+   "evidence_quote": "No credible pathway for energy normalisation in 2027"
+  },
+  {
+   "event": "霍尔木兹危机叠加运费创纪录，亚洲炼厂改用小型油轮并转向到岸原油采购",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.65,
+   "horizon_hours": 48,
+   "source_ids": [
+    "c9237a6103f7",
+    "53593c20540b",
+    "5bfd3098b68e"
+   ],
+   "evidence_quote": "Asian refiners use smaller tankers, buy delivered crude as freight rates soar"
+  },
+  {
+   "event": "美国战略原油储备降至1982年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.35,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "31f4c7a4ca64",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "US crude oil stocks in strategic reserve fall to their lowest level since 1982"
+  },
+  {
+   "event": "有报道称阿联酋退出OPEC，削弱该组织影响力并可能引发价格战",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.4,
+   "horizon_hours": 72,
+   "source_ids": [
+    "fda167ca1b7a"
+   ],
+   "evidence_quote": "UAE Exit Strips OPEC of Clout, Risks Bitter Price War"
+  },
+  {
+   "event": "中东航运风险升级，亚洲LNG现货价格突破30美元/百万英热单位",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3300fedc5a4f"
+   ],
+   "evidence_quote": "Asian LNG Prices Surge Past $30 as Middle East Shipping Risks Escalate"
+  },
+  {
+   "event": "美国宣布80亿美元紧急柴油补贴以缓解农户燃料成本",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "09ca2fac6c91"
+   ],
+   "evidence_quote": "Trump Announces $8 Billion in Emergency Diesel Relief for U.S. Farmers"
+  }
+ ],
+ "dropped": []
+}

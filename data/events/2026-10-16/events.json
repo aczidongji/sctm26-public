@@ -1,0 +1,137 @@
+{
+ "date": "2026-10-16",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 8,
+ "event_score": 0.395,
+ "run_at_utc": "2026-10-16T02:09:22.148553+00:00",
+ "prompt_sha16": "025e7109a79c5650",
+ "raw_sha16": "23f3fc0bced8395f",
+ "events": [
+  {
+   "event": "IEA成员国同意加快释放剩余1亿桶紧急石油储备，并额外释放逾2000万桶柴油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.8,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d43724c613bc",
+    "d5191e0179b4",
+    "78d29b60742c",
+    "bddb95b72a45",
+    "db819310b3ed",
+    "988f082eed33",
+    "4adee967b0be",
+    "380e2027c7f1",
+    "6971dfbf1a32",
+    "f55c0e5da2d8",
+    "08402cb3cf6d",
+    "dc0fdd522ff5",
+    "cd74def1c11b",
+    "f0e6f4b41d76",
+    "efaee72fe98e"
+   ],
+   "evidence_quote": "IEA members agree to accelerate release of 100 million barrels of emergency oil"
+  },
+  {
+   "event": "美国考虑放松对俄罗斯和伊朗'影子舰队'油轮的制裁",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6f4d4c8b9a31",
+    "19aa2c027199",
+    "c840086664a8",
+    "bc29768c7c64",
+    "e0ab5d99a7d8",
+    "4d53dc85b3b4",
+    "9233febc7366"
+   ],
+   "evidence_quote": "Trump weighs easing restrictions on Russian and Iranian ‘shadow fleet’"
+  },
+  {
+   "event": "EIA数据显示美国原油库存下降860万桶，因飓风导致产量关停",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.85,
+   "horizon_hours": 48,
+   "source_ids": [
+    "ce936f8b1ffa",
+    "9b5237422538",
+    "b5d6ba2d6bcd",
+    "9f4353ce265d",
+    "86db10dde27e"
+   ],
+   "evidence_quote": "EIA: US crude oil inventories down 8.6 million bbl"
+  },
+  {
+   "event": "乌克兰无人机袭击俄罗斯梁赞炼油厂",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "d7229279f9ab"
+   ],
+   "evidence_quote": "Ukrainian drones struck Russia’s Ryazan refinery on Thursday"
+  },
+  {
+   "event": "IEA署长比罗尔称未讨论第二轮战略石油储备释放",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "3025286a4d30"
+   ],
+   "evidence_quote": "Not Discussing a Second Release of Strategic Oil Reserves"
+  },
+  {
+   "event": "中东霍尔木兹海峡船只遇袭提供支撑，油价走势分化",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "e73620c45cee",
+    "9a7ada3288b4",
+    "e0e53fbe42a1"
+   ],
+   "evidence_quote": "attacks on vessels in the Middle East provided support"
+  },
+  {
+   "event": "柴油供应紧张预计将持续至2027年",
+   "category": "需求",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "b835a9cd7c7e"
+   ],
+   "evidence_quote": "The Diesel Crunch Will Persist Well into 2027"
+  },
+  {
+   "event": "分析师上调2026年油价展望，因地缘政治风险",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "f72f2c7b5c6f",
+    "ca4892bb65e5"
+   ],
+   "evidence_quote": "Analysts Hike Oil Outlook on Geopolitical Risks"
+  }
+ ],
+ "dropped": []
+}

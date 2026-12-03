@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-15 08:23（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-13，收盘序列（最近 6 根）：2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72 → 2026-10-12 106.65 → 2026-10-13 105.69；1 日 -0.90%，区间 +5.08%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[3167e6726a96] (2026-10-15T00:10:44+00:00, gnews_brent, en) US considers easing sanctions on shadow fleet vessels to cut freight rates, official says - The Jerusalem Post
+[e365e3b73869] (2026-10-14T23:34:05+00:00, gnews_brent, en) Oil Holds Advance on Heightened Supply Risks - TradingView || Oil Holds Advance on Heightened Supply Risks TradingView
+[fb3457431bdb] (2026-10-14T23:09:01+00:00, gnews_supply, en) What determines the price of oil? - The Boar || What determines the price of oil? The Boar
+[5ff08b788643] (2026-10-14T22:42:13+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Tests Weekly Highs - FXEmpire || Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Tests Weekly Highs FXEmpire
+[456856f5fa26] (2026-10-14T22:22:31+00:00, gnews_brent, en) The cost of shipping a tanker of crude oil has skyrocketed due to war - Marketplace.org || The cost of shipping a tanker of crude oil has skyrocketed due to war Marketplace.org
+[384bb68b38d6] (2026-10-14T22:05:10+00:00, gnews_brent, en) U.S. crude stockpiles fell 11.1M barrels last week, API says (USO:NYSEARCA) - Seeking Alpha || U.S. crude stockpiles fell 11.1M barrels last week, API says (USO:NYSEARCA) Seeking Alpha
+[dc9db67ada9a] (2026-10-14T21:41:12+00:00, gnews_supply, en) UAE Oil Production Reaches Record 5.3 Million BPD, IEA Says - News and Statistics - IndexBox
+[613c513a50dd] (2026-10-14T21:19:40+00:00, gnews_supply, en) IEA sees early 2027 relief for fuel shortage amid supply recovery, demand destruction - Balkan Green Energy News
+[33f2c23256d8] (2026-10-14T21:16:59+00:00, gnews_brent, en) Oil catch up - price gains as Houthis strike Aramco and Iran flags new tactics against tankers - investingLive
+[a07e85042201] (2026-10-14T21:05:50+00:00, gnews_brent, en) Oil: Private survey of inventory shows a huge headline crude oil draw - investingLive || Oil: Private survey of inventory shows a huge headline crude oil draw investingLive
+[c464a02e1d89] (2026-10-14T20:27:14+00:00, gnews_brent, en) West of Suez: Crude, LSGO cracks slip as demand destruction bites - Quantum Commodity Intelligence || West of Suez: Crude, LSGO cracks slip as demand destruction bites Quantum Commodity Intelligence
+[59e5ca6eab68] (2026-10-14T20:24:45+00:00, gnews_brent, en) California's c-Rude Awakening: From wells to wheels to independent players – how the golden state’s oil system came apart - Stillwater Associates
+[f83c2e4de943] (2026-10-14T20:21:23+00:00, gnews_brent, en) WTI Crude Oil futures rise on geopolitical tensions as diesel supplies remain tight. - CME Group
+[af504b6dc166] (2026-10-14T20:12:00+00:00, gnews_brent, en) Oil Prices Rise as Traders Weigh Saudi Aramco Attack Report, Hormuz Shipping Risks - WSJ
+[b476845d17ee] (2026-10-14T19:48:54+00:00, gnews_supply, en) Echo of War Tempers IEA Outlook for Oil Demand Rebound - Energy Intelligence || Echo of War Tempers IEA Outlook for Oil Demand Rebound Energy Intelligence
+[a31d5503eb3c] (2026-10-14T19:39:00+00:00, gnews_brent, en) Despite Rumors, Logistical Shortfalls Rule Out Russian-Iranian Oil Blending - The Maritime Executive || Despite Rumors, Logistical Shortfalls Rule Out Russian-Iranian Oil Blending The Maritime Executive
+[d1917e904680] (2026-10-14T19:32:35+00:00, gnews_supply, en) IEA Cuts 2026 Oil Demand Forecast, With Partial Recovery Seen Next Year - Yahoo! Finance Canada || IEA Cuts 2026 Oil Demand Forecast, With Partial Recovery Seen Next Year Yahoo! Finance Canada
+[b0e16b346a66] (2026-10-14T19:26:25+00:00, gnews_brent, en) Oil Price Predictions: Why Paul Tudor Jones Says Crude Can Gain Another $25 - Barchart.com || Oil Price Predictions: Why Paul Tudor Jones Says Crude Can Gain Another $25 Barchart.com
+[9f36ac3a34b8] (2026-10-14T19:24:12+00:00, gnews_brent, en) ProShares Ultra Bloomberg Crude Oil ETF (UCO) Stock Price | Quotes & News - Moomoo || ProShares Ultra Bloomberg Crude Oil ETF (UCO) Stock Price | Quotes & News Moomoo
+[32987d43e777] (2026-10-14T19:00:00-05:00, oilprice_main, en) Brookfield, NextEra to Build $100 Billion AI Hub on Cold War Nuclear Site || The U.S. Department of Energy (DoE) has announced a landmark $100-billion private investment to turn the former uranium enrichment site in Western Kentucky into the new Paducah American Energy Hub, marking one of the largest economic develo
+[c3e7c6fa34c6] (2026-10-14T18:59:00+00:00, gnews_supply, en) Global diesel shortages could drag into 2027 as Ukraine, Iran wars rage, IEA warns - New York Post
+[d84630f8ae91] (2026-10-14T18:30:07+00:00, gnews_supply, en) IEA warns severe diesel supply crunch could grip markets into next year - Baird Maritime || IEA warns severe diesel supply crunch could grip markets into next year Baird Maritime
+[a5a892a9c1a0] (2026-10-14T18:20:24+00:00, gnews_brent, en) Attacks on Ships in Strait of Hormuz Escalate Sharply - The New York Times || Attacks on Ships in Strait of Hormuz Escalate Sharply The New York Times
+[367c1a2bcba4] (2026-10-14T18:00:00-05:00, oilprice_main, en) Oil Market Tightens as Tanker Attacks and Inventory Draws Mount || Brent crude is once again over $106, Iran is intensifying attacks on tankers in Hormuz, and global inventories are draining, while OPEC just forecast stronger demand for next year. Six months ago, one well-timed TruthSocial post by Presiden
+[576191562e0d] (2026-10-14T17:41:44+00:00, gnews_supply, en) Diesel supplies to remain 'tight' into 2027: IEA - Courthouse News || Diesel supplies to remain 'tight' into 2027: IEA Courthouse News
+[4e447056f498] (2026-10-14T17:37:00+00:00, gnews_brent, en) ‘From liabilities to goldmines’: refineries eye record profits from diesel shortage - The Guardian
+[da05947045b2] (2026-10-14T17:34:55+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[0dfacbb8c304] (2026-10-14T17:30:32+00:00, gnews_brent, en) Oil futures: Crude holds firm on escalation fears, Aramco HQ targeted - Quantum Commodity Intelligence || Oil futures: Crude holds firm on escalation fears, Aramco HQ targeted Quantum Commodity Intelligence
+[49282df4bff2] (2026-10-14T17:30:27+00:00, gnews_supply, en) OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence - EnergyNow.com || OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence EnergyNow.com
+[acb7e8c7e745] (2026-10-14T17:24:52+00:00, gnews_brent, en) ExxonMobil, BP to each get 2 million barrels of SPR oil due to hurricane impacts - 10/12 Industry Report
+[ab1c5afd6731] (2026-10-14T17:14:49+00:00, gnews_brent, en) Crude Oil's Middle East Risk Keeps Dollar Bulls Within Easy Reach - StoneX || Crude Oil's Middle East Risk Keeps Dollar Bulls Within Easy Reach StoneX
+[72ffa024941a] (2026-10-14T17:00:00-05:00, oilprice_main, en) White House Turns to Korean War-Era Law as Diesel Prices Stay Above $6 || The United States has used a 1950 authority to help boost fuel production at a small Texas refinery, Vice President JD Vance said on Tuesday, as the Trump Administration is running out of levers to lower record-high fuel prices. “I am pleas
+[0b106b07a3c6] (2026-10-14T16:59:32+00:00, gnews_supply, en) Global diesel shortage could last until 2027, warns the IEA - Inspenet || Global diesel shortage could last until 2027, warns the IEA Inspenet
+[59639224ee22] (2026-10-14T16:57:39+00:00, gnews_brent, en) Hormuz attacks keep Brent crude unsteady - Oil & Gas 360 || Hormuz attacks keep Brent crude unsteady Oil & Gas 360
+[dcead1d97d1f] (2026-10-14T16:51:10+00:00, gnews_brent, en) Oil Prices Reached Over $100 a Barrel Due to Strikes in the Middle East - The Institute for Energy Research || Oil Prices Reached Over $100 a Barrel Due to Strikes in the Middle East The Institute for Energy Research
+[5ab34bcc9027] (2026-10-14T16:43:47-05:00, oilprice_main, en) US Crude Oil Inventories See Massive Drop Off || The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by a massive 11.12 million barrels in the week ending October 9. In the week prior, US crude oil inventories fell by 2.09 million barrels.
+[ddcfde2071c7] (2026-10-14T16:41:58+00:00, gnews_supply, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[158edb3a49df] (2026-10-14T16:31:56+00:00, gnews_supply, en) UAE oil production surged to records in September, IEA says - Transport Topics || UAE oil production surged to records in September, IEA says Transport Topics
+[30f51da77511] (2026-10-14T16:29:01+00:00, gnews_supply, en) IEA: Oil supply rebound remains fragile; diesel tightness persists - Oil & Gas Journal || IEA: Oil supply rebound remains fragile; diesel tightness persists Oil & Gas Journal
+[e9f579c6837e] (2026-10-14T16:00:00-05:00, oilprice_main, en) Trump Announces $80 Billion Taiwan LNG Deal || President Donald Trump has announced a massive new energy agreement with Taiwan, claiming the island will purchase between $70 billion and $80 billion worth of liquefied natural gas from Alaska over the next two decades, as Asian importers 
+[42976572b5d9] (2026-10-14T15:52:29+00:00, gnews_brent, en) Current price of oil as of Oct. 14, 2026 - Fortune || Current price of oil as of Oct. 14, 2026 Fortune
+[bd93cf87a206] (2026-10-14T15:38:18+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say EnergyNow.com
+[d17f162c421f] (2026-10-14T15:38:07+00:00, gnews_supply, en) Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis - EnergyNow.com || Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis EnergyNow.com
+[f4c6076bf4a3] (2026-10-14T15:32:37+00:00, gnews_brent, en) Increased Hostilities in the Middle East Boost Crude Oil Prices - Barchart.com || Increased Hostilities in the Middle East Boost Crude Oil Prices Barchart.com
+[ee5af7af01f8] (2026-10-14T15:28:49+00:00, gnews_brent, en) Midday Need to Know: U.S. CPI jumps, crude oil rises & more (SPY:NYSEARCA) - Seeking Alpha || Midday Need to Know: U.S. CPI jumps, crude oil rises & more (SPY:NYSEARCA) Seeking Alpha
+[5145e1d3b876] (2026-10-14T15:00:00-05:00, oilprice_main, en) Britain's $47 Billion North Sea Oil Decision Hangs in the Balance || Approval for more oil and gas drilling at the North Sea sites Jackdaw and Rosebank have been delayed by “government process” and lengthy bureaucratic wrangling, Prime Minister Andy Burnham has said. Burnham told MPs that he would take a “pr
+[95aa1b21d462] (2026-10-14T14:45:42+00:00, gnews_brent, en) Crude oil rises as Iran ramps up attacks on shipping; container ship sinks (CL1:COM:Commodity) - Seeking Alpha
+[d56c4631b05e] (2026-10-14T14:38:42+00:00, gnews_supply, en) Diesel shortage to persist into 2027 as Iran war disrupts supply, IEA warns - The National || Diesel shortage to persist into 2027 as Iran war disrupts supply, IEA warns The National
+[3025286a4d30] (2026-10-14T14:35:35+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[e6e7343dadc8] (2026-10-14T14:27:23+00:00, gnews_supply, en) Global Conflicts Show No Signs of Abating. The IEA Now Expects Diesel Supplies to Remain Tight in 2027. - Yahoo Finance
+[290bf7258c02] (2026-10-14T14:13:38+00:00, gnews_supply, en) Shipping, Insurance Costs for Energy Flows Surge, OPEC, non-OPEC Ministers Say - Insurance Journal || Shipping, Insurance Costs for Energy Flows Surge, OPEC, non-OPEC Ministers Say Insurance Journal
+[4c66e2487b37] (2026-10-14T14:00:28+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[ca90e3d2610b] (2026-10-14T14:00:00-05:00, oilprice_main, en) Ship Sinks in Strait of Hormuz as Iran Escalates Maritime Attacks || Iran has quite obviously been surging its attacks on commercial shipping in the Strait of Hormuz in an attempt to wreak uncertainty and economic havoc for the Trump administration ahead of the November midterm elections, undermining a recen
+[611dabe30bc1] (2026-10-14T13:45:28+00:00, gnews_supply, en) Diesel supply crunch to extend into 2027, IEA warns - finchannel || Diesel supply crunch to extend into 2027, IEA warns finchannel
+[3a3aa176c311] (2026-10-14T13:39:09+00:00, ft_commodities, en) German prosecutors accuse Ukraine of Nord Stream sabotage || Ukrainian ex-officer Serhii Kuznietsov goes on trial in Hamburg for allegedly leading group of divers who placed explosives on Russian gas pipelines
+[01f69627c6c4] (2026-10-14T13:25:00+00:00, ft_commodities, en) Houthis attack Saudi Aramco headquarters || Iran-backed militants retaliate after Riyadh-led coalition targets sites in Yemen’s capital
+[fe435ff620fd] (2026-10-14T13:22:29+00:00, gnews_supply, en) Global diesel shortages could persist well into 2027, IEA says - Reuters || Global diesel shortages could persist well into 2027, IEA says Reuters
+[0caede5eadcf] (2026-10-14T13:13:00+00:00, gnews_supply, en) Energy agency lowers world oil demand forecast for the year - AP News || Energy agency lowers world oil demand forecast for the year AP News
+[087256be0703] (2026-10-14T13:00:00-05:00, oilprice_main, en) Putin Fights to Preserve Russia’s Fading Influence in Central Asia || Back in 1991, the formation of the Commonwealth of Independent States placed the final nail in the Soviet Union’s coffin. Since then, the CIS itself has proven mostly moribund, falling far short of fulfilling the aims outlined in its 1993 c
+[cdb77f088cd4] (2026-10-14T12:45:05+00:00, gnews_brent, en) Brent crude oil price on Oct 15, 2026 at 5:00 PM EDT - Robinhood || Brent crude oil price on Oct 15, 2026 at 5:00 PM EDT Robinhood
+
+请按系统规则输出 JSON。

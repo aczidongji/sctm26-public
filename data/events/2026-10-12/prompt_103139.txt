@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-12 10:31（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-09，收盘序列（最近 6 根）：2026-10-02 102.25 → 2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72；1 日 +0.42%，区间 +2.42%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[041e8e16ad7e] (2026-10-12T02:16:00+00:00, gnews_brent, en) Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine - CNBC || Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine CNBC
+[7150b4ff2998] (2026-10-12T01:03:41+00:00, gnews_brent, en) Oil Prices Today: Brent Crude Near $104 As Russia-Ukraine Energy Ceasefire Eases Supply Concerns - NDTV Profit
+[4d03e0473563] (2026-10-12T00:41:11+00:00, gnews_brent, en) Brent crude prices give up early gains; Traders watch for energy ceasefire, tanker attacks - CNBC TV18
+[cf2824117346] (2026-10-12T00:16:00+00:00, gnews_brent, en) Oil gains as Middle East conflict and tanker attacks lift Brent to US$105.48 a barrel on October 12 - Nation Thailand
+[b1faf9cad8ba] (2026-10-12T00:11:57+00:00, gnews_brent, en) Brent and WTI Crude Oil Prices Push Higher as Saudi Strikes Raise Risks as Russia Expands Diesel Supply - FXLeaders
+[b9f3556b79ad] (2026-10-12T00:00:50+00:00, gnews_brent, en) Japan: Government to expand tanker reinsurance equivalent coverage for non-Iranian crude oil - Asia Insurance Review
+[fb5b0a9e862c] (2026-10-11T23:39:07+00:00, gnews_brent, en) Oil climbs as Mideast conflict, tanker attacks persist - Rock Hill Herald || Oil climbs as Mideast conflict, tanker attacks persist Rock Hill Herald
+[5bd36da16fc4] (2026-10-11T23:35:00+00:00, gnews_brent, en) Oil Prices Rise as Saudi Airport and Tanker Near Strait of Hormuz Come Under Attack - BigGo Finance
+[1c582c98ae85] (2026-10-11T23:26:00+00:00, gnews_brent, en) Oil falls on hopes Russia-Ukraine energy ceasefire will boost supplies - Reuters || Oil falls on hopes Russia-Ukraine energy ceasefire will boost supplies Reuters
+[510c4fb7b941] (2026-10-11T23:24:13+00:00, gnews_brent, en) Oil Edges Higher on Saudi Airport Attack - TradingView || Oil Edges Higher on Saudi Airport Attack TradingView
+[060f497df72d] (2026-10-11T23:14:09+00:00, gnews_brent, en) Houthi Attack Lifts Oil, Dollar; Brent Tops $105 - bloomingbit || Houthi Attack Lifts Oil, Dollar; Brent Tops $105 bloomingbit
+[06eaa05ab25b] (2026-10-11T22:51:24+00:00, gnews_supply, en) IEA urges faster diesel releases as 400m-barrel March pledge lags, board meets Oct 15 - investingLive
+[83d3faa4f0b5] (2026-10-11T22:44:00+00:00, gnews_brent, en) Q3 Earnings Season Begins; Crude Oil Futures Near $92 - SBS 뉴스 || Q3 Earnings Season Begins; Crude Oil Futures Near $92 SBS 뉴스
+[bf4b1f816a2e] (2026-10-11T22:38:23+00:00, gnews_brent, en) Crude Oil Straight to the Reactor: Industrial Test Shows Whole Crude Can Feed an RFCC Unit - Bioengineer.org
+[7eb4e725a1d8] (2026-10-11T22:33:24+00:00, gnews_brent, en) CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com || CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
+[0061a3c9348d] (2026-10-11T22:25:00+00:00, gnews_brent, en) Oil theft is on the rise in the heart of U.S. shale country—and it's mostly carried out in targeted, organized heists - Fortune
+[1685e5f3eba8] (2026-10-11T22:18:03+00:00, gnews_supply, en) Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com
+[6568930cd40a] (2026-10-11T22:09:54+00:00, gnews_brent, en) Goldman: Gulf oil exports back at 22-23 mb/d, but Dated Brent stays very high - investingLive || Goldman: Gulf oil exports back at 22-23 mb/d, but Dated Brent stays very high investingLive
+[75a15271f355] (2026-10-11T22:09:49+00:00, gnews_brent, en) Oil Rises on Mideast Attacks, Dollar Edges Higher: Markets Wrap - Bloomberg.com || Oil Rises on Mideast Attacks, Dollar Edges Higher: Markets Wrap Bloomberg.com
+[049316cf2cf6] (2026-10-11T22:02:01+00:00, gnews_supply, en) The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell - EnergyNow.com || The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell EnergyNow.com
+[3a1257469fc6] (2026-10-11T21:51:59+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[5e8994500dad] (2026-10-11T21:36:45+00:00, gnews_brent, en) EACOP pipeline to take crude by December as first oil moves to 2027 - Energy News Network || EACOP pipeline to take crude by December as first oil moves to 2027 Energy News Network
+[cda46901ccb2] (2026-10-11T21:17:58+00:00, ft_commodities, en) Trump faces Republican opposition to his diesel deal with Russia’s Putin || Lawmakers from both parties say the agreement would finance Putin’s war machine in Ukraine and violate US law
+[969fbd033c85] (2026-10-11T20:01:00-05:00, oilprice_main, en) Trump's Russia-Ukraine Energy Ceasefire May Only Cover Oil Refineries || President Trump's announcement of an energy ceasefire between Russia and Ukraine appears to be considerably narrower than initially suggested, with a White House official telling Axios that the proposal only covers attacks on oil refineries
+[785383564222] (2026-10-11T19:59:48+00:00, gnews_brent, en) Delivered crude prices surge back to highs as JPMorgan flags tanker crunch - investingLive || Delivered crude prices surge back to highs as JPMorgan flags tanker crunch investingLive
+[d39a611ce851] (2026-10-11T19:53:56+00:00, ft_commodities, en) US hits commercial tanker in Gulf of Oman as tensions flare || Ship tried to break through American naval blockade of Iranian ports, Central Command says of its first attack in a month
+[ccd6a32f7295] (2026-10-11T19:39:33+00:00, gnews_supply, en) Shafaq News..Al-Shorta stays unbeaten in Iraqi futsal - شفق نيوز || Shafaq News..Al-Shorta stays unbeaten in Iraqi futsal شفق نيوز
+[13f38d9d1ae5] (2026-10-11T19:35:00+00:00, gnews_supply, en) IEA Urges Faster Diesel Releases from Lagging States - Briefs Finance || IEA Urges Faster Diesel Releases from Lagging States Briefs Finance
+[8e0c5c1839ae] (2026-10-11T19:23:00+00:00, gnews_brent, en) South Africa imported nearly 1 million barrels of Libyan crude oil in September - only the second time since 2013 - Libya Herald
+[98066ebba73c] (2026-10-11T18:44:00+00:00, gnews_brent, en) Oil Prices Keep Rising Despite Plenty of Supply. JPMorgan Explains Why - BeInCrypto || Oil Prices Keep Rising Despite Plenty of Supply. JPMorgan Explains Why BeInCrypto
+[12c994ecbfdb] (2026-10-11T18:15:00+00:00, gnews_brent, en) China's Crude Imports Show Signs of Recovery as 96 Supertankers Head to Ports, Highest in Nearly 8 Months - BigGo Finance
+[0b3dd897fdff] (2026-10-11T18:00:00-05:00, oilprice_main, en) 3 Stocks To Play The Nuclear Energy Boom || Nuclear energy stocks have suffered heavy losses over the past year, even as technology companies commit billions of dollars to securing nuclear electricity for AI data centers. The Global X Uranium ETF (URA) has lost more than 20% over the
+[98131afc9120] (2026-10-11T17:57:17+00:00, gnews_supply, en) IEA Calls for Assessing Additional Diesel Stock Releases - www.saba.ye || IEA Calls for Assessing Additional Diesel Stock Releases www.saba.ye
+[ee845163aa2d] (2026-10-11T17:44:43+00:00, gnews_supply, en) The global diesel market has come under pressure – the IEA calls on countries to urgently use their reserves - Українські Національні Новини (УНН)
+[bd6494fae328] (2026-10-11T17:43:02+00:00, gnews_supply, en) International Energy Agency urges extra diesel release - The Brussels Times || International Energy Agency urges extra diesel release The Brussels Times
+[b2471c21c02f] (2026-10-11T17:39:59+00:00, gnews_supply, en) IEA urges members to release more diesel amid tightening global markets - EnviroNews Nigeria || IEA urges members to release more diesel amid tightening global markets EnviroNews Nigeria
+[a13d2a490d3f] (2026-10-11T17:37:16+00:00, gnews_brent, en) US Authorizes Release of 4 Million Barrels of Crude Oil From Strategic Reserve - Egypt Oil & Gas || US Authorizes Release of 4 Million Barrels of Crude Oil From Strategic Reserve Egypt Oil & Gas
+[fe10a53af0ae] (2026-10-11T17:33:47+00:00, gnews_brent, en) Saudi Arabia, UAE Increase Oil Exports as Hormuz Shipments Recover - Egypt Oil & Gas || Saudi Arabia, UAE Increase Oil Exports as Hormuz Shipments Recover Egypt Oil & Gas
+[ebe357565472] (2026-10-11T17:31:37+00:00, gnews_brent, en) Republican Senator Says Trump’s Russian Diesel Deal May Be Illegal - gCaptain || Republican Senator Says Trump’s Russian Diesel Deal May Be Illegal gCaptain
+[b1db0bcb4e37] (2026-10-11T17:15:00+00:00, gnews_brent, en) Brent And WTI Crude Oil Price Forecasts Raised As Supply Risks Persist - Exchange Rates UK || Brent And WTI Crude Oil Price Forecasts Raised As Supply Risks Persist Exchange Rates UK
+[c77cac9582c3] (2026-10-11T17:13:56+00:00, ft_commodities, en) Can Russia meet Trump’s diesel demands? || Ukrainian strikes have triggered the worst petrol shortages since the collapse of the Soviet Union but diesel is not in short supply
+[b83af7cd89c2] (2026-10-11T17:12:00+00:00, gnews_brent, en) Bond yields closely track diesel prices now, and Trump's deal with Putin may be too little too late - Fortune
+[c735acc55922] (2026-10-11T17:04:50+00:00, gnews_supply, en) Will Saudi Arabia and Iran Go to War? The Odds, the War Map and Three Paths for Brent - Live Trading News
+[fbab875e1128] (2026-10-11T17:00:00+00:00, gnews_brent, en) How Ukraine uses precision drone strikes to hobble Russian oil refineries - The Washington Post || How Ukraine uses precision drone strikes to hobble Russian oil refineries The Washington Post
+[d361e45a92ac] (2026-10-11T16:56:50+00:00, ft_commodities, en) Oil chiefs pull out of Riyadh energy congress after airport missile strike || BP and others skip World Petroleum Council meeting after 12 killed in Houthi attack
+[78dfec001159] (2026-10-11T16:51:30+00:00, gnews_supply, en) Battle for Mideast oil market share has already begun - NST Online || Battle for Mideast oil market share has already begun NST Online
+[ad60514abbc1] (2026-10-11T16:45:47+00:00, gnews_brent, en) Who will the diesel crisis hit first? - DW.com || Who will the diesel crisis hit first? DW.com
+[c62f333ec38c] (2026-10-11T16:02:39+00:00, gnews_supply, en) U.S. to Release Up to Four Million Barrels from Strategic Oil Reserve Due to Hurricane Disruptions - CubaHeadlines
+[133c2e506680] (2026-10-11T15:29:00+00:00, gnews_brent, en) Record price for physical Brent shows how badly the world wants oil now - Nikkei Asia || Record price for physical Brent shows how badly the world wants oil now Nikkei Asia
+[6e95bd23a400] (2026-10-11T15:18:29+00:00, gnews_supply, en) The U.S. authorizes up to four million barrels from its oil reserve due to disruptions from the hurricane - CiberCuba
+[4641a8beeb4f] (2026-10-11T15:02:38+00:00, gnews_brent, en) Oil Falls on Signs of Recovering Middle Eastern Flows, G-7 Stock Release - WSJ || Oil Falls on Signs of Recovering Middle Eastern Flows, G-7 Stock Release WSJ
+[dc34620b55d0] (2026-10-11T14:24:00+00:00, gnews_supply, en) IEA Responds to Global Diesel Market Situation - Mirage News || IEA Responds to Global Diesel Market Situation Mirage News
+[ae374a9fac5f] (2026-10-11T14:18:13+00:00, gnews_supply, en) IEA Urges Member States to Release Diesel Amid Tight Global Mark - GuruFocus || IEA Urges Member States to Release Diesel Amid Tight Global Mark GuruFocus
+[e7b01c3b0134] (2026-10-11T14:11:34+00:00, gnews_supply, en) IEA Proposes Assessing Need for Further Diesel Reserve Releases - صحيفة مال || IEA Proposes Assessing Need for Further Diesel Reserve Releases صحيفة مال
+[873c44cd8cac] (2026-10-11T14:09:17+00:00, gnews_brent, en) WTI Crude Oil: Why Supply Relief Has Yet to Calm Prices - DailyForex || WTI Crude Oil: Why Supply Relief Has Yet to Calm Prices DailyForex
+[119ff9b26b5f] (2026-10-11T14:05:18+00:00, gnews_supply, en) IEA Urges More Diesel Releases as Global Market Tightens - Bloomberg.com || IEA Urges More Diesel Releases as Global Market Tightens Bloomberg.com
+[c4ca5d155930] (2026-10-11T14:00:00-05:00, oilprice_main, en) How Low Can the Strategic Petroleum Reserve Actually Go? || The U.S. Strategic Petroleum Reserve held just 283 million barrels of oil at the end of September, according to Reuters, the lowest level since October 1982, back when the reserve was still being filled for the first time. It's a scary-look
+[f5d29351de2a] (2026-10-11T13:58:00+00:00, gnews_brent, en) Crude oil outlook: US-Iran talks, supply risks likely to keep prices volatile - The Times of India || Crude oil outlook: US-Iran talks, supply risks likely to keep prices volatile The Times of India
+[4461c71b42bd] (2026-10-11T13:03:31+00:00, gnews_supply, en) IEA suggests members assess need for more diesel releases - Devdiscourse || IEA suggests members assess need for more diesel releases Devdiscourse
+[f97018f07415] (2026-10-11T12:46:47+00:00, gnews_supply, en) IEA: ALL MEMBERS ARE ENCOURAGED TO ASSESS WHETHER ADDITIONAL DIESEL RELEASES ARE NECESSARY - CGTN
+
+请按系统规则输出 JSON。

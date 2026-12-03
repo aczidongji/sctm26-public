@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-14 10:05（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-12，收盘序列（最近 6 根）：2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72 → 2026-10-12 106.65；1 日 +1.84%，区间 +6.31%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[69d7f291a36f] (2026-10-14T01:56:51+00:00, gnews_supply, en) Saudi Oil Output Jumps One-Third in September - Briefs Finance || Saudi Oil Output Jumps One-Third in September Briefs Finance
+[3ae4794c314b] (2026-10-14T01:30:00+00:00, gnews_brent, en) Brent oil poised to rise to $109.08 - TradingView || Brent oil poised to rise to $109.08 TradingView
+[c42585cc220b] (2026-10-14T01:25:16+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Gains Ground As Trump Says Houthis Are Trying To Boost Oil Prices - FXEmpire
+[345f37d18dac] (2026-10-14T01:17:42+00:00, gnews_brent, en) WTI Crude Oil futures rise as Gulf tensions support prices. - CME Group || WTI Crude Oil futures rise as Gulf tensions support prices. CME Group
+[1dde2d2c9da2] (2026-10-14T01:05:13+00:00, gnews_brent, en) WTI Crude Oil Price Forecast: Reversal Signals Point to Further Gains - FXEmpire || WTI Crude Oil Price Forecast: Reversal Signals Point to Further Gains FXEmpire
+[4ad92b408373] (2026-10-14T00:37:06+00:00, gnews_supply, en) Opec raises 2027 oil demand outlook, cuts 2026 forecast - Investing.com || Opec raises 2027 oil demand outlook, cuts 2026 forecast Investing.com
+[bba057cdda6c] (2026-10-14T00:35:00+00:00, gnews_brent, en) NY Stocks Fall as Dow Drops 180 Points; Crude Rises $1.10 on Middle East Concerns - BigGo Finance
+[998aeda48f62] (2026-10-13T23:56:05+00:00, gnews_brent, en) U.S. diesel futures jump while crude oil closes mixed (USO:NYSEARCA) - Seeking Alpha || U.S. diesel futures jump while crude oil closes mixed (USO:NYSEARCA) Seeking Alpha
+[566f92f921e9] (2026-10-13T23:01:00+00:00, gnews_brent, en) Electric cars saved $20B in oil – and the US is falling behind - Electrek || Electric cars saved $20B in oil – and the US is falling behind Electrek
+[ebb7cb860def] (2026-10-13T22:43:18+00:00, gnews_brent, en) SK Earthon Begins Crude Oil Production at Vietnam Block 15-1/05 - THE ELEC, Korea Electronics Industry Media || SK Earthon Begins Crude Oil Production at Vietnam Block 15-1/05 THE ELEC, Korea Electronics Industry Media
+[ddcfde2071c7] (2026-10-13T22:35:30+00:00, gnews_brent, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[6eeb4fd0e6f8] (2026-10-13T22:03:00+00:00, gnews_supply, en) OPEC September Oil Output Jumps As Saudi Arabia Ramps Up Production - RTTNews || OPEC September Oil Output Jumps As Saudi Arabia Ramps Up Production RTTNews
+[01f69627c6c4] (2026-10-13T22:00:20+00:00, ft_commodities, en) Saudi Aramco HQ attacked in suspected Houthi strike || Iran-backed militants retaliate after Riyadh-led coalition targets sites in Yemen’s capital
+[8edac6ed0941] (2026-10-13T21:16:59+00:00, gnews_supply, en) Saudis Tell OPEC That Oil Output Recovered from 3 Decade Low - Rigzone || Saudis Tell OPEC That Oil Output Recovered from 3 Decade Low Rigzone
+[3a1257469fc6] (2026-10-13T20:58:48+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[af0247b200ca] (2026-10-13T20:55:22+00:00, gnews_brent, en) 3 Oil Stocks Retail Investors Are Watching As Crude Prices Test Cash Flow - Simply Wall Street || 3 Oil Stocks Retail Investors Are Watching As Crude Prices Test Cash Flow Simply Wall Street
+[815277dbc132] (2026-10-13T20:52:26+00:00, gnews_supply, en) UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow.com || UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow.com
+[1fd273eabebe] (2026-10-13T20:46:41+00:00, gnews_brent, en) Oil Futures Settle Modestly Higher - WSJ || Oil Futures Settle Modestly Higher WSJ
+[b51536ea89aa] (2026-10-13T20:45:00+00:00, gnews_brent, en) Catch up time! Oil settles mixed, Brent near $106; booms reported near Aramco HQ in Dhahran - investingLive
+[c133263cf328] (2026-10-13T20:42:01+00:00, gnews_brent, en) Brent Steady Amid Middle East Tensions - Rigzone || Brent Steady Amid Middle East Tensions Rigzone
+[f72f2c7b5c6f] (2026-10-13T20:32:05+00:00, gnews_supply, en) OIL IN 2026 – Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside - EnergyNow.com
+[1ca5991252f4] (2026-10-13T20:19:03+00:00, gnews_supply, en) OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell - EnergyNow.com || OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell EnergyNow.com
+[0c26cceda782] (2026-10-13T20:18:11+00:00, gnews_supply, en) The US oil reserve stayed steady last week, but hurricane- and Iran-related withdrawals are on tap - Yahoo Finance
+[ce1a1bc79469] (2026-10-13T20:13:22+00:00, gnews_brent, en) 3 Oil Stocks Retail Investors Are Watching As Crude Market Signals Clash - Yahoo! Finance Canada || 3 Oil Stocks Retail Investors Are Watching As Crude Market Signals Clash Yahoo! Finance Canada
+[f7e38d52fb5e] (2026-10-13T19:47:33+00:00, gnews_supply, en) Opec Gulf Crude Output Rebounds in September as Risks Mount - Energy Intelligence || Opec Gulf Crude Output Rebounds in September as Risks Mount Energy Intelligence
+[01a527a51b7e] (2026-10-13T19:17:42+00:00, gnews_brent, en) Middle East Supply Disruptions Support Crude Oil Prices - Barchart.com || Middle East Supply Disruptions Support Crude Oil Prices Barchart.com
+[e602fbfcc8a6] (2026-10-13T19:04:00+00:00, gnews_supply, en) OPEC cuts oil demand projections for remainder of 2026 - The Hill || OPEC cuts oil demand projections for remainder of 2026 The Hill
+[1f3315bc1d31] (2026-10-13T19:00:00-05:00, oilprice_main, en) Wall Street Sees Inflation Easing Even With Oil Above $90 || The U.S. Consumer Price Index (CPI) report is due to be released on Wednesday, with economists predicting that key inflation metrics continued to moderate in September despite elevated oil prices, giving the Fed room to slow down on interes
+[8211f13cdc28] (2026-10-13T18:51:01+00:00, gnews_brent, en) Trump Official Tries to Kill Report on Perfectly Timed Oil Trades - The New Republic || Trump Official Tries to Kill Report on Perfectly Timed Oil Trades The New Republic
+[576f85c29f7d] (2026-10-13T18:42:10+00:00, gnews_brent, en) Crude oil futures are settle up $0.40 at $94.14 - investingLive || Crude oil futures are settle up $0.40 at $94.14 investingLive
+[5b9090b35a70] (2026-10-13T18:19:15+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[71152d4940a4] (2026-10-13T18:00:00-05:00, oilprice_main, en) Record Tanker Rates Leave Heavy Crude Stranded in the Americas || The Middle East crisis has driven tanker rates to all-time highs and created a shortage of vessels. This oil logistics problem is now causing a ripple effect, tipping the heavy crude market in North and South America into oversupply—while A
+[2b86facccef3] (2026-10-13T17:54:00+00:00, investing_commodities, en) Europe Escaped Russian Gas Dependence but Not Geopolitical Energy Risk
+[0860da75d217] (2026-10-13T17:49:19+00:00, gnews_brent, en) Diesel futures jump, signaling higher prices to come despite Trump’s Russia deal - NBC News
+[c4c5e66b4f78] (2026-10-13T17:01:46+00:00, gnews_brent, en) Platts invites feedback on its Asia Pacific and Middle East Crude Oil Specifications Guide - S&P Global
+[29852f705196] (2026-10-13T17:00:00-05:00, oilprice_main, en) Stranded Middle East LNG Supply Upends Gas Markets || The LNG supply out of the Middle East has not recovered in any meaningful way seven and a half months after the Iran war choked oil and gas shipments through the Strait of Hormuz. Since March, some occasional LNG cargoes have managed to squ
+[7f81fc1e3077] (2026-10-13T16:56:36+00:00, gnews_supply, en) OPEC’s daily crude oil production - Anadolu Ajansı || OPEC’s daily crude oil production Anadolu Ajansı
+[63a3f9de9230] (2026-10-13T16:53:43+00:00, gnews_brent, en) US blockade keeps Iranian crude exports at zero in October, report says - Reuters || US blockade keeps Iranian crude exports at zero in October, report says Reuters
+[382c335d114d] (2026-10-13T16:50:57+00:00, gnews_supply, en) OPEC Again Cuts Its Oil Demand Growth Forecast and Raises Its 2027 Outlook - energynews.pro || OPEC Again Cuts Its Oil Demand Growth Forecast and Raises Its 2027 Outlook energynews.pro
+[19ed9dbab4b1] (2026-10-13T16:41:12+00:00, gnews_supply, en) OPEC eyes oil demand rebound in 2027 - Oil & Gas 360 || OPEC eyes oil demand rebound in 2027 Oil & Gas 360
+[18508f966a24] (2026-10-13T16:39:57+00:00, gnews_brent, en) Stocks of crude oil in the US SPR were unchanged at 283mln bbls last week, lowest level since October 1982 - Newsquawk
+[6698426fc29c] (2026-10-13T16:30:00-05:00, oilprice_main, en) OPEC Sees Oil Demand Growth Surging to 2.6 Million Bpd in 2027 || OPEC just put a very large number on next year’s oil market: global demand growth of 2.6 million barrels per day in 2027, after growth of just 200,000 bpd this year. That would push average world oil demand from 105.7 million bpd in 2026 to
+[071209efd293] (2026-10-13T16:26:28+00:00, gnews_supply, en) Iran War Triggers Global Race to Build Oil Reserves: Bousso - EnergyNow.com || Iran War Triggers Global Race to Build Oil Reserves: Bousso EnergyNow.com
+[4fcdebfc825f] (2026-10-13T16:07:00+00:00, investing_commodities, en) The Energy Report: The Diesel Deal on Further Review
+[dd2736f73345] (2026-10-13T16:04:51+00:00, gnews_supply, en) Natural Gas Spending to Hit 10-Year High in 2026 as Oil Investment Falls, IEA Says - EnergyNow.com
+[a1599bb7b05d] (2026-10-13T16:03:59+00:00, gnews_brent, en) Crude Oil Edges Higher; Citigroup Earnings Top Views - Benzinga || Crude Oil Edges Higher; Citigroup Earnings Top Views Benzinga
+[feafee7e9aae] (2026-10-13T16:00:00-05:00, oilprice_main, en) Five Shale Stocks to Watch Before Third-Quarter Earnings || Permian producers spent much of this year paying buyers to haul away the natural gas that comes up with their oil. Waha Hub spot prices stayed below zero for a record 90 days in a row before turning positive on June 16, Reuters reported, an
+[d17f162c421f] (2026-10-13T15:47:03+00:00, gnews_supply, en) Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis - EnergyNow.com || Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis EnergyNow.com
+[e7458c80368f] (2026-10-13T15:41:00+00:00, gnews_brent, en) $Crude Oil Futures (NOV6) (CLmain.US)$$Brent Last Day Financial Futures Current Contract (DEC6) (BZcurrent.US)$ Netanyahu raised renewed strikes on Iran in a call with Trump last week, Axios reports, 
+[3aaa8b9c1522] (2026-10-13T15:36:42+00:00, gnews_brent, en) Current price of oil as of October 13, 2026 - Fortune || Current price of oil as of October 13, 2026 Fortune
+[e30d87638ca9] (2026-10-13T15:21:00+00:00, investing_commodities, en) Gold’s Next Move Hinges on Middle East Risk and Wednesday’s CPI
+[436fcc7a0f19] (2026-10-13T15:21:00+00:00, gnews_supply, en) OPEC+ Oil Production Rises 900,000 bbl/d in September Despite Hormuz Disruptions – Monthly Report Says - Egypt Oil & Gas
+[992e431d1044] (2026-10-13T15:20:33+00:00, gnews_brent, en) Whitehouse, Padilla, Schiff, Carbajal Lead Colleagues in Brief Challenging the Trump Administration’s Illegal Overreach to Restart the Sable Offshore Oil Pipeline - Senate Committee on Environment and
+[44860e7697b2] (2026-10-13T15:05:00+00:00, gnews_zh, zh) 沙特阿美总裁：全球原油库存逼近“危险低位”_苏里南_新闻 - 华人头条 || 沙特阿美总裁：全球原油库存逼近“危险低位”_苏里南_新闻 华人头条
+[8666199386aa] (2026-10-13T14:50:44+00:00, gnews_brent, en) Crude oil futures rebound and pushed back into positive territory - investingLive || Crude oil futures rebound and pushed back into positive territory investingLive
+[3a3ae0891d2f] (2026-10-13T14:09:26+00:00, gnews_brent, en) Crude Oil Price Forecast – WTI Oil Faces $95 Ceiling as Gulf of Mexico Supply Recovery Builds - FXEmpire
+[b7940522db8b] (2026-10-13T14:05:00+00:00, investing_commodities, en) Gold-US Dollar Divergence Echoes the Setup That Preceded September’s Slide
+[89499b5bcc69] (2026-10-13T14:00:17+00:00, gnews_brent, en) BC-Crude Oil Futures - Yahoo Finance || BC-Crude Oil Futures Yahoo Finance
+[31e653399885] (2026-10-13T14:00:00-05:00, oilprice_main, en) Guyana Oil Exports Set to Surpass 1 Million Barrels per Day for First Time || Guyana, one of the world's newest oil exporters, is poised to surpass one million barrels per day in crude oil exports for the first time this December, marking another extraordinary milestone for the small South American country. According
+[5b966e58ed7d] (2026-10-13T13:58:40+00:00, gnews_supply, en) Saudi leads jump in OPEC+ oil output in September, despite Iran war disruption - Reuters || Saudi leads jump in OPEC+ oil output in September, despite Iran war disruption Reuters
+
+请按系统规则输出 JSON。

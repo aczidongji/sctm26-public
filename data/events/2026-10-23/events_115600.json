@@ -1,0 +1,118 @@
+{
+ "date": "2026-10-23",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 7,
+ "event_score": 1.31,
+ "run_at_utc": "2026-10-23T03:56:03.644451+00:00",
+ "prompt_sha16": "454337a80a77dba3",
+ "raw_sha16": "21de710390c6a1cd",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特导致沙特石油供应降至三十余年低点，油价升至五个月高位",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.8,
+   "confidence": 0.85,
+   "horizon_hours": 48,
+   "source_ids": [
+    "5884e05fffc6",
+    "c01f9ddbea5c",
+    "64fa5d29626d",
+    "73c3782b31eb",
+    "adbe623aa966",
+    "27b8301f84dc",
+    "c07403929a96",
+    "338bfb317fa2",
+    "be3b9498edf5",
+    "80880aa0af5d"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says"
+  },
+  {
+   "event": "伊朗警告对中东邻国发动入侵，霍尔木兹海峡航运风险上升",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b8a8b0b28542",
+    "859137808553",
+    "e73620c45cee",
+    "29ab23882278"
+   ],
+   "evidence_quote": "Crude Oil Surges Amid Iran's Invasion Warning to Mid-East Neighbors"
+  },
+  {
+   "event": "IEA大幅下调2026年供应预测，霍尔木兹海峡重开仍无进展",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.75,
+   "horizon_hours": 72,
+   "source_ids": [
+    "a86b34545a18",
+    "8f336529d7b3"
+   ],
+   "evidence_quote": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive"
+  },
+  {
+   "event": "美国原油库存周环比下降300万桶",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b0dcae7f1e93"
+   ],
+   "evidence_quote": "USA Crude Oil Stocks Drop 3MM Barrels WoW"
+  },
+  {
+   "event": "美国战略石油储备降至1983年以来最低，政府拟出借储备以平抑价格",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6f9b4a3a5b15",
+    "ccd4bf8e45a8",
+    "242354936127",
+    "a0188eaf45f7",
+    "c08afb2360ab",
+    "ec973fa865ac"
+   ],
+   "evidence_quote": "US aims to loan oil reserve to tame prices"
+  },
+  {
+   "event": "阿联酋退出OPEC后产量升至纪录高位，IEA称明年将超500万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 72,
+   "source_ids": [
+    "9707710cab93",
+    "91c7b80fc0a1",
+    "b223eade181e"
+   ],
+   "evidence_quote": "UAE Oil Output Hits Record 5.3mbpd In September- IEA"
+  },
+  {
+   "event": "华泰期货称地缘局势推高油价但与基本面持续背离",
+   "category": "其他",
+   "direction": 0,
+   "strength": 0.2,
+   "confidence": 0.4,
+   "horizon_hours": 24,
+   "source_ids": [
+    "017675e35afb"
+   ],
+   "evidence_quote": "地缘局势继续推高油价，但与基本面持续背离"
+  }
+ ],
+ "dropped": []
+}

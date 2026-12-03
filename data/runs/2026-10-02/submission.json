@@ -1,0 +1,49 @@
+{
+ "row": {
+  "anchor": 102.25,
+  "pred_price": 102.25,
+  "chg_pct": 0.0,
+  "label": 0,
+  "position": 0.01,
+  "flag": "REVIEW",
+  "signal": 0.27758316113410436,
+  "sigma": 0.029471474061677334,
+  "note": "Yahoo 两条 host 均失败 → 应急采用备用路径 cnbc:@LCO.1（同锚点日 2026-10-02）。该源的落定时刻未实测（X1），提交前请人工确认它不是盘中值 | 本地序列止于 2026-10-05，增量抓取失败: [BZ=F] 抓取失败: HTTP Error 403: Forbidden  (保留旧数据, 不重试) | 价仓不自洽：预测价 = 锚点(0.00%) 却持有 +0.0100 的方向性仓位 → 若系统校验一致性可能被拒（M1 待验）",
+  "review_pass": true,
+  "anchor_date": "2026-10-02",
+  "anchor_src": "cnbc:@LCO.1",
+  "cap_mult": 0.5,
+  "profile": "price",
+  "beijing_at": "2026-10-08 11:50",
+  "window_ok": true,
+  "consistency": "价仓不自洽：预测价 = 锚点(0.00%) 却持有 +0.0100 的方向性仓位 → 若系统校验一致性可能被拒（M1 待验）",
+  "shadow": [
+   "  独立源: cnbc:@LCO.1 同日 102.25 → 与 Yahoo **一致**（仅传输路径冗余，非独立结算价，§18）",
+   "  事件卡: ⚠ 今日未跑（`fetch_news.py` → `event_agent.py`）；缺失不影响提交"
+  ],
+  "run_at": "2026-10-08T03:50:12Z"
+ },
+ "cfg": {
+  "profile": "price",
+  "vp": {
+   "a_w": 0.0,
+   "gate": 0.0,
+   "a_m": 0.5,
+   "a_d": 0.0,
+   "series": "WTTSTUS1"
+  },
+  "k": 0.0,
+  "eps": 0.01,
+  "lag": 0,
+  "lm": "pred",
+  "cap": 0.1,
+  "hyst": 1.0,
+  "minpos": 0.02,
+  "voltgt": false,
+  "cost": 0.0
+ },
+ "primitives": {
+  "anchor": 102.25,
+  "flag": "REVIEW"
+ }
+}

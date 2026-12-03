@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-11-05 11:16（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-11-04，收盘序列（最近 6 根）：2026-10-28 115.32 → 2026-10-29 114.88 → 2026-10-30 117.64 → 2026-11-02 104.77 → 2026-11-03 103.60 → 2026-11-04 94.62；1 日 -8.67%，区间 -17.95%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[f2ff8d23420d] (2026-11-05T03:01:11+00:00, ft_commodities, en) Oil tumbles below $100 on post-election peace hopes || US vice-president JD Vance blames Republicans’ midterm defeat on anger over Iran war
+[b75329abc8db] (2026-11-05T02:47:25+00:00, gnews_supply, en) Shipping, insurance costs for crude oil increase significantly: OPEC - 巴士的報 || Shipping, insurance costs for crude oil increase significantly: OPEC 巴士的報
+[3789c2e4c1c9] (2026-11-05T02:33:28+00:00, gnews_brent, en) Oil Price Today (November 5): Crude oil falls below $94 after 9% plunge on Wednesday after midterm results - The Economic Times
+[2926ef33a9e9] (2026-11-05T02:25:05+00:00, gnews_brent, en) Crude Oil Trading Alert: Expectations of easing geopolitical tensions suppress risk premium, sending U.S. crude sharply lower. - Moomoo
+[0cbdb554e29b] (2026-11-05T01:47:00+00:00, gnews_brent, en) Brent oil may extend loss into $89.82-$91.12 range - TradingView || Brent oil may extend loss into $89.82-$91.12 range TradingView
+[856a520909f1] (2026-11-05T01:40:00+00:00, gnews_brent, en) Oil Extends Slide After Plunging 8% on Hopes to End US-Iran War - Bloomberg.com || Oil Extends Slide After Plunging 8% on Hopes to End US-Iran War Bloomberg.com
+[83682a065fa3] (2026-11-05T01:39:18+00:00, gnews_supply, en) Iran War Threatens Record Annual Drop in Global LNG Supply, IEA Says - WSJ || Iran War Threatens Record Annual Drop in Global LNG Supply, IEA Says WSJ
+[3a5f0ad8567f] (2026-11-05T01:21:58+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Dives 10% As Schumer Says Democrats Would End The War In Iran - FXEmpire
+[c4b3c0e37d5d] (2026-11-05T00:51:51+00:00, gnews_zh, zh) 美国商业原油库存大幅下降！上周大降1112万桶 远超市场预期 - 财联社 || 美国商业原油库存大幅下降！上周大降1112万桶 远超市场预期 财联社
+[5b9090b35a70] (2026-11-05T00:40:16+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[a2eebb7fe857] (2026-11-05T00:22:30+00:00, gnews_supply, en) Moscow Courts Africa, Seeks Opec-Style Coordination for Gas Suppliers - Energy Intelligence || Moscow Courts Africa, Seeks Opec-Style Coordination for Gas Suppliers Energy Intelligence
+[bd66663e1a0a] (2026-11-05T00:01:03+00:00, ft_commodities, en) China’s critical minerals dominance leaves UK ‘dangerously exposed’, MPs warn || Committee chair Liam Byrne says failure to diversify supplies continues to pose significant risks to Britain’s future security
+[9a95d5f638bf] (2026-11-05T00:00:00+00:00, gnews_brent, en) Butane's Perfect Storm Sends Prices to Decade Highs - Crude Oil Prices Today | OilPrice.com || Butane's Perfect Storm Sends Prices to Decade Highs Crude Oil Prices Today | OilPrice.com
+[2261c59ee2a1] (2026-11-04T23:57:28+00:00, gnews_brent, en) Energy briefs–oil price plunge - Oklahoma Energy Today || Energy briefs–oil price plunge Oklahoma Energy Today
+[8da5cd82dd84] (2026-11-04T22:50:31+00:00, gnews_supply, en) Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com
+[5d7fdf93b0eb] (2026-11-04T22:50:12+00:00, gnews_supply, en) FEATURE STORY: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow.com
+[fda167ca1b7a] (2026-11-04T22:49:55+00:00, gnews_supply, en) PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso - EnergyNow.com || PERSPECTIVE: UAE Exit Strips OPEC of Clout, Risks Bitter Price War: Bousso EnergyNow.com
+[08c0921cbb61] (2026-11-04T22:48:25+00:00, gnews_supply, en) Canada’s IEA Supply Pledge Faces Oilsands Production Hurdles - EnergyNow || Canada’s IEA Supply Pledge Faces Oilsands Production Hurdles EnergyNow
+[f645b38c65cf] (2026-11-04T22:46:12+00:00, gnews_brent, en) Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal - EnergyNow.com || Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal EnergyNow.com
+[2a2a31c6fe0f] (2026-11-04T22:37:13+00:00, gnews_brent, en) Democrats' Midterm Sweep Sends Stocks Soaring as Crude Oil Suffers Historic Slide - BigGo Finance
+[62e94bdbad3b] (2026-11-04T22:23:16+00:00, gnews_brent, en) Update: US Equity Indexes Soar as Consumer Discretionary Leads After Democrats' Midterm Victory Sends Crude Oil Tumbling - Yahoo Finance
+[0e7afeb67f97] (2026-11-04T21:46:05+00:00, gnews_supply, en) OPEC, Allies Keep Output Steady While Gulf Shipping Remains Under Threat - WSJ || OPEC, Allies Keep Output Steady While Gulf Shipping Remains Under Threat WSJ
+[3a457095ce6b] (2026-11-04T21:39:14+00:00, gnews_brent, en) November 6, 2026: Brent crude oil price on Nov 6, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood
+[e26ad7c9d8eb] (2026-11-04T21:18:11+00:00, gnews_brent, en) US Equity Markets End Higher After Crude Oil Drops, Democrats Sweep Midterm Elections - Yahoo! Finance Canada
+[3a1257469fc6] (2026-11-04T20:51:08+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[2bc4eac53b2c] (2026-11-04T20:47:45+00:00, gnews_brent, en) U.S. stocks surge, and the Dow soars 1,500 points as Brent oil's price drops below $95 per barrel - PBS
+[da05947045b2] (2026-11-04T20:43:21+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[9d9acdcb4fa2] (2026-11-04T20:28:12+00:00, gnews_brent, en) Oil Falls as Traders Parse Iran War Outlook After Midterms - Bloomberg.com || Oil Falls as Traders Parse Iran War Outlook After Midterms Bloomberg.com
+[5884e05fffc6] (2026-11-04T20:27:31+00:00, gnews_supply, en) Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says - EnergyNow.com
+[eadd968d02b0] (2026-11-04T20:27:20+00:00, gnews_supply, en) Canada’s IEA Oil Promise Adds Little New Crude to Tight Market - EnergyNow.com || Canada’s IEA Oil Promise Adds Little New Crude to Tight Market EnergyNow.com
+[bbb494449cb5] (2026-11-04T20:19:55+00:00, gnews_brent, en) Oil tumbles 9% as investors eye possible end to Iran war - Honolulu Star-Advertiser || Oil tumbles 9% as investors eye possible end to Iran war Honolulu Star-Advertiser
+[2463333c5dda] (2026-11-04T20:18:49+00:00, gnews_brent, en) Crude Oil Prices Plummet in Hopes of a Quick End to Iran War - Barchart.com || Crude Oil Prices Plummet in Hopes of a Quick End to Iran War Barchart.com
+[40340e2438ae] (2026-11-04T20:13:15+00:00, gnews_brent, en) Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions - EnergyNow.com || Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions EnergyNow.com
+[ddcfde2071c7] (2026-11-04T20:12:29+00:00, gnews_supply, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[3025286a4d30] (2026-11-04T20:10:00+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[3f98dd1f56fa] (2026-11-04T20:00:07+00:00, gnews_supply, en) Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com || Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com
+[a403951dc913] (2026-11-04T20:00:00+00:00, gnews_brent, en) UAE Mulls 3rd Crude Oil Pipeline to Avoid Hormuz - Rigzone || UAE Mulls 3rd Crude Oil Pipeline to Avoid Hormuz Rigzone
+[7877a0d6fd20] (2026-11-04T19:56:47+00:00, gnews_brent, en) Oil prices drop below $100 as midterms fuel hope for an end to the Iran war - NBC News || Oil prices drop below $100 as midterms fuel hope for an end to the Iran war NBC News
+[074277657354] (2026-11-04T19:48:59+00:00, gnews_supply, en) IEA, IEF, and OPEC Call Emergency Summit on Maritime Energy Transportation - Vindobona.org || IEA, IEF, and OPEC Call Emergency Summit on Maritime Energy Transportation Vindobona.org
+[bb358b96ea82] (2026-11-04T19:35:57+00:00, gnews_brent, en) US airline stocks climb as crude oil prices drop over $3 - Investing.com || US airline stocks climb as crude oil prices drop over $3 Investing.com
+[7dd786a82db9] (2026-11-04T19:21:05+00:00, gnews_brent, en) Oil’s war premium is leaking out fast — and the midterms just sped it up - Yahoo Finance || Oil’s war premium is leaking out fast — and the midterms just sped it up Yahoo Finance
+[793d625edbb3] (2026-11-04T18:58:30+00:00, gnews_brent, en) While Wall Street Is Obsessing Over Crude Oil Prices, I’m Staying Far Away. These 2 ETFs Show Why. - Barchart.com
+[3f9c0e18e315] (2026-11-04T18:56:15+00:00, gnews_brent, en) EIA: US crude oil inventories down 900,000 bbl - Oil & Gas Journal || EIA: US crude oil inventories down 900,000 bbl Oil & Gas Journal
+[3be4ca8bd890] (2026-11-04T18:54:44+00:00, ft_commodities, en) Trump diesel deal with Russia falters as US fuel supplies hit 20-year low || Two tankers change course in setback to White House gambit to lower fuel prices and shore up political support
+[873d66791bd4] (2026-11-04T18:30:00+00:00, gnews_brent, en) Oil Crashes 9% as Trump and Vance Blame Iran War for Midterm Rout - Crude Oil Prices Today | OilPrice.com || Oil Crashes 9% as Trump and Vance Blame Iran War for Midterm Rout Crude Oil Prices Today | OilPrice.com
+[e9a9a1ff66f8] (2026-11-04T18:21:14+00:00, gnews_supply, en) JPMorgan sees global oil market return to surplus - Oil & Gas Journal || JPMorgan sees global oil market return to surplus Oil & Gas Journal
+[0d56741a1b29] (2026-11-04T17:54:10+00:00, gnews_zh, zh) 美国商业原油库存连降五周，柴油库存跌破1亿桶，创2003年以来新低 - 富途牛牛 || 美国商业原油库存连降五周，柴油库存跌破1亿桶，创2003年以来新低 富途牛牛
+[1f12e87b7131] (2026-11-04T16:43:16+00:00, gnews_brent, en) Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war - CNBC
+[60ab2ad507a2] (2026-11-04T16:40:15+00:00, gnews_brent, en) Crude Oil Prices Slump as President Trump Downplays Escalation of US-Iran War - Barchart.com || Crude Oil Prices Slump as President Trump Downplays Escalation of US-Iran War Barchart.com
+[2824b1da5e31] (2026-11-04T16:38:05+00:00, gnews_brent, en) U.S. crude oil inventories decrease by 0.9 million barrels - Oil & Gas 360 || U.S. crude oil inventories decrease by 0.9 million barrels Oil & Gas 360
+[9a639d900d9c] (2026-11-04T16:28:28+00:00, gnews_brent, en) Cenovus expects widening Canadian crude discount to be temporary; won't change output plans - Reuters
+[86b414c4846d] (2026-11-04T16:27:00+00:00, gnews_brent, en) Brent crude oil falls under $100 a barrel after Trump's midterm defeats - Middle East Eye || Brent crude oil falls under $100 a barrel after Trump's midterm defeats Middle East Eye
+[7260cb257b8c] (2026-11-04T16:22:36+00:00, gnews_supply, en) COMMENTARY: In 2021, the IEA Told Canada to Stop Oil & Gas Development. Now it Says Start. Cenovus CEO Says it May Be Too Late - Stewart Muir - EnergyNow
+[c65f237d3cf7] (2026-11-04T16:11:00+00:00, gnews_brent, en) U.S. Crude Oil Stockpiles Post Fifth Straight Weekly Drop - WSJ || U.S. Crude Oil Stockpiles Post Fifth Straight Weekly Drop WSJ
+[7cd4943dbc5d] (2026-11-04T16:10:39+00:00, gnews_supply, en) U.S. Energy Department loans heating oil reserve barrels to curb Northeast fuel prices - Traders Union
+[352c78994d79] (2026-11-04T16:04:46+00:00, gnews_supply, en) Iraq’s Push for Bigger OPEC Quota Driven by Revenue Pressures, New Oil Investment - EnergyNow.com
+[97568f93530f] (2026-11-04T15:58:09+00:00, gnews_supply, en) US to loan about a third of heating oil reserve in bid to tame prices - Reuters || US to loan about a third of heating oil reserve in bid to tame prices Reuters
+[e9d18ad5616b] (2026-11-04T15:52:51+00:00, gnews_brent, en) Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists - EnergyNow.com
+[0f553a95be2b] (2026-11-04T15:47:52+00:00, gnews_supply, en) IEA: Global LNG Supply to Fall 3% YoY in 2026 on Plummeted Middle East Supplies - Egypt Oil & Gas
+[a482b6786261] (2026-11-04T15:44:22+00:00, gnews_brent, en) Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com
+
+请按系统规则输出 JSON。

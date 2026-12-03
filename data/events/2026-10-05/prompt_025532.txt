@@ -1,0 +1,27 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-05 02:55（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 5 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-02，收盘序列（最近 6 根）：2026-09-25 104.32 → 2026-09-28 105.28 → 2026-09-29 102.59 → 2026-09-30 103.53 → 2026-10-01 102.31 → 2026-10-02 102.25；1 日 -0.06%，区间 -1.98%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[453e295cc12b] (2026-10-04T18:20:06+00:00, gnews_brent, en) Crude Oil Price in Focus as Saudi Arabia-Houthi, US-Iran, Ukraine-Russia Tensions Escalate - benzinga.com
+[011596c1313a] (2026-10-04T17:48:11+00:00, gnews_brent, en) Oil Prices Lower On G-7 Fuel Release Plan - WSJ || Oil Prices Lower On G-7 Fuel Release Plan WSJ
+[1c29e149ede5] (2026-10-04T17:47:39+00:00, gnews_brent, en) Major oil exporters agree to keep production steady in November - Bozeman Daily Chronicle || Major oil exporters agree to keep production steady in November Bozeman Daily Chronicle
+[548a95165f60] (2026-10-04T17:31:27+00:00, gnews_brent, en) Big boost for global economy as OPEC+ cartel agrees to keep oil production steady amid attacks in Gulf - India.com
+[bf4e985bd249] (2026-10-04T17:25:50+00:00, gnews_brent, en) Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm - FXEmpire || Oil News: Diesel Release Pressures WTI as OPEC+ Shortfall Keeps Brent Firm FXEmpire
+
+请按系统规则输出 JSON。

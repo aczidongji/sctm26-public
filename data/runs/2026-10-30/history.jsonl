@@ -1,0 +1,3 @@
+{"run_at": "2026-11-02T03:24:01Z", "beijing_day": "2026-11-02", "anchor_lag_td": "0", "pred_price": 116.27930462285427, "label": -1, "position": -0.1, "model_position": 0.11521007239230197, "profile": "aggr", "flag": "OK"}
+{"run_at": "2026-11-02T03:25:50Z", "beijing_day": "2026-11-02", "anchor_lag_td": "0", "pred_price": 112.15000134277345, "label": -1, "position": -0.1, "model_position": 0.11521007239230197, "profile": "aggr", "flag": "REVIEW"}
+{"run_at": "2026-11-02T03:51:24Z", "beijing_day": "2026-11-02", "anchor_lag_td": "0", "pred_price": 112.12200146484376, "label": -1, "position": -0.1, "model_position": 0.11521007239230197, "profile": "aggr", "flag": "REVIEW"}

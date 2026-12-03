@@ -1,0 +1,89 @@
+{
+ "fetched_at_utc": "2026-10-28T03:58:01.147543+00:00",
+ "window_hours": 36,
+ "raw_count": 25,
+ "kept_count": 3,
+ "new_count": 0,
+ "feeds": {
+  "ft_commodities": {
+   "status": "ok",
+   "items": 25
+  },
+  "wsj_markets": {
+   "status": "fail",
+   "error": "The read operation timed out"
+  },
+  "oilprice_main": {
+   "status": "fail",
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  },
+  "investing_commodities": {
+   "status": "fail",
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  },
+  "gnews_brent": {
+   "status": "fail",
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  },
+  "gnews_supply": {
+   "status": "fail",
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  },
+  "gnews_zh": {
+   "status": "fail",
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  }
+ },
+ "items": [
+  {
+   "id": "2a71e30cae17",
+   "title": "Washington discusses Russian deals for US oil majors in Ukraine peace talks",
+   "link": "https://www.ft.com/content/d703aaae-f607-4b30-9830-ac2a25472d44?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-27T19:06:02+00:00",
+   "age_hours": 8.8,
+   "snippet": "White House proposes renewed postwar business ties in an effort to bring President Vladimir Putin to the negotiating table",
+   "matched": [
+    "oil",
+    "russia",
+    "ukraine",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "383ac0130b68",
+   "title": "Iran threatens South Korean shipping group over Hormuz transits",
+   "link": "https://www.ft.com/content/171ffdaa-e3e7-41b9-a4c6-09c9ace3f719?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-27T15:01:24+00:00",
+   "age_hours": 12.9,
+   "snippet": "Sinokor accused of repeated ‘crossing violations’ by regime that has only enforced its rules through military action",
+   "matched": [
+    "iran",
+    "shipping"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "79073f1bce3f",
+   "title": "Three Russian diesel tankers steam for US — including two under sanctions",
+   "link": "https://www.ft.com/content/d847744f-cfa5-4dc5-bdd2-faeee0b584f7?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-27T12:05:32+00:00",
+   "age_hours": 15.9,
+   "snippet": "Trump deal with Putin to ease fuel prices exposes companies to legal threats from Congress",
+   "matched": [
+    "diesel",
+    "russia",
+    "sanction",
+    "tanker",
+    "trump"
+   ],
+   "is_new": false
+  }
+ ]
+}

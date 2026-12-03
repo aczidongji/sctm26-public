@@ -1,0 +1,119 @@
+{
+ "date": "2026-10-23",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 7,
+ "event_score": 0.965,
+ "run_at_utc": "2026-10-23T03:48:23.166532+00:00",
+ "prompt_sha16": "3bc904e259d301d6",
+ "raw_sha16": "680db1a1edc7d353",
+ "events": [
+  {
+   "event": "胡塞武装袭击沙特，沙特原油供应降至三十余年低点，油价升至五个月高位",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.8,
+   "confidence": 0.85,
+   "horizon_hours": 24,
+   "source_ids": [
+    "40cd65c03a32",
+    "c01f9ddbea5c",
+    "64fa5d29626d",
+    "73c3782b31eb",
+    "adbe623aa966",
+    "27b8301f84dc",
+    "5884e05fffc6",
+    "338bfb317fa2",
+    "c07403929a96"
+   ],
+   "evidence_quote": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks"
+  },
+  {
+   "event": "伊朗警告入侵中东邻国，霍尔木兹海峡航运风险上升",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "b8a8b0b28542",
+    "859137808553",
+    "e73620c45cee",
+    "8f336529d7b3",
+    "29ab23882278"
+   ],
+   "evidence_quote": "Iran's Invasion Warning to Mid-East Neighbors"
+  },
+  {
+   "event": "美国动用冷战时期《国防生产法》支持石油生产与炼油，并拟出借战略储备平抑油价",
+   "category": "政策",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "81891bec85aa",
+    "242354936127",
+    "a0188eaf45f7",
+    "ec973fa865ac",
+    "c08afb2360ab"
+   ],
+   "evidence_quote": "Trump invokes Cold War era Defense Production Act for oil production, refining"
+  },
+  {
+   "event": "美国原油库存周环比下降300万桶，战略储备降至1983年以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "b0dcae7f1e93",
+    "6f9b4a3a5b15",
+    "ccd4bf8e45a8"
+   ],
+   "evidence_quote": "USA Crude Oil Stocks Drop 3MM Barrels WoW"
+  },
+  {
+   "event": "阿联酋退出OPEC后原油产量升至创纪录约530万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.65,
+   "horizon_hours": 72,
+   "source_ids": [
+    "9707710cab93",
+    "b223eade181e"
+   ],
+   "evidence_quote": "UAE Oil Output Hits Record 5.3mbpd In September"
+  },
+  {
+   "event": "油轮运费飙升挤压美国对亚洲原油出口",
+   "category": "其他",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.55,
+   "horizon_hours": 48,
+   "source_ids": [
+    "dffba5b22982",
+    "d46d727bd350"
+   ],
+   "evidence_quote": "$80 Million Tanker Bills Are Crushing US Oil Exports to Asia"
+  },
+  {
+   "event": "IEA预计供应过剩与和平协议预期，与地缘推动的涨势背离",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "55f6221afa9a",
+    "6ff0496078a5"
+   ],
+   "evidence_quote": "Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts"
+  }
+ ],
+ "dropped": []
+}

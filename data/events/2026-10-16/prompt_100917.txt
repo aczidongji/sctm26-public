@@ -1,0 +1,82 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-16 10:09（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 60 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-15，收盘序列（最近 6 根）：2026-10-08 104.28 → 2026-10-09 104.72 → 2026-10-12 106.65 → 2026-10-13 105.69 → 2026-10-14 106.06 → 2026-10-15 105.92；1 日 -0.13%，区间 +1.57%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[82ca4d1943d2] (2026-10-16T01:42:44+00:00, gnews_brent, en) Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Gains 3% As Rally Continues - FXEmpire
+[9233febc7366] (2026-10-16T01:20:54+00:00, gnews_brent, en) Oil News: WTI Rallies on U.S. Draw as Brent Stalls on Shadow Fleet Talk - FXEmpire || Oil News: WTI Rallies on U.S. Draw as Brent Stalls on Shadow Fleet Talk FXEmpire
+[d43724c613bc] (2026-10-16T00:08:32+00:00, gnews_supply, en) IEA accelerates oil stock release, plans over 20 mil barrels of diesel - S&P Global || IEA accelerates oil stock release, plans over 20 mil barrels of diesel S&P Global
+[19aa2c027199] (2026-10-15T23:57:44+00:00, gnews_brent, en) U.S. crude oil jumps on big inventory draw, potential shadow fleet sanctions relief - TradingView
+[3025286a4d30] (2026-10-15T23:16:19+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[f72f2c7b5c6f] (2026-10-15T23:09:11+00:00, gnews_supply, en) OIL IN 2026 – Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside - EnergyNow.com
+[3a90e7af3e4f] (2026-10-15T23:02:42+00:00, gnews_brent, en) Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com || Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 EnergyNow.com
+[5100c97420d8] (2026-10-15T22:45:00+00:00, gnews_brent, en) Nevada gas prices fall as crude oil prices remain high - KOLO | 8 News Now || Nevada gas prices fall as crude oil prices remain high KOLO | 8 News Now
+[9f4353ce265d] (2026-10-15T22:43:31+00:00, gnews_brent, en) US Crude Stocks Fall on Hurricane Production Shut-Ins; Distillate Inventories Fall, EIA Says - EnergyNow.com
+[009ec51dc7ee] (2026-10-15T22:03:58+00:00, gnews_supply, en) Oil Set for Weekly Gain With Focus on Middle East, IEA Release - Yahoo Finance || Oil Set for Weekly Gain With Focus on Middle East, IEA Release Yahoo Finance
+[dafbb82f8eef] (2026-10-15T21:30:29+00:00, gnews_supply, en) OPEC: Africa Needs $125 Billion in Refining Investment Through 2050 - IndexBox || OPEC: Africa Needs $125 Billion in Refining Investment Through 2050 IndexBox
+[2d0c660bc3dc] (2026-10-15T21:23:00+00:00, gnews_brent, en) Energy Substantiation Brings Physically Backed Crude Oil to Institutional Markets with WTIC Listing on LMAX Digital - Yahoo Finance
+[d5191e0179b4] (2026-10-15T21:20:18+00:00, gnews_supply, en) IEA to release more than 20 million barrels of diesel - upi || IEA to release more than 20 million barrels of diesel upi
+[eb5ec0f50411] (2026-10-15T21:12:54+00:00, gnews_brent, en) WTI Price Forecast: Crude Oil Targets $100 as Bullish Momentum Builds - FXEmpire || WTI Price Forecast: Crude Oil Targets $100 as Bullish Momentum Builds FXEmpire
+[78d29b60742c] (2026-10-15T21:12:24+00:00, gnews_supply, en) IEA to speed up oil stocks release including over 20 million barrels of diesel - Reuters || IEA to speed up oil stocks release including over 20 million barrels of diesel Reuters
+[6f4d4c8b9a31] (2026-10-15T21:10:51+00:00, ft_commodities, en) Trump weighs easing restrictions on Russian and Iranian ‘shadow fleet’ || A White House desperate to lower fuel costs ahead of US midterm elections could allow such vessels back into global trade
+[37d21d2b4ee9] (2026-10-15T20:40:35+00:00, gnews_brent, en) Nevada gas prices fall slightly as crude oil remains high - KSNV || Nevada gas prices fall slightly as crude oil remains high KSNV
+[bddb95b72a45] (2026-10-15T20:39:51+00:00, gnews_supply, en) IEA Members to Accelerate Release of Diesel Inventories - Energy Intelligence || IEA Members to Accelerate Release of Diesel Inventories Energy Intelligence
+[9a7ada3288b4] (2026-10-15T20:26:48+00:00, gnews_brent, en) Oil Prices Diverge as Supply Risks Mount - Rigzone || Oil Prices Diverge as Supply Risks Mount Rigzone
+[db819310b3ed] (2026-10-15T19:44:57+00:00, gnews_supply, en) IEA moves to ease diesel supply pressure - Oil & Gas 360 || IEA moves to ease diesel supply pressure Oil & Gas 360
+[c840086664a8] (2026-10-15T19:39:31+00:00, gnews_brent, en) Oil futures: Brent steadies as US weighs easing tanker sanctions - Quantum Commodity Intelligence || Oil futures: Brent steadies as US weighs easing tanker sanctions Quantum Commodity Intelligence
+[e73620c45cee] (2026-10-15T19:37:00+00:00, gnews_brent, en) Oil Prices End Mixed as Traders Weigh Demand Outlook, Hormuz Shipping Risks - WSJ || Oil Prices End Mixed as Traders Weigh Demand Outlook, Hormuz Shipping Risks WSJ
+[206b9cb66439] (2026-10-15T19:31:00+00:00, gnews_brent, en) AAA Texas: Gas prices fluctuate as crude oil remains near $100 per barrel - News Channel 6 | Wichita Falls, TX || AAA Texas: Gas prices fluctuate as crude oil remains near $100 per barrel News Channel 6 | Wichita Falls, TX
+[e0e53fbe42a1] (2026-10-15T19:00:00-05:00, oilprice_main, en) Standard Chartered: Trump's Russian Diesel Won't Add New Supply || Oil prices were mixed in Thursday's trading session, with prospects of the United States easing restrictions on Russia's crude helping ease the international benchmark while attacks on vessels in the Middle East provided support. Brent crud
+[988f082eed33] (2026-10-15T18:57:04+00:00, gnews_supply, en) IEA to Release Over 20 Million Barrels of Diesel 'As Soon As Possible' Amid Tight Supply - Yahoo Finance
+[ce936f8b1ffa] (2026-10-15T18:29:02+00:00, gnews_brent, en) EIA: US crude oil inventories down 8.6 million bbl - Oil & Gas Journal || EIA: US crude oil inventories down 8.6 million bbl Oil & Gas Journal
+[4adee967b0be] (2026-10-15T18:28:12+00:00, gnews_supply, en) IEA oil supply pledge to exceed target as it boosts release of remaining stocks - The National
+[bc29768c7c64] (2026-10-15T18:24:11+00:00, gnews_brent, en) Brent slips as U.S. considers easing oil tanker sanctions - Oil & Gas 360 || Brent slips as U.S. considers easing oil tanker sanctions Oil & Gas 360
+[6ed37857f526] (2026-10-15T18:23:44+00:00, gnews_brent, en) China bought half of Brazil’s oil exports as Iran war drove sales to record - South China Morning Post || China bought half of Brazil’s oil exports as Iran war drove sales to record South China Morning Post
+[b835a9cd7c7e] (2026-10-15T18:00:00-05:00, oilprice_main, en) The Diesel Crunch Will Persist Well into 2027 || The recent rise in crude oil flows out of the Strait of Hormuz isn’t solving the world’s most pressing fuel problem—the diesel crunch and record diesel prices that start to feed into the wider economy. While Middle East crude oil flows are 
+[380e2027c7f1] (2026-10-15T17:55:41+00:00, gnews_supply, en) IEA to accelerate oil reserve release, including more than 20 million barrels of diesel - Mezha.net
+[5b9090b35a70] (2026-10-15T17:51:47+00:00, gnews_brent, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[6971dfbf1a32] (2026-10-15T17:45:00+00:00, gnews_supply, en) IEA confirms release of 330 million barrels of oil reserves amid Iran war disruptions - Middle East Eye
+[9b5237422538] (2026-10-15T17:28:24+00:00, gnews_brent, en) U.S. crude oil inventories decrease by 8.6 million barrels - Oil & Gas 360 || U.S. crude oil inventories decrease by 8.6 million barrels Oil & Gas 360
+[1e17758f523b] (2026-10-15T17:22:31+00:00, gnews_brent, en) Crude Oil Moves Higher; Charles Schwab Shares Fall After Q3 Results - Benzinga || Crude Oil Moves Higher; Charles Schwab Shares Fall After Q3 Results Benzinga
+[33a18cbd5d59] (2026-10-15T17:00:00-05:00, oilprice_main, en) Exxon’s Oil Boom Could Keep Guyana’s Gas at Home || Guyana has turned into something of an oil celebrity with billions of barrels discovered by Exxon off the coast of the tiny South American country. With the oil riches came gas, too, and there were plans to add LNG to Guyana’s export goods.
+[01fd7057f665] (2026-10-15T16:55:43+00:00, gnews_brent, en) Chinese oil firms in Niger race to return $5.2 billion in outstanding crude oil export revenues as authorities issue 45-day deadline - Business Insider Africa
+[b5d6ba2d6bcd] (2026-10-15T16:53:00+00:00, gnews_brent, en) U.S. Crude Oil Stockpiles Post Large Weekly Drop - WSJ || U.S. Crude Oil Stockpiles Post Large Weekly Drop WSJ
+[fc8cc89e4527] (2026-10-15T16:50:49+00:00, gnews_supply, en) OPEC Puts Africa’s Refining Investment Need At $125 Billion Through 2050 - Eurasia Review || OPEC Puts Africa’s Refining Investment Need At $125 Billion Through 2050 Eurasia Review
+[e0ab5d99a7d8] (2026-10-15T16:39:53+00:00, gnews_brent, en) Brent steady as US weighs easing sanctions on global 'shadow fleet' - Yahoo Finance || Brent steady as US weighs easing sanctions on global 'shadow fleet' Yahoo Finance
+[f55c0e5da2d8] (2026-10-15T16:37:28+00:00, gnews_supply, en) International Energy Agency to release more than 20 million barrels of diesel as soon as possible - CNBC
+[08402cb3cf6d] (2026-10-15T16:36:24+00:00, gnews_supply, en) IEA members agree to accelerate release of 100 million barrels of emergency oil - Türkiye Today
+[0abd6abcd313] (2026-10-15T16:33:33+00:00, gnews_brent, en) Tightness in Global Supplies Pushes Crude Oil Prices Sharply Higher - Yahoo Finance || Tightness in Global Supplies Pushes Crude Oil Prices Sharply Higher Yahoo Finance
+[d590f2e38cdd] (2026-10-15T16:26:06+00:00, gnews_brent, en) Gas Prices Not Budging Much as Crude Oil Remains High - AAA Newsroom || Gas Prices Not Budging Much as Crude Oil Remains High AAA Newsroom
+[dc0fdd522ff5] (2026-10-15T16:26:00+00:00, gnews_supply, en) IEA speeds up oil stock release to curb global fuel prices following US pressure - Washington Examiner
+[7596a988fb16] (2026-10-15T16:20:00+00:00, gnews_brent, en) EIA Cushing Crude Oil Stocks Change (Oct/09) 1.862M (Prev. 0.444M) - Newsquawk || EIA Cushing Crude Oil Stocks Change (Oct/09) 1.862M (Prev. 0.444M) Newsquawk
+[86db10dde27e] (2026-10-15T16:07:41+00:00, gnews_brent, en) US Total Crude Oil Stocks Decline in Week Ended Oct. 9 - Yahoo! Finance Canada || US Total Crude Oil Stocks Decline in Week Ended Oct. 9 Yahoo! Finance Canada
+[ca4892bb65e5] (2026-10-15T16:01:29+00:00, gnews_brent, en) Barclays Keeps $100 Brent Oil Forecast for 2026 But Risks Skew Higher - EnergyNow.com || Barclays Keeps $100 Brent Oil Forecast for 2026 But Risks Skew Higher EnergyNow.com
+[a50a1950a823] (2026-10-15T16:01:21+00:00, gnews_brent, en) Current price of oil as of Oct. 15, 2026 - Fortune || Current price of oil as of Oct. 15, 2026 Fortune
+[129e95120422] (2026-10-15T16:00:00-05:00, oilprice_main, en) U.S. Nuclear Fuel Independence Edges Closer as Urenco Expansion Hits 75% || The only commercial-scale uranium enrichment plant in the United States is now three-quarters of the way through its latest expansion, a milestone for the country's push to build out a domestic nuclear fuel supply chain. Urenco USA said Oct
+[cd74def1c11b] (2026-10-15T15:48:44+00:00, gnews_supply, en) IEA members to speed up release of 100 million barrels of oil reserves - Yahoo || IEA members to speed up release of 100 million barrels of oil reserves Yahoo
+[4021229362a9] (2026-10-15T15:43:26+00:00, ft_commodities, en) Mercuria adds first copper to US Project Vault stockpile || Trading house confirms 12,000-tonne delivery to Washington’s new $12bn reserve of strategic metals and minerals
+[1c88dd466e37] (2026-10-15T15:41:03+00:00, gnews_supply, en) Midcoast Maine IEA Crowned Champion In Opening Show - The Lincoln County News || Midcoast Maine IEA Crowned Champion In Opening Show The Lincoln County News
+[a18cb99edca7] (2026-10-15T15:38:21+00:00, gnews_supply, en) How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions - EnergyNow.com || How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyNow.com
+[28a41f854151] (2026-10-15T15:00:00-05:00, oilprice_main, en) 6 Countries Pledge Faster Cargo Transfers on Eurasia-Europe Land Bridge || Six states participating in an initiative to improve a Eurasia-to-Europe trade corridor have agreed on measures to reduce transit times at intermodal nodes along the route. Meeting in Tashkent on October 11, railway officials from Azerbaija
+[4d53dc85b3b4] (2026-10-15T14:52:49+00:00, gnews_brent, en) Brent oil slips as US weighs easing sanctions on global 'shadow fleet' - Central Oregon Daily || Brent oil slips as US weighs easing sanctions on global 'shadow fleet' Central Oregon Daily
+[40b97ab84ae6] (2026-10-15T14:43:00+00:00, investing_commodities, en) The Energy Report: How to Tank Brent Crude
+[d7229279f9ab] (2026-10-15T14:30:00-05:00, oilprice_main, en) Ukraine Strikes Major Russian Oil Refinery || It took Ukraine just hours to turn President Volodymyr Zelenskyy’s “we’re done” into a refinery fire. Ukrainian drones struck Russia’s Ryazan refinery on Thursday, ending Kyiv’s brief pause in attacks on Russian energy infrastructure after 
+[f0e6f4b41d76] (2026-10-15T14:16:38+00:00, gnews_supply, en) Market Chatter: IEA Members Agree to Accelerate Release of Remaining 100 Million Barrels of Oil - Yahoo Finance
+[efaee72fe98e] (2026-10-15T14:02:58+00:00, gnews_supply, en) IEA members to accelerate release of 100M barrels as oil markets remain tight - Anadolu Ajansı || IEA members to accelerate release of 100M barrels as oil markets remain tight Anadolu Ajansı
+
+请按系统规则输出 JSON。

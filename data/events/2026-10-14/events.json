@@ -1,0 +1,217 @@
+{
+ "date": "2026-10-14",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 16,
+ "event_score": 0.94,
+ "run_at_utc": "2026-10-14T02:06:02.620698+00:00",
+ "prompt_sha16": "ff6a4d6fc68e32a6",
+ "raw_sha16": "8f5998e8f47e06f3",
+ "events": [
+  {
+   "event": "沙特阿美总部遭疑似胡塞武装袭击",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.7,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "01f69627c6c4",
+    "b51536ea89aa"
+   ],
+   "evidence_quote": "Saudi Aramco HQ attacked in suspected Houthi strike"
+  },
+  {
+   "event": "美国对伊封锁致伊朗10月原油出口归零",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "63a3f9de9230"
+   ],
+   "evidence_quote": "US blockade keeps Iranian crude exports at zero in October"
+  },
+  {
+   "event": "美国自伊朗战争以来首次释放4520万桶战略储备油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "沙特9月原油产量大增三分之一，OPEC+产量回升",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "69d7f291a36f",
+    "6eeb4fd0e6f8",
+    "8edac6ed0941",
+    "5b966e58ed7d",
+    "436fcc7a0f19"
+   ],
+   "evidence_quote": "Saudi Oil Output Jumps One-Third in September"
+  },
+  {
+   "event": "阿联酋退出OPEC后原油产量逼近纪录",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "815277dbc132"
+   ],
+   "evidence_quote": "UAE Crude Output Nears Record Following OPEC Exit"
+  },
+  {
+   "event": "OPEC下调2026年石油需求预测、上调2027年展望",
+   "category": "需求",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "4ad92b408373",
+    "e602fbfcc8a6",
+    "382c335d114d",
+    "19ed9dbab4b1",
+    "6698426fc29c"
+   ],
+   "evidence_quote": "OPEC cuts oil demand projections for remainder of 2026"
+  },
+  {
+   "event": "中东危机推升油轮运价至历史高位，重质原油在美洲积压",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "71152d4940a4"
+   ],
+   "evidence_quote": "Record Tanker Rates Leave Heavy Crude Stranded in the Americas"
+  },
+  {
+   "event": "美国柴油期货跳涨，暗示成品油价格上行",
+   "category": "需求",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "998aeda48f62",
+    "0860da75d217"
+   ],
+   "evidence_quote": "U.S. diesel futures jump while crude oil closes mixed"
+  },
+  {
+   "event": "内塔尼亚胡与特朗普通话中提出重启对伊朗打击",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "e7458c80368f"
+   ],
+   "evidence_quote": "Netanyahu raised renewed strikes on Iran in a call with Trump last week"
+  },
+  {
+   "event": "沙特阿美总裁称全球原油库存逼近危险低位",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "44860e7697b2"
+   ],
+   "evidence_quote": "全球原油库存逼近“危险低位”"
+  },
+  {
+   "event": "美国战略储备原油维持2.83亿桶，为1982年10月以来最低",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "18508f966a24",
+    "0c26cceda782"
+   ],
+   "evidence_quote": "Stocks of crude oil in the US SPR were unchanged at 283mln bbls last week, lowest level since October 1982"
+  },
+  {
+   "event": "IEA、IMF、世界银行负责人下周会晤讨论能源危机",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "d17f162c421f"
+   ],
+   "evidence_quote": "Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis"
+  },
+  {
+   "event": "中东LNG供应中断持续，霍尔木兹海峡运输未恢复",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "29852f705196"
+   ],
+   "evidence_quote": "Stranded Middle East LNG Supply Upends Gas Markets"
+  },
+  {
+   "event": "圭亚那原油出口将于12月首次突破100万桶/日",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 168,
+   "source_ids": [
+    "31e653399885"
+   ],
+   "evidence_quote": "Guyana Oil Exports Set to Surpass 1 Million Barrels per Day for First Time"
+  },
+  {
+   "event": "SK Earthon在越南15-1/05区块开始原油生产",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.2,
+   "confidence": 0.5,
+   "horizon_hours": 168,
+   "source_ids": [
+    "ebb7cb860def"
+   ],
+   "evidence_quote": "SK Earthon Begins Crude Oil Production at Vietnam Block 15-1/05"
+  },
+  {
+   "event": "美国CPI报告将于周三公布，经济学家预计通胀继续放缓",
+   "category": "宏观",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "1f3315bc1d31"
+   ],
+   "evidence_quote": "The U.S. Consumer Price Index (CPI) report is due to be released on Wednesday"
+  }
+ ],
+ "dropped": []
+}

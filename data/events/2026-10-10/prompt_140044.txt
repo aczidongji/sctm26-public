@@ -1,0 +1,78 @@
+你是原油市场的**事件标注员**，为量化策略标注突发新闻。规则（违反即作废）：
+1. 只依据我给你的新闻条目，**禁止使用你自己的记忆或推测填补事实**；不确定就 direction=0 且 confidence≤0.3。
+2. **不预测价格数值、不给目标价、不建议仓位**。你只标注事件的定性影响。
+3. 同一事件被多家媒体转载 → **合并成一条**，source_ids 里列出所有条目 id。
+4. direction 指对**次日布伦特结算价**的影响方向：+1 利多 / −1 利空 / 0 中性或不明。
+5. strength=该事件对价格的量级影响（0 无关痛痒 ~ 1 单日可移动数个百分点）；confidence=你对这条标注本身的把握（转述不清、标题党、单一小报 → 压低）。
+6. horizon_hours=影响预计持续的时长（突发地缘常 <24，OPEC 决定/库存趋势 >24）。
+7. 每个事件必须给 evidence_quote：从输入条目标题/摘要里**逐字摘一小段**（≤40 字），摘不出来就不要输出这个事件。
+8. 只输出一个 JSON 对象，不要解释、不要 Markdown 代码块。
+输出结构：
+{"events":[{"event":"一句话事实","category":"供给|库存|需求|地缘|政策|宏观|其他","direction":1,"strength":0.4,"confidence":0.6,"horizon_hours":24,"source_ids":["..."],"evidence_quote":"..."}]}
+
+===== USER =====
+
+决策时点：2026-10-10 14:00（北京时间）。以下是过去约 36 小时的原油相关公开新闻，共 56 条。
+
+市场现状（仅供你判断消息是否已被价格消化，不是要求你复述）：
+锚点日 2026-10-09，收盘序列（最近 6 根）：2026-10-02 102.25 → 2026-10-05 100.32 → 2026-10-06 100.58 → 2026-10-07 100.20 → 2026-10-08 104.28 → 2026-10-09 104.72；1 日 +0.42%，区间 +2.42%
+
+新闻条目（每行：[id] (时间, 来源, 语言) 标题 || 摘要）：
+[96c5e3645536] (2026-10-10T05:43:18+00:00, gnews_supply, en) From 960k to OPEC Target of 1.5m and Above: The Security Breakthrough Behind Nigeria’s Production Rebound - the authority news
+[5b9090b35a70] (2026-10-09T21:44:31+00:00, gnews_supply, en) Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance || Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance
+[198db5cdf9d4] (2026-10-09T20:08:53+00:00, gnews_supply, en) IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com || IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com
+[da05947045b2] (2026-10-09T19:59:53+00:00, gnews_supply, en) OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com || OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com
+[111a8965ee31] (2026-10-09T19:58:07+00:00, gnews_supply, en) Oil Touches Pre-War Levels on Rising Middle East Supply - EnergyNow.com || Oil Touches Pre-War Levels on Rising Middle East Supply EnergyNow.com
+[1685e5f3eba8] (2026-10-09T19:52:28+00:00, gnews_supply, en) Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com
+[e4542bd2d007] (2026-10-09T19:46:16+00:00, gnews_supply, en) Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 - EnergyNow.com || Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 EnergyNow.com
+[3a1257469fc6] (2026-10-09T19:42:30+00:00, gnews_supply, en) US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com
+[ccd4bf8e45a8] (2026-10-09T19:42:23+00:00, gnews_supply, en) U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com || U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+[3025286a4d30] (2026-10-09T19:42:04+00:00, gnews_supply, en) IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves - EnergyNow.com || IEA’s BIROL: Not Discussing a Second Release of Strategic Oil Reserves EnergyNow.com
+[ee564147d329] (2026-10-09T19:39:31+00:00, gnews_supply, en) Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years - EnergyNow.com || Iraq Aims to Boost Oil Output to 8-10 Million Bpd in Six Years EnergyNow.com
+[ddcfde2071c7] (2026-10-09T19:30:41+00:00, gnews_supply, en) RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com
+[7a6c65941b52] (2026-10-09T19:22:37+00:00, gnews_supply, en) UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow.com
+[23fc5ab7470c] (2026-10-09T19:22:18+00:00, gnews_supply, en) OPEC+ Likely to Stick With Plan for Quotas, Delegates Say - EnergyNow.com || OPEC+ Likely to Stick With Plan for Quotas, Delegates Say EnergyNow.com
+[cbe87003c88b] (2026-10-09T19:13:30+00:00, gnews_supply, en) CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow
+[e0857fb582f2] (2026-10-09T18:28:00+00:00, investing_commodities, en) US Dollar Strength Is Becoming Gold’s Biggest Near-Term Constraint
+[049316cf2cf6] (2026-10-09T17:41:59+00:00, gnews_supply, en) The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell - EnergyNow.com || The UAE Dumping OPEC May Not Affect Crude as Anticipated: Russell EnergyNow.com
+[1ca5991252f4] (2026-10-09T17:34:46+00:00, gnews_supply, en) OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell - EnergyNow.com || OPEC+ Oil Output Hike is Irrelevant for Now, Not for Later: Russell EnergyNow.com
+[c8be0909ea68] (2026-10-09T17:28:26+00:00, gnews_supply, en) Global diesel crunch in focus amid Trump’s export ban threat, strategic reserve release - ISI Markets
+[bd93cf87a206] (2026-10-09T17:25:09+00:00, gnews_supply, en) OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com || OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say EnergyNow.com
+[b3d993dbab4f] (2026-10-09T17:23:43+00:00, gnews_supply, en) Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks - EnergyNow.com || Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks EnergyNow.com
+[9c5c862d6e22] (2026-10-09T17:00:00-05:00, oilprice_main, en) Why Record Crude Output Can’t Solve America’s Diesel Crisis || The United States is producing more crude oil than ever. According to the Energy Information Administration, U.S. crude production is on track to average a record 13.8 million barrels per day in 2026, surpassing the previous record set last
+[f2021605f1a0] (2026-10-09T16:38:00+00:00, investing_commodities, en) The Energy Report: Diesel Tightness Deepens
+[76e7d6560faa] (2026-10-09T16:30:00-05:00, oilprice_main, en) Russia, Germany Add Diesel Supply as Fuel Market Scrambles for Barrels || Russia and Germany are putting more diesel into a global market that has spent months looking for barrels almost anywhere it can find them. President Donald Trump said Friday that Russian President Vladimir Putin had agreed to immediately s
+[94e0f7ae068a] (2026-10-09T16:22:00+00:00, gnews_supply, en) Europe’s ‘New’ Emergency Oil Is Just Barrels It Promised Back In March - The Daily Caller || Europe’s ‘New’ Emergency Oil Is Just Barrels It Promised Back In March The Daily Caller
+[c49af46d4483] (2026-10-09T15:32:17+00:00, gnews_supply, en) Germany to release up to 15 million barrels of oil under G7 plan - Reuters || Germany to release up to 15 million barrels of oil under G7 plan Reuters
+[3a9f3338e1fa] (2026-10-09T15:30:00-05:00, oilprice_main, en) Hurricane Isaias Shuts In 71% of U.S. Gulf Oil Production || Hurricane Isaias has now knocked nearly 1.46 million barrels per day of U.S. Gulf oil production offline, extending a rapid shutdown that began with just 185,120 bpd three days ago. The Marine Minerals Administration said Friday that operat
+[88f9e7312c0a] (2026-10-09T15:00:00-05:00, oilprice_main, en) 5 Stocks Cashing In as $100 Oil Pushes Drivers Toward Electric || Gasoline topped $4.40 a gallon in the U.S. in September, and Brent has sat above $100 a barrel since early September, up from around $60 before the Iran war started. Drivers have responded about how you'd expect. New hybrid sales in the U.S
+[003a792ae14a] (2026-10-09T14:57:00+00:00, investing_commodities, en) Gold Struggles as Inflation Risks and Iran Uncertainty Drain Momentum
+[094a5e99ba71] (2026-10-09T13:48:00+00:00, investing_commodities, en) Oil’s Futures Market May Be Underpricing the Middle East Supply Shock
+[3bcd42025d97] (2026-10-09T13:28:00+00:00, gnews_zh, zh) 高盛：原油风险溢价升至22美元 创历史月度第二高 - 新浪财经 || 高盛：原油风险溢价升至22美元 创历史月度第二高 新浪财经
+[47851585ec63] (2026-10-09T13:10:00+00:00, investing_commodities, en) Gold Breaks Out as US Dollar Rally Cracks and Treasury Futures Find Buyers
+[8c58a76de46a] (2026-10-09T12:53:14+00:00, gnews_supply, en) Venezuela’s Oil Exports Surpassed 1 Million Bpd for the First in 6 months, Shipping Data Shows - EnergyNow
+[0f7157ab832b] (2026-10-09T12:31:16-05:00, oilprice_main, en) U.S. Oil Drilling Continues to Inch Upward || The total number of active drilling rigs for oil and gas in the United States rose this week, according to new data that Baker Hughes published on Friday, with the total rig count in the US rising to 603, up 56 from this same time last year
+[14f6749d129b] (2026-10-09T12:17:00+00:00, gnews_supply, en) IEA Members Support Oil Stock Release Acceleration - Rigzone || IEA Members Support Oil Stock Release Acceleration Rigzone
+[c9d6581aa955] (2026-10-09T11:35:22-05:00, oilprice_main, en) Trump Puts Iran Strikes on Hold as Hurricane Threatens Oil Supply || Oil retreats from $110 as Trump rules out Iran strikes before the midterms, but tanker attacks and a Gulf hurricane threaten fresh volatility. Friday, October 09, 2026 Donald Trump seems to be firefighting the Middle Eastern blaze, vowing n
+[7f951cda553b] (2026-10-09T11:30:00+00:00, gnews_supply, en) OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting - EnergyNow.com || OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting EnergyNow.com
+[200688b526b9] (2026-10-09T11:29:00+00:00, investing_commodities, en) Gold and Silver Bounce After Trump Rules Out Pre-Election Strikes
+[557659f202c2] (2026-10-09T11:00:00-05:00, oilprice_main, en) Pashinyan’s Nuclear U-Turn Gives Moscow an Opening in Armenia || Unable to persuade Armenia to abandon its efforts to join the European Union, Russia is now signaling that it is adopting a harder line. Armenian Prime Minister Nikol Pashinyan evidently is taking the menacing tone of recent Russian stateme
+[101f9b31cfc8] (2026-10-09T10:14:34+00:00, gnews_supply, en) France confirms talks with IEA onreturn of Afghan nationals - Pajhwok Afghan News || France confirms talks with IEA onreturn of Afghan nationals Pajhwok Afghan News
+[b930746df9f7] (2026-10-09T10:00:00-05:00, oilprice_main, en) Can Lasers Beat Drone Swarms? The Pentagon Is About to Find Out || The enormous expansion of drone warfare is forcing militaries to reconsider how much ammunition they can afford to fire at relatively cheap targets. The Pentagon is betting that some of that ammunition can be replaced with electricity, sele
+[49282df4bff2] (2026-10-09T09:48:16+00:00, gnews_supply, en) OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence - EnergyNow.com || OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence EnergyNow.com
+[787efbfde550] (2026-10-09T09:30:00-05:00, oilprice_main, en) Canada’s New Oil Pipeline Challenged by Cold Lake First Nations || Cold Lake First Nations is challenging the Canadian federal government’s decision to designate Canada’s new oil pipeline project to the West Coast a project of national interest. Last week, the federal government designated the new oil pipe
+[87a1baebc58f] (2026-10-09T09:23:57+00:00, gnews_supply, en) Why a Newfoundland Company is Offering to Stockpile Canadian Oil - EnergyNow || Why a Newfoundland Company is Offering to Stockpile Canadian Oil EnergyNow
+[29176ac233b4] (2026-10-09T09:21:14+00:00, gnews_supply, en) IEA: Thermal energy storage key to industrial heat electrification that could cut EU gas demand by 35 bcm annually - Energy-Storage.News
+[55f6221afa9a] (2026-10-09T09:19:31+00:00, gnews_supply, en) Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com || Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+[51068621721e] (2026-10-09T09:14:05+00:00, gnews_supply, en) UN Security Council Reviews Afghanistan Situation and IEA Policies - TOLOnews || UN Security Council Reviews Afghanistan Situation and IEA Policies TOLOnews
+[2ff20bffea97] (2026-10-09T09:00:00-05:00, oilprice_main, en) Rubio Warns Ukraine Stalemate Could Turn Into Wider Conflict || US Secretary of State Marco Rubio warned that Russia's war against Ukraine is at a stalemate but could escalate into a broader regional conflict if the deadlock pushes either side toward increasingly dangerous actions. Speaking in Lisbon on
+[cd0c8a5c559f] (2026-10-09T08:36:09+00:00, gnews_supply, en) Global Oil Leaders Warn Reserves Are the Lowest They've Seen in 40 Years - News Radio 1200 WOAI || Global Oil Leaders Warn Reserves Are the Lowest They've Seen in 40 Years News Radio 1200 WOAI
+[b4ba3ae25bb9] (2026-10-09T08:36:00+00:00, gnews_supply, en) Hurricane and Reserve Oil Release Collide: Oil Prices Mixed Amid Clashing Supply Variables - BigGo Finance
+[cc034ec839e5] (2026-10-09T08:30:00-05:00, oilprice_main, en) Petronas to Raise Malaysia Dividend 19% to $7.8 Billion for 2027 || State-owned energy giant Petronas will boost the dividend it owes the Malaysian government by 19% in 2027 as oil prices soar and raise profits at the company. Malaysia’s Ministry of Finance estimated in its 2027 budget unveiled on Friday th
+[a83f7dd7a00a] (2026-10-09T07:30:00-05:00, oilprice_main, en) Crude Oil is Underpriced, Energy Aspects Says || Oil futures prices are disconnected from reality on the ground in the Middle East and should be trading closer to $150 a barrel for some physical crude prices, Amrita Sen, founder and director of market intelligence at Energy Aspects, told 
+[7af6ce15799b] (2026-10-09T07:29:00+00:00, gnews_supply, en) Even Hurricanes in North and Central America... Will Oil Prices Rise? [Weekend Money] - 아시아경제
+[dabc140c670a] (2026-10-09T06:30:00-05:00, oilprice_main, en) Asian Refiners Ditch U.S. Oil as Supertanker Rates Hit $82 Million || The record-high freight costs refiners have to pay to receive a cargo of crude oil from the U.S. Gulf Coast have effectively shut the arbitrage to Asia, with refiners in the top crude oil-importing region turning to more barrels from the Mi
+[ac3f431e5c73] (2026-10-09T06:03:14+00:00, gnews_supply, en) WTI declines to near $89.50 as Trump rules out attacks on Iran before midterm elections - FXStreet
+[46c74bb949e6] (2026-10-09T05:30:00-05:00, oilprice_main, en) Hormuz Crisis Leaves EU Gas Storage Short Heading Into Winter || Historically low levels of natural gas in storage sites for this time of year could leave the European Union with a gas shortfall in the winter and could force the bloc to cut demand by 7%, the U.S.-based Institute for Energy Economics and 
+
+请按系统规则输出 JSON。

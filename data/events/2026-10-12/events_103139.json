@@ -1,0 +1,218 @@
+{
+ "date": "2026-10-12",
+ "model_requested": "deepseek-chat",
+ "model_served": "deepseek-flash",
+ "n_news": 60,
+ "n_events": 15,
+ "event_score": 0.81,
+ "run_at_utc": "2026-10-12T02:31:46.714606+00:00",
+ "prompt_sha16": "f4e230d1bc67ae82",
+ "raw_sha16": "a8e4fe10d9958f8b",
+ "events": [
+  {
+   "event": "特朗普宣布俄乌达成'能源停火'，市场预期俄油供应担忧缓解，油价下跌",
+   "category": "地缘",
+   "direction": -1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "041e8e16ad7e",
+    "7150b4ff2998",
+    "1c582c98ae85",
+    "4d03e0473563"
+   ],
+   "evidence_quote": "Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine"
+  },
+  {
+   "event": "白宫官员称俄乌能源停火范围比最初暗示窄得多，仅涵盖炼油厂",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 24,
+   "source_ids": [
+    "969fbd033c85"
+   ],
+   "evidence_quote": "the proposal only covers attacks on oil refineries"
+  },
+  {
+   "event": "沙特机场遭导弹袭击、霍尔木兹海峡附近油轮遇袭，中东冲突持续推升油价",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.6,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "5bd36da16fc4",
+    "510c4fb7b941",
+    "060f497df72d",
+    "fb5b0a9e862c",
+    "75a15271f355",
+    "cf2824117346"
+   ],
+   "evidence_quote": "Oil Prices Rise as Saudi Airport and Tanker Near Strait of Hormuz Come Under Attack"
+  },
+  {
+   "event": "美国在阿曼湾击中一艘试图突破伊朗港口封锁的商船",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.7,
+   "horizon_hours": 24,
+   "source_ids": [
+    "d39a611ce851"
+   ],
+   "evidence_quote": "US hits commercial tanker in Gulf of Oman as tensions flare"
+  },
+  {
+   "event": "IEA敦促成员国加快释放柴油储备，因全球柴油市场趋紧",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "06eaa05ab25b",
+    "119ff9b26b5f",
+    "b2471c21c02f",
+    "bd6494fae328",
+    "f97018f07415",
+    "4461c71b42bd",
+    "ae374a9fac5f",
+    "e7b01c3b0134",
+    "98131afc9120",
+    "ee845163aa2d",
+    "13f38d9d1ae5",
+    "dc34620b55d0"
+   ],
+   "evidence_quote": "IEA urges faster diesel releases as 400m-barrel March pledge lags"
+  },
+  {
+   "event": "美国授权从战略石油储备释放最多400万桶原油，因飓风干扰",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.3,
+   "confidence": 0.7,
+   "horizon_hours": 48,
+   "source_ids": [
+    "a13d2a490d3f",
+    "c62f333ec38c",
+    "6e95bd23a400"
+   ],
+   "evidence_quote": "US Authorizes Release of 4 Million Barrels of Crude Oil From Strategic Reserve"
+  },
+  {
+   "event": "美国自伊朗战争以来首次出借4520万桶战略储备原油",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "3a1257469fc6"
+   ],
+   "evidence_quote": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War"
+  },
+  {
+   "event": "沙特和阿联酋增加石油出口，霍尔木兹海峡装运恢复",
+   "category": "供给",
+   "direction": -1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "fe10a53af0ae",
+    "4641a8beeb4f"
+   ],
+   "evidence_quote": "Saudi Arabia, UAE Increase Oil Exports as Hormuz Shipments Recover"
+  },
+  {
+   "event": "JPMorgan指出油轮紧张，交付原油价格回升至高位",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "785383564222",
+    "98066ebba73c"
+   ],
+   "evidence_quote": "Delivered crude prices surge back to highs as JPMorgan flags tanker crunch"
+  },
+  {
+   "event": "实物布伦特原油创纪录高价，显示现货市场极度紧张",
+   "category": "供给",
+   "direction": 1,
+   "strength": 0.5,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "133c2e506680"
+   ],
+   "evidence_quote": "Record price for physical Brent shows how badly the world wants oil now"
+  },
+  {
+   "event": "中国原油进口现复苏迹象，96艘超大型油轮驶向港口，为近8个月最高",
+   "category": "需求",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.6,
+   "horizon_hours": 72,
+   "source_ids": [
+    "12c994ecbfdb"
+   ],
+   "evidence_quote": "China's Crude Imports Show Signs of Recovery as 96 Supertankers Head to Ports"
+  },
+  {
+   "event": "特朗普与普京的柴油协议面临共和党反对，议员称可能违法",
+   "category": "政策",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.5,
+   "horizon_hours": 48,
+   "source_ids": [
+    "cda46901ccb2",
+    "ebe357565472"
+   ],
+   "evidence_quote": "Trump faces Republican opposition to his diesel deal with Russia's Putin"
+  },
+  {
+   "event": "全球石油库存耗尽，下一轮价格飙升可能冲击经济",
+   "category": "库存",
+   "direction": 1,
+   "strength": 0.4,
+   "confidence": 0.5,
+   "horizon_hours": 72,
+   "source_ids": [
+    "1685e5f3eba8"
+   ],
+   "evidence_quote": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies"
+  },
+  {
+   "event": "高盛称海湾石油出口恢复至2200-2300万桶/日，但即期布伦特仍处高位",
+   "category": "供给",
+   "direction": 0,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 48,
+   "source_ids": [
+    "6568930cd40a"
+   ],
+   "evidence_quote": "Gulf oil exports back at 22-23 mb/d, but Dated Brent stays very high"
+  },
+  {
+   "event": "胡塞武装袭击致12人死亡，BP等油企高管退出利雅得能源大会",
+   "category": "地缘",
+   "direction": 1,
+   "strength": 0.3,
+   "confidence": 0.6,
+   "horizon_hours": 24,
+   "source_ids": [
+    "d361e45a92ac"
+   ],
+   "evidence_quote": "Oil chiefs pull out of Riyadh energy congress after airport missile strike"
+  }
+ ],
+ "dropped": []
+}

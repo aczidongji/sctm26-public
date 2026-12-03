@@ -1,0 +1,56 @@
+<REPO_ROOT>/scripts/gdelt_pull.py:66: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.utcnow()
+  retry 0: HTTP Error 429: Too Many Requests
+  market timelinevolraw retry0 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry1 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry2 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry3 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry4 HTTP Error 429: Too Many Requests
+market/timelinevolraw [20260827→20261011] ok
+  market toneline retry0 HTTP Error 429: Too Many Requests
+market/timelinetone [20260827→20261011] ok
+geopol/timelinevolraw [20260827→20261011] ok
+  geopol timelinetone retry0 HTTP Error 429: Too Many Requests
+  geopol timelinetone retry1 HTTP Error 429: Too Many Requests
+  geopol timelinetone retry2 HTTP Error 429: Too Many Requests
+  geopol timelinetone retry3 HTTP Error 429: Too Many Requests
+  geopol timelinetone retry4 HTTP Error 429: Too Many Requests
+geopol/timelinetone [20260827→20261011] ok
+  supply timelinevolraw retry0 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry1 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry2 HTTP Error 429: Too Many Requests
+supply/timelinevolraw [20260827→20261011] ok
+supply/timelinetone [20260827→20261011] ok
+  market timelinevolraw retry0 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry1 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry2 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry3 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry4 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry5 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry6 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry7 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry8 HTTP Error 429: Too Many Requests
+  market timelinevolraw retry9 HTTP Error 429: Too Many Requests
+market/timelinevolraw [20260529→20260827] ok
+  market timelinetone retry0 HTTP Error 429: Too Many Requests
+  market timelinetone retry1 HTTP Error 429: Too Many Requests
+  market timelinetone retry2 HTTP Error 429: Too Many Requests
+  market timelinetone retry3 HTTP Error 429: Too Many Requests
+market/timelinetone [20260529→20260827] ok
+  geopol timelinevolraw retry0 HTTP Error 429: Too Many Requests
+  geopol timelinevolraw retry1 HTTP Error 429: Too Many Requests
+  geopol timelinevolraw retry2 HTTP Error 429: Too Many Requests
+  geopol timelinevolraw retry3 HTTP Error 429: Too Many Requests
+  geopol timelinevolraw retry4 HTTP Error 429: Too Many Requests
+  geopol timelinevolraw retry5 HTTP Error 429: Too Many Requests
+geopol/timelinevolraw [20260529→20260827] ok
+  geopol timelinetone retry0 HTTP Error 429: Too Many Requests
+geopol/timelinetone [20260529→20260827] ok
+  supply timelinevolraw retry0 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry1 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry2 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry3 HTTP Error 429: Too Many Requests
+  supply timelinevolraw retry4 HTTP Error 429: Too Many Requests
+supply/timelinevolraw [20260529→20260827] ok
+  supply timelinetone retry0 HTTP Error 429: Too Many Requests
+  supply timelinetone retry1 HTTP Error 429: Too Many Requests

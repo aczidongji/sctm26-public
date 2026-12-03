@@ -1,0 +1,1535 @@
+{
+ "fetched_at_utc": "2026-10-27T03:52:57.297670+00:00",
+ "window_hours": 36,
+ "raw_count": 152,
+ "kept_count": 96,
+ "new_count": 0,
+ "feeds": {
+  "ft_commodities": {
+   "status": "ok",
+   "items": 25
+  },
+  "wsj_markets": {
+   "status": "ok",
+   "items": 20
+  },
+  "oilprice_main": {
+   "status": "ok",
+   "items": 15
+  },
+  "investing_commodities": {
+   "status": "ok",
+   "items": 10
+  },
+  "gnews_brent": {
+   "status": "ok",
+   "items": 40
+  },
+  "gnews_supply": {
+   "status": "ok",
+   "items": 40
+  },
+  "gnews_zh": {
+   "status": "ok",
+   "items": 2
+  }
+ },
+ "items": [
+  {
+   "id": "2efbba953247",
+   "title": "OPEC: Taxes Account For 48% Of Petrol Pump Prices - Independent Newspaper Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95RTk5dDFLNWtYM05jV3pJT0NZOEdNbW92WkxlX3hQUWdua3hXUWdBWlVrS2I2V3VOamtSMFFpa3BYZnk5dkdhaDdCaDU4Z05IU3FiQjNqbGlTbzh4RW5LU0NwNk5uNlhSU3JPd1pQUEV4NHRONUdDNXNOMA?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-27T03:27:14+00:00",
+   "age_hours": 0.4,
+   "snippet": "OPEC: Taxes Account For 48% Of Petrol Pump Prices Independent Newspaper Nigeria",
+   "matched": [
+    "nigeria",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "b5c956021de7",
+   "title": "Trump and Rubio plan to visit oil tanker carrying Venezuelan crude in Texas - WSLS",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc3NuVU1TelZYT1BzTkdEVjBfZWFPdHRkWFQ4NGZrdmxSdnI1YVNnX1FRVDR0aWlJTWlUYl9MNDVaOFBiT3ZXS3JPRUlhRmVCU0RuYTg0VWYtMW92UklyOVhzMS1ySk1xeWRUZk1fNUV0Nml1ZFBwTnRXQWhjci04ekZOSmZYSUtSb2d3d2lsdXh4S1FWcGxLRnF6bWxoZlJmTHAwbkY5UVl1d19PLUZ3NUxZTlV3N0g4YW8xdWFXVQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-27T03:24:08+00:00",
+   "age_hours": 0.5,
+   "snippet": "Trump and Rubio plan to visit oil tanker carrying Venezuelan crude in Texas WSLS",
+   "matched": [
+    "crude",
+    "oil",
+    "tanker",
+    "trump",
+    "venezuela"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "0aad07fcc893",
+   "title": "Palm opens over 1% lower on weak rival edible oils, crude oil - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1hnZGF2X2k4NUUxRGxMaWJndENWRFAwR20xWFRGeTJHdi1rQWVDUGRFbHNnNDI5SjdiVWVJSmptaEpCSmpiVkREYmhBMUpOMXhQcHpacUNmc1dUcnA4M0l0V0VaWVFmQ3M1QURDSEpLdDdLZlF1QVlJNHowa2tWWU5hTlZKbFQ4YUhHQXI2MS1CZ1pMMjNTdmVFZnNMRTNxU3hHOThmRDh4OWtHX1Rhcmo3eXNJamRHNnN3SXJEeWJLbFFKYTRTag?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-27T02:53:00+00:00",
+   "age_hours": 1.0,
+   "snippet": "Palm opens over 1% lower on weak rival edible oils, crude oil TradingView",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "91b50aebacca",
+   "title": "Brent Oil Prices Ease from New Multi-Month High but Larger Bulls Remain Firmly in Play - Action Forex",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPazhGbE81ZFNIeGk1Ymtaa2FNMDdkRXM0UHhkajl1Sjh4Uno3SmZ5Ukl0NzNTUHFzVXM5YmNGMzBMaXdYbFNOdUhKckdRa09oa3hmcUtvMVdNMVRZbE03UW43VzRtdUtJX0s5a2xlaUJPVnlWaURxYkpzUU5uR3ZBb2VpVllDRFc4MjdWOUU4Y3dtOE5XSjlGM01yVVpCTm5KUmgyVV9XdVluVjNBaHd5cGRtT1BHZ3JlYlVQVG5QRG8zRS1xeEEzQmhxa1pPeEhFeFljdE5aZ3MxaktiVENyeDBzVUpHbnZIM2c?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-27T02:26:20+00:00",
+   "age_hours": 1.4,
+   "snippet": "Brent Oil Prices Ease from New Multi-Month High but Larger Bulls Remain Firmly in Play Action Forex",
+   "matched": [
+    "brent",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1771643c4f79",
+   "title": "Oil Declines as Diplomacy Offers Hope of Mideast Deescalation - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE5CTldfa1F0ZnVycHMtVW01c0RqeEpESThPWmEzY1VITlZGVVd6UVlOYnZwSmxoWDBRSHBiWUFBckdEUEF0UHVjaExreEtHS2RyMkl1U3p5Ul9yU21xbU15MEF3ZUprYkx6dzlJYnBhMEZDYWpHc09QWVA4RDZuWUtrdXRvSmRhXzNnVXFiOUNUVTNMV2Zja1ZBWVI1UQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-27T02:18:00+00:00",
+   "age_hours": 1.6,
+   "snippet": "Oil Declines as Diplomacy Offers Hope of Mideast Deescalation Bloomberg.com",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "8b54d0e6700a",
+   "title": "WTI Crude Oil futures hold $100 support as Middle East tensions ease. - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTNBcVo1dU5Fbll3NGFwbHo0NGNRcFhXVFRWOTF4T1FrZHBtQmlYZEFFS2FHZlVQb3Z4RloxcTRJQXgzdERTaUdpSFlyMFktRENIQWNicGlOLVJRTmsydHVVX0tvZ0xMQ0hmNk9nNGZIdjBqTEtHRVVreHRMbkVNVWRqbVJaT1VkWE9rdXlBUW5kX1JkOG9MMDk4Wlk5WXR6WXpBUWd4TndqNDJWODNQQXhfU2pzU2owTHl3X3BFTkllZFNuQWdSaFR5SQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-27T00:30:58+00:00",
+   "age_hours": 3.4,
+   "snippet": "WTI Crude Oil futures hold $100 support as Middle East tensions ease. CME Group",
+   "matched": [
+    "crude",
+    "oil",
+    "wti"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "248d192ef9e7",
+   "title": "US Solicits Exchange of Up to 17 Million Barrels of Oil From Strategic Reserve - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3ZuYkFzRGszbG1xU3V2NHBhUko2cUVkampOcFJ6Qng1TmV3anl6VDk3ZUpQMTlGZ2g1bUNEZmRUNXlUajBHM3hDd2luTFNvM0FYTDhvdVpnNjNwLU1TbDR1Y0NETXprYlpldFNHMF9ueGtCWXVLUklxWTZyZUVwYVc2ZmtCcURKT29WUHBzazFxSlhYdWZCbkw0dGJXWnYwRW8yX013cTA1SGtkVEE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-27T00:23:11+00:00",
+   "age_hours": 3.5,
+   "snippet": "US Solicits Exchange of Up to 17 Million Barrels of Oil From Strategic Reserve EnergyNow.com",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "d94be75a1c6a",
+   "title": "Crude oil falls on Middle East diplomatic flurry while European gas climbs to four-year high - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUxHX1prdU9YTzhoY01lcXo1Q193V0ZGUmJBaklKVmI0REF0c1ZyY2pFMEpQWlpRQ1QzcktMbEE1YmxuNnlSeVNpLWp1Q29BUjR1Y2JFQ0pNV2FMRmJMMXpxVGZWbVJaX1RSU2tWeUQyeUdqcnRuNERZUXB2RFpuaWxlWWREc04zOVo1S3ZsdkVxaWpLMUZZeXJ3eTBnazhlX3l5T3hJeEFZVk1hTDdJTDFSalExNXo2Q2dQWkVkTjJrTnVWNDdpWmVB?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T23:50:04+00:00",
+   "age_hours": 4.0,
+   "snippet": "Crude oil falls on Middle East diplomatic flurry while European gas climbs to four-year high Seeking Alpha",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "338bfb317fa2",
+   "title": "Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjRlQlhGVEJPT2JaeEpGWkxTZFVEdnpuMUxLRUZhUU1EY09ZcnJMaFlZNmdUbHkwdlBpcURmeHpZXzl1c1Z4WW94YmtMNTJ2N0paSlQtNXJ2eGVfam4tdW5NekpScjdYLU1RSzVGRTJqN3hCT3NOWnNmNGZpYjEwemo3ejBfOTU2ODFoMWtFX1hWS3RHZU9lcm93anl4UUczODQyd1hrUVc4VHQ5ZEpPay1SWGhWbW9YdFFPVmZWd3ZwNmhV?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T23:38:51+00:00",
+   "age_hours": 4.2,
+   "snippet": "Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist WSJ",
+   "matched": [
+    "attack",
+    "iran",
+    "oil",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "8623a26eed25",
+   "title": "Oil Prices Fall Amidst Hopes of Easing US-Iran Hostilities - Marine News Magazine",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HTVF4TnVYS0R6T0FQVTNSSkFlNUlkdlFKY0sxV01wSm5kdDR3SnhDczBUWXRvTDFTZzQ0c2dhXzJ6QlpEX1VvaGxrYmpBREJaeXpuQ0xJaVJReTdfYndjLTU1Yk5SUUVPQ2ZscFZEQnk0eHZVRGFla0VVQnAtNnc?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T22:51:30+00:00",
+   "age_hours": 5.0,
+   "snippet": "Oil Prices Fall Amidst Hopes of Easing US-Iran Hostilities Marine News Magazine",
+   "matched": [
+    "iran",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a0cc6eb17197",
+   "title": "OPEC Meets November 1 With Saudi Quota at 10.5 mb/d and Hormuz Closed - https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlSDFjbFkxdEdYQTBjdmtFSC1jdVQxcUpDbG9KVGpEcXIwTW9zYktGXzBHaFVlUzE3cnROdHpncVl1bEotejFOU2FpdExpSF94czZFNFZjbmI4eFgzMHQyeEUxN0hvcHNkYzUyOQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T22:28:40+00:00",
+   "age_hours": 5.4,
+   "snippet": "OPEC Meets November 1 With Saudi Quota at 10.5 mb/d and Hormuz Closed https://houseofsaud.com/",
+   "matched": [
+    "opec",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a117f9fa9256",
+   "title": "COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbUR4UDhEdkNjMXRkeHhRMS1yN094NmhuRmlFdlp0R0JFMHNBMC0tMG92MUZCQzYtWDhYNE5JWHlLemhxa1dzYldNRnFPem9mQU1weFNjek9JdjltVDhFWDJPdmdJVVVXRlF5U2hVTVRXNzJkY1NUcVJn?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T22:26:37+00:00",
+   "age_hours": 5.4,
+   "snippet": "COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso EnergyNow",
+   "matched": [
+    "opec",
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "528fc54a0e53",
+   "title": "AAA: National Average Continues to Fall; Crude Oil Keeps Climbing - Beaver County Radio",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdlFRbS1HbnhhakFGZzYxYUpwLU9oQ0NQMDNGa0k3MlkzamtmVlpUeFh5cHVNYlN2Q3huYS1JMGoyd3pNRk9uNGFHWFlxX0FWODUyVkstVDc5ZGZOVHNoa1ZyMWVuZ2ZyQ3JVLW94TDQ1ZjQyVTJxLXBZcXZSNnVUUHJxejdmZ3lzaV8xcVM4T094a1hGRUhvNm1uYzFacjNU?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:59:08+00:00",
+   "age_hours": 5.9,
+   "snippet": "AAA: National Average Continues to Fall; Crude Oil Keeps Climbing Beaver County Radio",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "37e75a03dea7",
+   "title": "Crude Oil WTI nears double top at $106.75 resistance: Live levels - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlEyeHB0M2NhRGlyTldSQlQ2VGI3UkJReTc1Ym1TU0xzT1dfemo5Q1ZPRkt2MjI3ZmkzcVR4RWJaRGhkT0hoR1ZrSWU0Y3dJTTZRQ2c2Z0FITXg2SXRlNGFHM05nck11UXJtTTFVNGozcjQtQmtBQm1zWS1GQzdyblo1ZFM1UDdudTRSZG1FNnRSTWFDRE4tNFhKLW5CXzBrOExRV2pHVDJlNzVoQkZPdElOWXpZU1BPSFBPbEpjaw?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:47:27+00:00",
+   "age_hours": 6.1,
+   "snippet": "Crude Oil WTI nears double top at $106.75 resistance: Live levels Investing.com",
+   "matched": [
+    "crude",
+    "oil",
+    "wti"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9b1e156882de",
+   "title": "Gold futures turn higher as crude oil prices pull back (GLD:NYSEARCA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWo0VkFMRk9FdmpPNFhVTHBJcDE3ak9yaGFCWVJ6eDFGaWUtOGhzZDVZcFlqamhadFBVeXBxOWdBblk2eGM3MkpFSVFXSzYxaXoxN25aSGJ2Q1NlUU15dF9JSlZVWi00Nm5VN1RKTVE3d3pIN25ubWhOVXdKNnVGNWpIUXpfZUJkWC1HNmlCZnpVdDR2ZGVR?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:30:19+00:00",
+   "age_hours": 6.4,
+   "snippet": "Gold futures turn higher as crude oil prices pull back (GLD:NYSEARCA) Seeking Alpha",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "e4286e77d618",
+   "title": "Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRy1kYVJnU3ktU0NSVzA4ZW54bzh4TGxZUF9RV3BWLXhyX0VkSHM2eGh3Z2U3ako3NDhTMkRxMGJZdC0zb284Wk9HTWpBdTEtSEU1aE1hdDQ4WTlOQUdkdVU3SlJ3ZXN2ZEU3MXRlWlFzUEllNVVBM1VuVU5xVHFyZHZDVEQ3VnQtT3AtZ3N2NVJmREU3N1hN?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:24:26+00:00",
+   "age_hours": 6.5,
+   "snippet": "Oil, Gas Recovery May Take Two Years After War, IEA’s Birol Says EnergyNow.com",
+   "matched": [
+    "iea",
+    "oil",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ddcfde2071c7",
+   "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:16:52+00:00",
+   "age_hours": 6.6,
+   "snippet": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank EnergyNow.com",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "02286c302ce3",
+   "title": "US Equity Indexes Advance Following Anthropic's IPO Filing, Decline in Crude Oil - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUWJXbFdDdkh5RmFCdEJpejRtTUprbzc1aGdUZjBLaUw5bEJob2R3LUJmS3VxWWgtYmxtWVdYYlV6LXFnWU5OMXNLUnRmYlB6RlZ2MDhoc01Yd014aWw2RExpc1hRSUdzRXBZc2xfYUJ0cUV0QzFsX0RVQ20taV9JZG8xODU5alU0czRLMnB5NmlPOUxDVkwyMjllaW1oOXNtNXFzazgyWnJEZHRpYll3cHBmWC0ybE1JSXhWRlV3cU80OUo2S25zYUFFaFM?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:11:23+00:00",
+   "age_hours": 6.7,
+   "snippet": "US Equity Indexes Advance Following Anthropic's IPO Filing, Decline in Crude Oil marketscreener.com",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3a6b2c3340ac",
+   "title": "Update: US Equity Indexes Advance Following Anthropic's IPO Filing, Decline in Crude Oil - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzVGQTN1QVNYSnBFNTAyZHdxN3ZmYlRJZlhQUmdOenBIUjlxS1EtMFhaNzBsLVNDMWtpT2ZLaXpVQUJ1NWRnRHpoYzdJUTQtOEVfaV9MYlRjek1RUlNhNHZfTEV1MGswaDNJTTJHSlUwUkw4Z0tEWHRhWXRCLXA2YmU1NThVdEJjaWVFb182Z1NoWDFGdm9qWjA4MGNKQUxwQ2c?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:04:40+00:00",
+   "age_hours": 6.8,
+   "snippet": "Update: US Equity Indexes Advance Following Anthropic's IPO Filing, Decline in Crude Oil Yahoo Finance",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "9f874d644c4a",
+   "title": "Gold holds above $4,000 as Hormuz diplomacy cools crude ahead of Fed decision - Kitco PM Report - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTlBDaXlGdEVjYXlSSS1ZRTNJTngxWFlJNklqMGJ3RlgxeEtkMGJKajlHaHZxa3hJX1BaZnIyU0FnVGJMV1dVOXV4bVlUaGJ6WWRCazZvQW95US1rOGQzMndUT1NtUjdIMjgxSGkzQXIwaTZ2MFVVZUd1WVVXUzZzd2hjSmU2TU9UWUZYSmlnNHRHS3RERXB4MjRFbUhLSTZPQUFzQ1hjR01UMjNZTGd1S3EyRFlqdndjMmRGWHFB?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T21:02:20+00:00",
+   "age_hours": 6.8,
+   "snippet": "Gold holds above $4,000 as Hormuz diplomacy cools crude ahead of Fed decision - Kitco PM Report Kitco",
+   "matched": [
+    "crude"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "da05947045b2",
+   "title": "OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1FFeG5nSXJ1cXN6N3drQ3RPZFRsUFd6VzlJNXltT204bW9obVlQWEFvOHQ4WDBhSC02NXUtS29CNlZzS2lNRWh6WGM1TFBpUS1MS3hjYVRuMFVaRkZxclFEbmtiaHdYZV9MUHNfVmFpNUtYX3N3R3ZqR3c2Vlc4ZFE5TENWQjBGcnFaLUZjU29VeVNYcU1v?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:48:43+00:00",
+   "age_hours": 7.1,
+   "snippet": "OPEC Sees No Peak Oil Demand as Energy Security Beats Climate EnergyNow.com",
+   "matched": [
+    "demand",
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3f98dd1f56fa",
+   "title": "Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRy1jbXB6Y0ppNHBfY2puaWdTdnp5RVlzMlBLZ1FIZXJBZElOa1NXM1g2d3d3cVMyQUdLRS1lTkJJdFVoSEtmdEVnamhXYUt5Q2pfWl9kcUxSRlRMT2ZJS2lfV2hxUmhwRXhoRzNCbF9icEdlS3dPbWZIMzlBdVNEMnJOZXRta1E2Z21lalZQQWh3NFlUOTdKUm9raw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:41:34+00:00",
+   "age_hours": 7.2,
+   "snippet": "Jet Fuel Market Rebalances on Higher Production, Imports, IEA Says EnergyNow.com",
+   "matched": [
+    "iea",
+    "import",
+    "imports",
+    "jet fuel"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "100f1c74ef20",
+   "title": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVBlWG5DSkFCVzhjMTZxbjlfMkxvZXZwdmJrUlZEUkx2Nm8xRnJRZC0zZFhna0p6VHJ3WTFpSEpCbjN4UHBOQ25lTVNaTFh3RmtRNXl4cWpFZzVLNXJhQ0d3MHg4RHNqSWN6V1g0Q2Nhem16ZkhubU1oVjJyME1hakxRUF8xRVJuZHNGQU5NYk0zeWgzNkt4ZlFnR2hoVEVSV0VabXBNcmdBZw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:39:29+00:00",
+   "age_hours": 7.2,
+   "snippet": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says EnergyNow.com",
+   "matched": [
+    "demand",
+    "iea",
+    "iran",
+    "oil",
+    "supply",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ad3770df0140",
+   "title": "Stocks Rally Ahead of Busy Week as Crude Oil Prices Ease - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkgwNU5ISkQteTNVUmtQM0k1aDRYcWtSbk9YUS1ZSGxyb0x6SXVJSWItUi1KeUdRMEhTNHJsTEJ1YjZ0Zy1fOXd1RktLQmdkU21Qbi1JYV9USkhJc1lIbTZ3S1cyT2c5X1E5cWF5YUFIbE81WmpTd2dJaUFEYkFWRC12Ynl3ZGdvaUJseVl3ZzJ6UXBWT1hJb2NYUDVDZ1JwS3c?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:39:19+00:00",
+   "age_hours": 7.2,
+   "snippet": "Stocks Rally Ahead of Busy Week as Crude Oil Prices Ease Barchart.com",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "42dc13b7f198",
+   "title": "IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTFHYUdxVXF4V2J4VlVKY3BfWGpUeDNwX2dURG1tT3VFT0pFb3Q4cFZGVkdtTnh2MTNZU2pjOWFSZGpvRF8tTEhVcWZwVUlHNm5DZnhpcnBzb2JQY2t6ZGM1cF9oLU92YWlybWRYMWlEQm5aLXkzaWhwZFZTcTdscVkzTkxxallvVDdTNnc2b3hETlZCbVlPX1Bfb2dZZDBjTXJRUWJEeG4?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:28:50+00:00",
+   "age_hours": 7.4,
+   "snippet": "IEA’s Birol Says Oil Prices Starting to Fall After Reserve Release Decision EnergyNow.com",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "5b9090b35a70",
+   "title": "Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcm51RHFTMGNQcnB2aFl5bjNQQzFXUVVHckh1eW1IVktpM0lfaXlCQ2p6RF9nYWxkajlxb2R2V0lkRi1FNnljalUwMlhaU2FFT2dCUDBwem9tVG14Y1FXZGVKbWJvSm0xNlVVZ1BwdTItWnJkOTF3TnFTU2FQLWZibmhXRXlnX2RJY25leTB2ekVVUHZMZS1zbjBhWkNJLWs?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:27:14+00:00",
+   "age_hours": 7.4,
+   "snippet": "Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days LiteFinance",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "8b8f35348a5d",
+   "title": "Stocks Gain Before Tech Earnings as Oil Declines: Markets Wrap - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGVmU0kxdjhvRF9ZU0VaeFFkODlaUTRlN1dQaHNSV1JiOTBwSV9nb1RKejQ2clRzQ0doN3VjVEtHb0RaTlVBNUdhMFI3aUtTRHB1dEE3NWdXZS1ZbktuMVUtYnE0ellyLWlNa29aWThtQkdSQW5FRzFIVUZlb3hEUlg1czdXd3FyV0VwNW0wVEMyTUg4ZEpoTVg0SzIyZ0VmLTAxOUlPTUtLXy1kS0ozbw?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T20:10:30+00:00",
+   "age_hours": 7.7,
+   "snippet": "Stocks Gain Before Tech Earnings as Oil Declines: Markets Wrap Bloomberg.com",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ecaf6a3ff323",
+   "title": "Oil Prices Fall as Traders Weigh U.S.-Iran Diplomacy, Saudi Attacks - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHd1Q1FTWEFlUlUtZ1FQRWJfYm1QYm5KZW1jTVA2cS01R0cxb0xsNVNrdXJVNm44VTd2ZWN4WnY1R0tla0JuM3NVUmpBVF9GLTl2WEdFRmNUTFpEVUpHVHQzdUREUFBwN2ZEZ2xGcThUa0lKamdzaEY2c19pRy1PcXZCd2hPUmRfTmQ4bUNGWkFPbTM3Z04zLXB2bUdtclBvVmpmQmhqcEloSTJUOHg2ZzRsbEI?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T19:49:00+00:00",
+   "age_hours": 8.1,
+   "snippet": "Oil Prices Fall as Traders Weigh U.S.-Iran Diplomacy, Saudi Attacks WSJ",
+   "matched": [
+    "attack",
+    "iran",
+    "oil",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "450e9e01f225",
+   "title": "Oil Edges Lower From Six-Month High as Traders Assess Iran Risks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpHYTlFcXR2RGt0NHhpMWtQcTRwdTktRHJKZGJIODZ4RldHbUFZODFIMXBRZkRObXAzN3lxZE1NV0QtOVlmaDc3S0R1YWV0S2ExZmpJTWlYb1RITGIzZTYyR0xkT0c0WXdvNHExUVZJUURPbEZ2MWoyc3NyNkRWNzB5c3VUVVFwMHppaWRIWmxoaDVNRjM5dndha3hTZw?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T19:32:11+00:00",
+   "age_hours": 8.3,
+   "snippet": "Oil Edges Lower From Six-Month High as Traders Assess Iran Risks Bloomberg.com",
+   "matched": [
+    "iran",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1eb1f0ab2ba6",
+   "title": "Crude Oil Prices Fall Back As Iran Holds Regional Security Meeting - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOV82R2pOcXF4WlFSNmVoQmh3bkYxMEhMajN1MnpCbXZkTXZHWHgzLXQ3a3lvd0l5VnlYZjV6aUUwMVdzUm1MTFlzU0lyVXV6WmlscGl6aVdTM28xdlliLWtta19Na185UTRxWGxLQUtJR3lNYUZLWXQ1TVkwckYyT183WmU5S0JURjF3?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T19:31:20+00:00",
+   "age_hours": 8.4,
+   "snippet": "Crude Oil Prices Fall Back As Iran Holds Regional Security Meeting Yahoo Finance",
+   "matched": [
+    "crude",
+    "iran",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "918530a695fe",
+   "title": "IEA urges nations to 'redesign' energy strategies; flags risks to food prices - ABS-CBN",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTncxTVJDZW1OVXNqN3lxQUdJUkJtSDZYN0xwTmJpVlZjbTc4RWt1VzVHZE9NMXk1d2stNVpXbU5fZ2RKSDRESnBIY2d2eUJfSjk1VEZsZWFRakZWN1F4d1RVUmxzWXlld3poLUU1VWk3dWllSC0yU3ZfMFhfYm80MDJPM1gwV2hzbVp0RkRvVTJZZEFZb1Y4YUowcVMxZkRMRk5uRXBPMGxlMWpwTUM2SDlabk9id3hEMzY5djlzVDY0aWl2SmVv?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T19:17:07+00:00",
+   "age_hours": 8.6,
+   "snippet": "IEA urges nations to 'redesign' energy strategies; flags risks to food prices ABS-CBN",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a2ed10463eb3",
+   "title": "UK Weighs Scrapping Its Largest Untapped Oilfield With Oil Over $100",
+   "link": "https://oilprice.com/Energy/Crude-Oil/UK-Weighs-Scrapping-Its-Largest-Untapped-Oilfield-With-Oil-Over-100.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T19:00:00-05:00",
+   "age_hours": 3.9,
+   "snippet": "Britain is deciding whether to drill its largest untapped oilfield in the middle of an oil shock, with Brent above 100 and more than 70% of its oil already coming from abroad. Rosebank, west of Shetland, is an £8.7 billion (~11.6 billion) development that its operator says would pump about 69,000 barrels a day at peak, roughly a tenth of the country’s expected oil output. The production vessel has been on site since June, and Ithaca Energy, which owns a fifth of the field, says it will likely stop investing in Britain if the government…",
+   "matched": [
+    "brent",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3413da4af6eb",
+   "title": "Energy markets unlikely to return to pre-war levels in 2027: IEA chief - www.daily-sun.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3JReHgtS1hCSWMtcHBRZ2hrQVlzbUxKd2w0LTdzU0NTeXhzYmZ1OFJId2tnY0pLQ1FYenJDV0pGc0d3UlAwRHFocXJRaGRCdFpNNE9RNjBMTUJsMTNSenZEeXpmN0dlOWhyd1FqWWxNUnN6b0taZ3NjcnRWR1ZoRy1fNXo3VjduWmpxdFkzaG1ueGRiV0tsVFBGb2JLaVZjTm9QUl9zRTdrS3U4X2dqMjFNMF93cGI3QmdjUG1B?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T18:59:14+00:00",
+   "age_hours": 8.9,
+   "snippet": "Energy markets unlikely to return to pre-war levels in 2027: IEA chief www.daily-sun.com",
+   "matched": [
+    "iea",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "04ec988bf47d",
+   "title": "World stocks gain ahead of 'formidable' week for risk; oil prices ease - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHdrOEpOUXZKVEg1NWNsVG14dUJiZE5MT3NKSlBRMDBfMUxHUVBqclNvV3AtNWJkZDBsRDRDTHJHVy0yREdjc244UC1pbWQ5VEJwTm5MOW96c243UGc0SG0xdEVheFVscF93TFA3amxMQko5eWUzbERPYk9aR2FJWFJfVzdXYmJ6RWVlS3R3R2VqdlVSQ2JlbFNqNVB1Vzd2aDJIaC16THU?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T18:39:26+00:00",
+   "age_hours": 9.2,
+   "snippet": "World stocks gain ahead of 'formidable' week for risk; oil prices ease Yahoo Finance",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7c8bd824c8da",
+   "title": "Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDYwWGZpU1NtclJaY2dVYTVHMVhLc3dVbFpHNUwwOXRQaGRHemhCcmJ0ZmZPWGl0SkhtQXBuRUNLYzJ0WlFRRFNYZy12em9GV0VhMEJtNklQOUZGdlRPU1pyRHpyRk1tLWxNUW56VVJsUG1SRzFEa2NmZDM2dGt6TEVHV3J2eExLQldidHNNVEU2dnhYQ1F0TXJ3?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T18:20:10+00:00",
+   "age_hours": 9.5,
+   "snippet": "Record Oil Tanker Rates Put Pressure on Asian Refiners, IEA Says EnergyNow.com",
+   "matched": [
+    "iea",
+    "oil",
+    "tanker"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "5ca1362b6bd7",
+   "title": "Diesel Shortages Could Persist Well into 2027, IEA Says - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkhUdTNyTGFsbS1QQURmMzdoU1ZiM1NaQXBMSjZCOHZFWE9maU12R1F0U0VVUzFfcEVjdW4zOXluX0pEWm82ZzVxNnVpN2ZFWURnUy15ZFJOOGtKQ2JodnVvMFp6S1oyUENiTzFEOXdmUkxISUF1Um9uM3p4bm1hWmp4eWNLZkdMSEZDZg?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T18:01:37+00:00",
+   "age_hours": 9.9,
+   "snippet": "Diesel Shortages Could Persist Well into 2027, IEA Says EnergyNow",
+   "matched": [
+    "diesel",
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "fbe8d3ce3ae3",
+   "title": "Beijing Pushes Domestic Oil Production as Iranian Supply Dries Up",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Beijing-Pushes-Domestic-Oil-Production-as-Iranian-Supply-Dries-Up.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T18:00:00-05:00",
+   "age_hours": 4.9,
+   "snippet": "China needs its biggest oil and gas producers to drill more, explore more, and build strategic supply bases as the Iran war forces Beijing to confront an uncomfortable reality: even the world's largest crude stockpile cannot replace a dependable supply of oil indefinitely. China's National Energy Administration has called on PetroChina, Sinopec, CNOOC, and other domestic producers to expand production capacity, increase investment, and accelerate the development of national oil and gas supply bases. The directive, issued following an October 21…",
+   "matched": [
+    "crude",
+    "iran",
+    "oil",
+    "opec",
+    "stockpile",
+    "supply",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f03eb158b007",
+   "title": "Alleged Russian Funding Prompts Executive Exodus at U.S. LNG Firm",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Alleged-Russian-Funding-Prompts-Executive-Exodus-at-US-LNG-Firm.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T17:00:00-05:00",
+   "age_hours": 5.9,
+   "snippet": "The top executives of U.S. energy startup Polar LNG have all resigned in recent weeks, just six months after the company was launched, amid a controversy over alleged funding and control of the venture’s strategy by Russia’s biggest LNG developer and exporter, privately-held Novatek. The senior managers who left Polar LNG say they resigned in September after learning earlier during the month that Novatek was at least partly funding the U.S. company, which looks to build a project on Alaska’s North Slope. Polar LNG was created…",
+   "matched": [
+    "export",
+    "lng",
+    "russia"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "052c2e6a26ba",
+   "title": "Stocks rise as crude oil falls. - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3pwTm80eWVoV2VhWm9FaHR1bWV5WjNSem5WbFdJMHBuYS1lZ3BzQk16aVFoVmNxWjF3M0hNbGRhdDMyVGE3SHhMVkpDQWFQU19XVVk4VmM4Nk5Fc0ljWFBma1ZhTnRVVS1PZmtmNTg1RFkxMEJxenRaMllmN2EtQkw5NVpCeWV1Mk5iQ0lBUWE?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:53:45+00:00",
+   "age_hours": 11.0,
+   "snippet": "Stocks rise as crude oil falls. CME Group",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3a1257469fc6",
+   "title": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa1BUUXgyNmo5OTFMSUxwaXp4OFV1cGtKU25seHJhUlMxWVE0THo5MUwyZjV2dW1oV21fb0ZhdVVELXp5bDE2NlRtai1USnhFaGVNalF4N3dPWG81bV9tbXVfOTFQaDA3b01ycDdYbk5rWFB1RWRnNHVhbndKSnFPcTBrWXBnaGtPSm1hck1rTWloSW5rcWJRdndsNDZPekFOdjJZajRfR2pjN214UDNtTjZDdXNGUQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:32:56+00:00",
+   "age_hours": 11.3,
+   "snippet": "US Loans 45.2 Million Barrels of Strategic Reserve Oil in First Batch Since Iran War EnergyNow.com",
+   "matched": [
+    "iran",
+    "oil",
+    "reserve",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "68e072c072cf",
+   "title": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGF4eTctTUVhdU5hYTlzcU1DWDdzWVZVXzl2ZDl1ai1PT2wxbTR0XzJtNGdKYnJrMVZRZFZXc1FoaG9IVTg3ZlRMUllWYnZzZ0NaeVVfU0FtZ1laOUhxRTZ0ZlZzNHVLR3hjNWRfLU1qZndQR1BEbmtjOU9YTXN1eEliN2NkWXI3M1VsS0RxOVVCR2Yy?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:29:41+00:00",
+   "age_hours": 11.4,
+   "snippet": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast EnergyNow",
+   "matched": [
+    "demand",
+    "oil",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "198db5cdf9d4",
+   "title": "IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEdEdE5lekl4Y2pQQVZBMy1obzMtei1nUUphNFptQmExRXQ5M1hJTEQzTUI2SVlzcERCdENHREo0cloyODFUWEMxdDlJZXYxTlJXeDNvRWlKd2VuaWZqX3lWVnc1RmxNQWxNLWlUUDdvamwxcFBhRkd4ejBmTjB1N0ZuRzhTU2VZN0Y3djk2Mi1HamdwQk1ia3RpQmdRanVT?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:26:37+00:00",
+   "age_hours": 11.4,
+   "snippet": "IEA is Ready to Further Tap Global Oil Reserves if Needed, Chief Says EnergyNow.com",
+   "matched": [
+    "iea",
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "3dc25cf5b844",
+   "title": "IEA Meeting Ends Without Unity as US Pushes to Scrap Net Zero - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0VDNGpOSkRPU1NFQW83TWg1cHNmb3RHWnZTbWZnVFdZOGRqNG0zQmpLdGhxZ3NOYnZBQWlVdnRlbjlQYUlBU3lSRDUtejJ5LWN0TElCcFFBZ01SbWtHTWdEbTA4UGJGSXA4dU93N3JDaThkUkhHcmYyUXBYc2FqQ053OWlJRTJETWNHQU1jQVl3WWRkdFE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:22:46+00:00",
+   "age_hours": 11.5,
+   "snippet": "IEA Meeting Ends Without Unity as US Pushes to Scrap Net Zero EnergyNow",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f8d867c9e8ca",
+   "title": "Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYThiVERSbWtEOC05djduOWlQZlpRMVAxWXJHS1lORWhFN01MTXVpWF9MOHlvcG5Rblp1ZG9NRF9zdGJKT1JHVGlkQXBTOTBsYThrVkQxLWhRSG11a09FRkMyTVJnYmIyOWVZREluTDlVeVlMUTVCLVV0d0tHQktlZnJFQVZSOHEtZk5pQUozSS00SExWcnhOMTN3Y2RabDJoblRWM2lvMA?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:19:11+00:00",
+   "age_hours": 11.6,
+   "snippet": "Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow.com",
+   "matched": [
+    "demand",
+    "iea",
+    "iran",
+    "oil",
+    "supply",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ccd4bf8e45a8",
+   "title": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVldVS3k1QXRPdHcyZTgxQm1NdTBJNTBfeU5IMERxSHlpSkxxS3N4WktpUDM1b2lsLVh6bVl0N1R6Nm1obEFaSTJOTzc4RmhKZTloNzN2a2d3NkNxY0x4ZlgteVFSQzVRbnkybnRYY3dFbnNrcEZjOGdreE1zLUU1cXpDdHp3WGMxWjR1Qm00eW0zZVJvUkpn?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:19:03+00:00",
+   "age_hours": 11.6,
+   "snippet": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com",
+   "matched": [
+    "oil",
+    "reserve",
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "977a117874a8",
+   "title": "Pathway to Normalcy Remains Uncertain, Despite Optimistic Crude Futures Pricing - Hart Energy",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWxRZzdra3dhZjBlMlNQQ0tGd3F3elA3UmZMRVVEV0lMNU0tMFJoMEx6aE1nblpXQ2puRWV2MEM4aTFhM2w4T2swX1RkX2ZkVXk1aG5VYXJHa1hnemV3NnlUVVIwcDFvSTVKR1pjbVZsazJYVVJ3WnJacDJ1UU1FUmREQ3VfYm42LTZ1T2VpdGxjN2hJTjBFM01VREtFOEUxMnRpdUZOdGo?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:19:00+00:00",
+   "age_hours": 11.6,
+   "snippet": "Pathway to Normalcy Remains Uncertain, Despite Optimistic Crude Futures Pricing Hart Energy",
+   "matched": [
+    "crude"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "815277dbc132",
+   "title": "UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNblh2X29kb1NJdzMxTE9ULXNPWGJSQU9WRnVZRGp2TjFmenVZRVByaUQyOUludU9ad0FhQ2FOMTNRUHFrTWNzYXJpa2ZZOUtDRHhRbGVBZVUwbVB6a3R6R0hPYTRjQ0JnT3o3T0dLR0RVTVVKYWEySV9aNGVyTXdvX0NDblRFNy1JaTlpLWgzTkdtQWtqbUFJ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:16:12+00:00",
+   "age_hours": 11.6,
+   "snippet": "UAE Crude Output Nears Record Following OPEC Exit, Sources Say EnergyNow.com",
+   "matched": [
+    "crude",
+    "opec"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "8f336529d7b3",
+   "title": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDBFZVBWX0NZcWtPdmRsdmxyT3p4ZUJ2T1RYMTl1c1VwaDVVQ2NaMFp5ZFJnQmc4U21ZUXhXNXpPQzZ0eFB4UDBYaVFCU1k0MFRwVG14U0w1TGViMGJINmpYZi12QXUweU5yZmVIaFZZcGRvVnBlWlp2cXRYNlI2dy1feWltQW1Vd1l5bE1ob3g3YkwxbnR5RUN6MF9JNXd4eFgtV2dwS3JKM0x0T0w2SkJBMXBwWC0tcjNr?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:03:15+00:00",
+   "age_hours": 11.8,
+   "snippet": "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says EnergyNow.com",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "f9e0b5661e66",
+   "title": "DOE Authorizes Oil Reserve Exchange - Biz New Orleans",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUDVsdWJvSmIwUGZzN2xreHdZN0dTcmZ4V0htZ0dmWUxxeGFBZGJBTEdPQjFRVmVzZXpnU3Z0SFA4NjVsSDlmcmQxWExnZ3J0S1dRMGlZdFlkWjJ0ZWpWZW9KOTQ2R0tveHNVRl9vZw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:02:57+00:00",
+   "age_hours": 11.8,
+   "snippet": "DOE Authorizes Oil Reserve Exchange Biz New Orleans",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "bbb38753b9cd",
+   "title": "Energy Technology Supply Chains in Southeast Asia - IEA - International Energy Agency",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObmxaYkw2ZTJ6SDhVdzUyQjB2NGJUVmF3MTIyMkczWnVORlowYVVKeldreC1aRnFGX2JvV2ZxVl93aTRwYldvZ2xmcHVscHpPVnBYY2o1VUFGdzhfcVl6RHNGanBMc1RJVFZPUzRPNUp0a0lYQmNPNm1NRGRINzg2c2tUUQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:01:00+00:00",
+   "age_hours": 11.9,
+   "snippet": "Energy Technology Supply Chains in Southeast Asia IEA - International Energy Agency",
+   "matched": [
+    "iea",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "21021b41ddb6",
+   "title": "Asia Needs $1 Trillion a Year to Avoid the Next Energy Shock",
+   "link": "https://oilprice.com/Energy/Energy-General/Asia-Needs-1-Trillion-a-Year-to-Avoid-the-Next-Energy-Shock.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T16:00:00-05:00",
+   "age_hours": 6.9,
+   "snippet": "Oil and gas may be flowing through the Strait of Hormuz again, but the impacts of its months-long closure will be felt for years to come. For Asia, in particular, regulating markets and shoring up energy security to avoid the next energy shock will require trillions of dollars in the coming years as energy demand projection rates continue to rise sharply across the region. When traffic through the Iranian-controlled Strait of Hormuz stopped overnight back in February in response to a military offensive by the United States and Israel, one-fifth…",
+   "matched": [
+    "demand",
+    "dollar",
+    "iran",
+    "israel",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "14f449e8b255",
+   "title": "US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVFqSURpM2djYm1panpCdHh6NGYtMThoQXRtSTZMOHplRDg3NHpjeFRieVlmQzVnenFrWVZZWHN0MzQ0WlQ3MWYzWEwzM2NSSTVUM2txdzZFUDM2a0s1OHJRM0JwMUdOSDlWWVRHdjdjR190dFlyQ1doVktqeWh3SC1lcHNJSTVNNEZsZ3RtZVB6MG11SlJONnd6UQ?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:56:53+00:00",
+   "age_hours": 11.9,
+   "snippet": "US Energy Secretary Wright Pressures IEA to Quit Net Zero Agenda EnergyNow.com",
+   "matched": [
+    "iea",
+    "rig"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7eb4e725a1d8",
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:48:56+00:00",
+   "age_hours": 12.1,
+   "snippet": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7006c9fc1442",
+   "title": "Crude oil drops as Saudi defense minister travels to Tehran to meet Iranian officials - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3NMR2pNNldhamdYM0hUTjN6bTdmblRBb3VqeElnMkhGMzAzMURGcUotN0g1MlZjUkFkWmRHUWdVMWlDbkczZl9heS1tSnkzTWR5RkM2TGxRdDg5WXBxUDVCNENPQTZWS3M0NXI1MWprUUdvbTBMMXJvQWtDNXl0MF9vZ1gzZTY3MzZDa3RVTEtkMDBEREZMQ2tVTzZiT3BlR0pMSkpIQy1BNVEtWDlkYXdOTTdHZTM3WUJOTHpHZ08?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:40:27+00:00",
+   "age_hours": 12.2,
+   "snippet": "Crude oil drops as Saudi defense minister travels to Tehran to meet Iranian officials Seeking Alpha",
+   "matched": [
+    "crude",
+    "iran",
+    "oil",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "69f0c9b8afe0",
+   "title": "Oil eases on diplomacy hopes; European gas rises on winter supply concerns - Oil & Gas Journal",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0dtQ29reWtFdmFwajNmTW5HMXZMVnpfT0FncERYd25uSGRfbE1vZkV2d3BfU3lOY051VHBwbG5JTlZRVnJpMElXUW80M0xvazlrV0IyN21zVmQ3UlFSWTk2bVdvT3U3UC1jQjdBVzlqc1BZVXJtRGE3MmJMZDBoeWY4cVBvZVZBdnY5QUUzVEt2MDlXdWZYQXNmclFNbDFDaDdiVGdTUEVOWFZSbkdJREkwQWNQNzR0MUI0Z2l4eE4tb0dyX09hUW1LcTFTdUtEUl9ONEcxVk1OUQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:39:29+00:00",
+   "age_hours": 12.2,
+   "snippet": "Oil eases on diplomacy hopes; European gas rises on winter supply concerns Oil & Gas Journal",
+   "matched": [
+    "oil",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "78cc49ee4323",
+   "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVNMUGdfdGo5OFI2RExWUFBBTkQ3SWhMaVNCajNGUER0Si1ULTM0QnJ2UDZoMURnczVfU0N4dXVfN3VjV2Qxd2VGcW1YcUxYb2FrdG1wa3VsdDZ2YldVeExjQXZrQjRtcld4VHFrTjMxeVEzU2JGM1E2TTJTTjNTc3llMUo4SkNYanhrb2Fqb2l0TmpQaENReFpVbkJMSk9hbG5XbW1ObnFMdGZENFNZQTBzdnEwQzhFRUVacTF1UQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:21:43+00:00",
+   "age_hours": 12.5,
+   "snippet": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 Reuters",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "ee28ac13b7f1",
+   "title": "Iran War Pushes Trump's Average Gasoline Prices Above Biden's",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Iran-War-Pushes-Trumps-Average-Gasoline-Prices-Above-Bidens.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T15:00:00-05:00",
+   "age_hours": 7.9,
+   "snippet": "The average price Americans have paid for gasoline during President Donald Trump's second term has now surpassed the average recorded during Joe Biden's presidency, marking a politically significant milestone just days before the November 3 midterm elections. According to AAA data cited by Reuters, regular gasoline has averaged $3.472 per gallon since Trump returned to office in January 2025, compared with $3.471 during Biden's four-year presidency. The difference is marginal, but it represents a striking reversal for a president who campaigned…",
+   "matched": [
+    "gasoline",
+    "iran",
+    "trump",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "4157ad30cf57",
+   "title": "Stocks See Support Ahead of Busy Week as Crude Oil Prices Ease - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEpKXzdpd3ZhMEloazZjLWxVMllRYjJTOHcyT1l3em1TVEFrWmE3MnJkUGZKQXgtTWhFN0ZvdUNXQjdVRDhlX0dmY2EwVWFBV19yU2hUUGJyT1dQMFQwRmNhY1ViX1M4UnVUWS1NM1Z3ckNFOEs1eHVRN1RtWlk3dlBLV0tvVnBiRGduZ29tdVR3ekx3ZG5VOHJPU1BqMXU4Y1FZWUxSSDhQUQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T14:01:42+00:00",
+   "age_hours": 13.9,
+   "snippet": "Stocks See Support Ahead of Busy Week as Crude Oil Prices Ease Barchart.com",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1b5ac34a4c4e",
+   "title": "BC-Crude Oil Futures - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXF6eWlOUmNYazhsVTJxdl9idlQ2UGIzZE9OTU5TQ2Z0Wl9XNTFWa1FWSmZCTFQ4dTRUel9MeWNDc1c4MXlSYVNjT3JZeEZmUlRHZjA4d3JDSWRXYUZTR21XMWZYenR5Nll1elhocDQxN2UzeE1FVHBSYk93d1BoWGQ5MzVIOC1NS0U5Vi1BTjg3THNB?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T14:00:21+00:00",
+   "age_hours": 13.9,
+   "snippet": "BC-Crude Oil Futures Yahoo Finance",
+   "matched": [
+    "crude",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "25553c101d71",
+   "title": "Brussels Takes Aim at Chinese Imports as Europe's Industrial Crisis Deepens",
+   "link": "https://oilprice.com/Energy/Energy-General/Brussels-Takes-Aim-at-Chinese-Imports-as-Europes-Industrial-Crisis-Deepens.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T14:00:00-05:00",
+   "age_hours": 8.9,
+   "snippet": "Europe's political elite is belatedly confronting the electoral cost of deindustrialization, as right-wing gains in local elections expose surging voter anger over globalist policies that have crushed the industrial base. The push to curb cheap Chinese imports suggests Brussels is scrambling for political survival, as Nomura analysts recently said elections across the continent over the next year and a half are expected to shift right. Bloomberg reports that the EU is preparing restrictions on imports of chemicals, furniture, and machinery from…",
+   "matched": [
+    "import",
+    "imports",
+    "rig"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "5c59cd5c2a47",
+   "title": "Current price of oil as of October 26, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FY1JyUExlaS1Nbnl3MGpMU3BOMDJPcDVlN0ZxQ1Z5ZnFaamMwcGJFRDJNMmF1N1RHZGYzSy1Ea3JkV2JremVleUhxWDhCR3pybVJIdW9yRDNHMnlpOHlxU1ln?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T13:34:02+00:00",
+   "age_hours": 14.3,
+   "snippet": "Current price of oil as of October 26, 2026 Fortune",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "c393000cf1d7",
+   "title": "IEA's Birol Energy Prices Won't Return to Pre-War Levels in 2027 - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkpHQ0xiTXZhV3czZEFKdTQzV0F0YW8yTUdRMmlkS3JxQ3FFWTRjZVZNTHhIeTdxek81QVFad1FacFUxLVhGSElZZHV4VVlOZ3JsY284dVFYeE9NTUNxTk1vNVdiUlQtMGwtMGR1Rll4aXFJOHRYNEVobU9xSzN5cUZMM1c5YjNKbnFEeU1DQjFISGh4bzRXTjItVXUtTVdkS3VnXzVQMUhUZXV2b2d1MDZaYl8xend4X2fSAb8BQVVfeXFMTUx3Ny1XVmpMSWg4aGw1RGJfOWJZTmk5eUFnTGNlWWRfa3RnSHZJaEdOUDlyZlNBV29wVUw3b1Z5U0phMTZUb2N2NEd5ODZmUWp5UHJzc0xkVlNEdWdyUmhMeTNvX1hBWHBiQnN2Q2Jnb2dsM2czdk1iY2lQaUpNV1V2WVI5a0FGV0FLTVJpRVRDUDBnb05qNV8xdlI2emdsZkpxRHFTVTBIREw0TjM0SXU0LXF2VlJQblRBTXdoQk0?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T13:30:00+00:00",
+   "age_hours": 14.4,
+   "snippet": "IEA's Birol Energy Prices Won't Return to Pre-War Levels in 2027 Crude Oil Prices Today | OilPrice.com",
+   "matched": [
+    "crude",
+    "iea",
+    "oil",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "71f3969efaa2",
+   "title": "Oil Futures Post Weekly Gains on Middle East Escalation Fears - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUprNnpxZE5idzlOR3htMEsyS0FmSHFfUi1EZ2dpZEVzNGd5ckRsQnVob0daYXdVMzZBbm9YdFBHQk5fV0NIeU5oZjZZdDdCY0FGbXRoUXNtblo4UmF2OUR6VG54LW95ekJ0eFNPbjBRUGp6R1F0S0xsdEc3MmZReXpCT0lIUmxyR1Npd2pYMlRFb3RndXBjU05OTXM0bFBmazFkY09lcnVJUG1LU3ItNlJpYnl5X01x?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T13:25:09+00:00",
+   "age_hours": 14.5,
+   "snippet": "Oil Futures Post Weekly Gains on Middle East Escalation Fears WSJ",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "cbe87003c88b",
+   "title": "CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3FzVVRleWZjb1l4SllhWU1iSjhaemh0azZHNm9lbWI0N2lILU9MbmhKR3FUbFlOMWd3NTdQSVNfNGN1OG1jbFA1LXRMeUs4aU5uR05BWUd1ODE0OVg3R2pqazBHZy15SnpKdGY0dDBwd0J0U3piblRZaHhLSlIxd3JXUGpGZk9HT085d20yTDNQcTA4b0k1SjF0ZjFfc0VvV2tCS0JUMC1UbHNUcG95a2V2TFhhY1ZzWDZ4U3lrWkpDWXVkZWRoWVhONTU?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T13:24:23+00:00",
+   "age_hours": 14.5,
+   "snippet": "CANADA’S LEVERAGE: Trump Drains America’s Emergency Oil Reserve as Canada Supplies 63% of US Crude Imports EnergyNow",
+   "matched": [
+    "crude",
+    "import",
+    "imports",
+    "oil",
+    "reserve",
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "89142d676edb",
+   "title": "The Iran War Just Added $39 Billion to the World's LNG Bill",
+   "link": "https://oilprice.com/Energy/Natural-Gas/The-Iran-War-Just-Added-39-Billion-to-the-Worlds-LNG-Bill.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T13:00:00-05:00",
+   "age_hours": 9.9,
+   "snippet": "The Middle East conflict has disrupted global energy flows, forcing countries to rethink supply routes and strengthen energy security. As more buyers turn to the spot market to replace disrupted volumes, Rystad Energy estimates that global LNG importers will spend at least $39 billion more on contracted and spot supplies in 2026, despite purchasing 60.7 million tonnes less. Disruptions to Qatari and UAE exports through the Strait of Hormuz are forcing buyers to secure replacement volume at higher prices. Total portfolio costs are expected to reach…",
+   "matched": [
+    "export",
+    "exports",
+    "import",
+    "iran",
+    "lng",
+    "supply",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "57c595e64710",
+   "title": "IEA Chief: Energy Markets Will Not Return to Pre-War Levels by 2027 - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUEh1Um1fZi1STS0wMDR1TWFtU0Nlc0hyN2Y3WTZ0MFNPLVU5dXY4SUZhTmhsQzZNUDMydFZzU2sxN1h1enYxWTZ5YjRLX3ZBcUVyaXlOX0tIbW9OaEpzRDl2b1RScGsyaVI0?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:57:33+00:00",
+   "age_hours": 14.9,
+   "snippet": "IEA Chief: Energy Markets Will Not Return to Pre-War Levels by 2027 صحيفة مال",
+   "matched": [
+    "iea",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "c2d4be250da1",
+   "title": "IEA Says Nuclear Power Making a Strong Comeback Amid Global Energy Security Concerns - Kiripost",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVlha096SUZBWi1UWFRwLWJ6N2psT2dqdEhzMkd0Ylh2eGZ1Q0h4UDNoZGl5X1VXSDFld2V4Y2NDLW4xY2tMQl94R3JGY1M1dWJndXRJLTd6YWNqQ0VxRGg3MFpDcjFURFRWM3R1SFJkdUhGS2VMR215SEhZemVhZlh5WFhCN3Job0xWQ2dyQnFEN3dpUTVCaXZ1d1huMVRvQmtkblVraXN0S1JHS2FGcHJQOA?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:41:41+00:00",
+   "age_hours": 15.2,
+   "snippet": "IEA Says Nuclear Power Making a Strong Comeback Amid Global Energy Security Concerns Kiripost",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "0be55b18cf6e",
+   "title": "Egypt Votes to Defend Saudi Arabia, Risking Houthi Fire",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Egypt-Votes-to-Defend-Saudi-Arabia-Risking-Houthi-Fire.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:30:00-05:00",
+   "age_hours": 10.4,
+   "snippet": "Egypt’s parliament on Monday authorized military support to defend Saudi Arabia, the same day Yemen’s Houthis claimed unconfirmed attacks on pumping stations along the kingdom’s East-West crude pipeline and on Riyadh’s King Khalid International Airport. The Houthis had warned Cairo against the move. Yahya Al Raei, speaker of the Houthi-run parliament in Sanaa, wrote to Egyptian Speaker Hisham Badawy last week that joining the conflict “would pose a grave danger” to Egypt’s national security. The approval…",
+   "matched": [
+    "attack",
+    "crude",
+    "pipeline",
+    "saudi",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "71c19708e7d4",
+   "title": "Oil Prices Dip but Hold Above $100 as Middle East Supply Threats Mount",
+   "link": "https://www.investing.com/analysis/oil-prices-dip-but-hold-above-100-as-middle-east-supply-threats-mount-200690260",
+   "source": "investing_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:25:00+00:00",
+   "age_hours": 15.5,
+   "snippet": "",
+   "matched": [
+    "oil",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "8c1333790534",
+   "title": "U.S. crude falls over 2% as Houthi attacks on Saudi Arabia rattle traders - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WLVY3SFRmUXlraDNDZ0dRZkVmNkJwS2g0eE9oNTY2bDVtR3VITXRobXlScWF0a2tud1JMRjR6aVUyMzdFai1CZGpwVXRWZ1IxaUEwX1BNSUlNZlc0THBLUVYwZU5pV1Rya05sS0NpVUxKUHMwSUk0cXVDVQ?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:24:09+00:00",
+   "age_hours": 15.5,
+   "snippet": "U.S. crude falls over 2% as Houthi attacks on Saudi Arabia rattle traders Quartz",
+   "matched": [
+    "attack",
+    "crude",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a86b34545a18",
+   "title": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG1iLTVtMXZRdklSMENMOHdXQkRwWk00elVVc0NCUEoxYUo5dU9EcmdWd1RMNWRvVHdHVFZUU1FjYTFjNS16c2swbklEZV9DZ3UxczY5bHZ1bTR0TjNYdkFuLWFtRE5qQTY1YUdtaGRLdmRVMlo5WjRUd2s1RzNDNFBXWkppRFo4bFJiNDBpRThjeXc5WlpHZng4dUhleUFx?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:09:19+00:00",
+   "age_hours": 15.7,
+   "snippet": "IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com",
+   "matched": [
+    "iea",
+    "supply"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "560d672dbb5e",
+   "title": "IEA's Birol Does Not Expect Energy Markets to Return to Pre-War Conditions - energynews.pro",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXBQNURlbVFrWWZadkI2QkxpVDg2aFQ1T2VjcUhLVVVVN1NfYzJPRWNpNFdCMUs1WG9ZNVMwX3FFU1cxN1lHM0NNWW5zd1lMQWh1aDU3NFpRb3pXY0I0Rlo4U2tZZzFNUENpUk5yMUtxWVRnUkRnSmtxMV9oNXRtRlVnU3VRV3lxS2EyVU1rTEZlUzhRcmFIV2tWWWNUMGtL?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:02:14+00:00",
+   "age_hours": 15.8,
+   "snippet": "IEA's Birol Does Not Expect Energy Markets to Return to Pre-War Conditions energynews.pro",
+   "matched": [
+    "iea",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "932ab57ed7f4",
+   "title": "Kazakhstan Faces $12 Billion Oil Setback as New Investment Plans Take Shape",
+   "link": "https://oilprice.com/Energy/Energy-General/Kazakhstan-Faces-12-Billion-Oil-Setback-as-New-Investment-Plans-Take-Shape.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T12:00:00-05:00",
+   "age_hours": 10.9,
+   "snippet": "Kazakhstan had reason to cheer after receiving a commitment from the International Finance Corporation to help develop infrastructure projects worth $3 billion. But that happy foreign investment news was offset by an international arbitration court’s decision to throw out $12 billion in Kazakh claims against Western oil giants in a dispute over the development of the Kashagan oil field. The IFC, the World Bank’s private-sector wing, will get involved in projects covering the 2026-31 period, focusing on fostering public-private partnerships…",
+   "matched": [
+    "kazakhstan",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "db3a4c353924",
+   "title": "EQT Bets on Record U.S. Gas Demand With $50 Billion Range Takeover",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/EQT-Bets-on-Record-US-Gas-Demand-With-50-Billion-Range-Takeover.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T11:30:00-05:00",
+   "age_hours": 11.4,
+   "snippet": "EQT Corp. (NYSE:EQT) will buy Range Resources (NYSE:RRC) in an all-stock deal valued at more than $50 billion, including debt. The combined company will produce more than 9 billion cubic feet equivalent a day of Appalachian gas, and the two companies call it the largest vertically integrated natural gas producer in the United States. Range shareholders will receive 0.987 EQT shares for each share they hold, an implied $54.91 a share and a 20.6% premium to Friday’s close. That values Range’s equity at about $12.8 billion, according…",
+   "matched": [
+    "demand"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "6057d039baa8",
+   "title": "Why Saudi Just Abandoned Its Core Oil Rule",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Why-Saudi-Just-Abandoned-Its-Core-Oil-Rule.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T11:00:00-05:00",
+   "age_hours": 11.9,
+   "snippet": "Few could argue with U.S. President Donald Trump’s key objective in launching ‘Operation Epic Fury’ against Iran on 28 February -- to prevent Iran from ever being able to develop a nuclear weapon. All members of his Cabinet fully backed this aim at the time, as they did the other three: to effect regime change, to critically degrade Iran’s ballistic missile capability, and to neutralise the ability of its proxies, especially Hamas and Hezbollah, to cause mayhem across the Middle East and the world. The degree to which these…",
+   "matched": [
+    "iran",
+    "oil",
+    "saudi",
+    "trump"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1365eb2cd395",
+   "title": "Russian Refiners Ramp Up Diesel Output to Supply Trump Deal",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Refiners-Ramp-Up-Diesel-Output-to-Supply-Trump-Deal.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T10:30:00-05:00",
+   "age_hours": 12.4,
+   "snippet": "Russian refiners have raised diesel output for October after Moscow issued export quotas under the Kremlin’s supply agreement with the United States, two industry sources told Reuters on Monday. Daily production fell to about 160,000 metric tons in the first half of the month, from 175,000 tons in September. It began climbing toward 180,000 tons a day once the quotas arrived in mid-October. Russia’s domestic diesel consumption typically drops to about 140,000 tons a day in October, after the grain harvest and the summer driving season…",
+   "matched": [
+    "diesel",
+    "export",
+    "russia",
+    "supply",
+    "trump",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "aaec787aaf23",
+   "title": "Oil Futures Drop Following Last Week’s Extension",
+   "link": "https://www.investing.com/analysis/oil-futures-drop-following-last-weeks-extension-200690247",
+   "source": "investing_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T10:05:00+00:00",
+   "age_hours": 17.8,
+   "snippet": "",
+   "matched": [
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "53bf1639fd88",
+   "title": "IEA: the latest developments in oil markets - Hydrocarbon Engineering",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2I4aGJKMUc0UmQzMlJzUHQxWVJZcm4xckE2TVk5NEJ3WXJYRkxNcU91VzRqcFB0WHA4MU9mYi1YcFNVQ1ZTaXlwR3dMLVBYUmhINlRuTUNxRkZTdG9xY25ZWWNkcHJtVms2dlMtaTFMMlVhWlR2V0hCbVVTX0ZEX3owdmFpM0FLNGxWcXk4YzMtVG1RVFRGMEZKMnd0WG1BSWc?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T10:02:46+00:00",
+   "age_hours": 17.8,
+   "snippet": "IEA: the latest developments in oil markets Hydrocarbon Engineering",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "efe813736a30",
+   "title": "Is Wall Street Getting It All Wrong About AI, Oil, and Bonds?",
+   "link": "https://oilprice.com/Energy/Energy-General/Is-Wall-Street-Getting-It-All-Wrong-About-AI-Oil-and-Bonds.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T10:00:00-05:00",
+   "age_hours": 12.9,
+   "snippet": "It seems that everywhere you look in the financial media these days, there is persistent hype about artificial intelligence (AI) and the companies developing it. Right alongside this great investment boom is doom and gloom about the future value of bonds. Oil, too, is frequently covered for two reasons: the inability of oil futures prices—which seem suspiciously low—to reflect the long-term effects of what is happening in the Persian Gulf, and the high prices of refined products such as gasoline and diesel, where the real squeeze seems…",
+   "matched": [
+    "diesel",
+    "gasoline",
+    "gulf",
+    "oil",
+    "rig"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "a727f799e8d7",
+   "title": "IEA: Global Energy Markets Unlikely to Return to Pre-War Levels in 2027 - Egypt Oil & Gas",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDNhb1FEMkJSUG04X0o3aml1TzVfTWxMYWY3TGNIbmdwb2lUb3VyLXNjYl9Td1Q1SHN6UEVETnhEUkhtT1dZTHBGcURnWTBwbWM0MjcycFBnZEI0YlVCN3NOQmswM2RXbjZybjRtMmgxMC1mS0F4TEZrVHFCOFlFVDhVbmlKSEdVLUF0cGpmOXZWWVNGQkU0emgxellVcmctWmU0?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:41:52+00:00",
+   "age_hours": 18.2,
+   "snippet": "IEA: Global Energy Markets Unlikely to Return to Pre-War Levels in 2027 Egypt Oil & Gas",
+   "matched": [
+    "iea",
+    "oil",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "35260213b2fd",
+   "title": "IEA's Birol Warns Energy Markets Won't Normalize in 2027 as Brent Nears $120 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSTHVJcTlUdTRCNExxSFJfVUJ2ckNYSEIzamNrMW05UndmMmhidnczWV92cmU2eEc0aENSVUFzbXVvVmZxbzRXVzJoOFl4QjdMTmhJMUt1Vll6WjRqdVhLOTNBQ09sTGNWVkF3cVRQbkxLcHRzbFE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:35:00+00:00",
+   "age_hours": 18.3,
+   "snippet": "IEA's Birol Warns Energy Markets Won't Normalize in 2027 as Brent Nears $120 BigGo Finance",
+   "matched": [
+    "brent",
+    "iea",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "662278c93955",
+   "title": "India’s BPCL to Cut Russian Oil Imports Due to Higher Prices",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-BPCL-to-Cut-Russian-Oil-Imports-Due-to-Higher-Prices.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:30:00-05:00",
+   "age_hours": 13.4,
+   "snippet": "Bharat Petroleum Corporation Limited (BPCL), one of the biggest Indian state-owned refiners, will reduce its purchases of crude oil from Russia in November as high freight costs and premiums for Russia’s crude undermine the attractiveness of Moscow’s oil compared to Middle Eastern offers. BPCL will buy lower volumes of Russian crude in November as the Middle East grades are more commercially attractive for the company now, BPCL’s head of finance, Vetsa Ramakrishna Gupta, said on Monday, discussing the refiner’s quarterly…",
+   "matched": [
+    "crude",
+    "import",
+    "imports",
+    "oil",
+    "russia"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "55f6221afa9a",
+   "title": "Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEgyYllfUUYzMEhTQ2xuZmh6ZW5TWDhUMld6U1M4dmMwVHo2Rm1PeHpaNHRZV1pCWHp0b0d6RHo2OXhtWVlLeW5aeV96N0U1RThxZmFlVTZjVl9WMmhsWXA2eUVfTTB3LTVHTHIwNllsY1A4Q3BUeFhZWkJBd2NQUXhYaTlzQ1l6bmtZR1lWTjVuYkpMRUNUN0ZkRDlPdw?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:27:14+00:00",
+   "age_hours": 18.4,
+   "snippet": "Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "30970654552a",
+   "title": "浮法玻璃 | 高库存压顶格局难改 行情回暖仍待冷修落地 - 新浪财经",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXFfb2E4aG9jeGplWWFYeFlGQ3k2NkszN29sNEk3dTNYOGRoaFZJMHVXUjRFVDc1dDdDQlI4VjBEVVlxVUxUcnVJUGpjUW1UM2hYV2Zkckx4bTlTZFhOSloyYWNaamwyR05HM2stVTlEdUpSOW50VHI2RzNmdDZ0SjBaamxYQzVRaVE?oc=5",
+   "source": "gnews_zh",
+   "lang": "zh",
+   "published_utc": "2026-10-26T09:04:11+00:00",
+   "age_hours": 18.8,
+   "snippet": "浮法玻璃 | 高库存压顶格局难改 行情回暖仍待冷修落地 新浪财经",
+   "matched": [
+    "库存"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7c8264a4fccb",
+   "title": "The IEA’s view on hydrogen trade and infrastructure - gasworld",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlVSYjVEbUhSb2k2UGxFX1gtZENpdFU0MmZKTUdOd0xXcmd0V3hha3NKa05MWVpYalhEMW92Wk1iZXR5MHpUdnhPTTA5WjRPeUIyMXFHaS1FZm94dzZ1Y0lGYlk2Tmh5S3psUWRCWWJyMTdleGdzTFFiWlAzZUtZejUxajdXdzN5bXdTTTN5cFRad3YxRzI3cmo2ZFhPeUg2bkE?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:01:06+00:00",
+   "age_hours": 18.9,
+   "snippet": "The IEA’s view on hydrogen trade and infrastructure gasworld",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "7c6bac534c02",
+   "title": "Super El Niño May Soften Winter Energy Squeeze",
+   "link": "https://oilprice.com/Energy/Energy-General/Super-El-Nio-May-Soften-Winter-Energy-Squeeze.html",
+   "source": "oilprice_main",
+   "lang": "en",
+   "published_utc": "2026-10-26T09:00:00-05:00",
+   "age_hours": 13.9,
+   "snippet": "We extensively covered the unusually strong El Niño, its weather impacts by region, and the risks this adverse weather poses to crop production and global food inflation. UBS's energy team hosted a call Tuesday with meteorologist James Block to assess El Niño impacts for weather markets. The discussion comes amid a global refining crisis and continued disruptions to Strait of Hormuz energy flows, with European natural gas futures approaching 90 euros per megawatt-hour this week. Block offered some relief to energy consumers…",
+   "matched": [
+    "inflation"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "5b0fd81d227c",
+   "title": "Middle East conflict may end, but energy crisis will drag on: IEA chief explains - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMk9TcFpHSDhFU1JQaXh1Ymc2QXRhZ3lfb2V0ZXNiOXZ5dlpaMHMzeS1qdjV2NVhqTmw0QXM3YjNPVGJzREFack12QUhveENoX2VxUEE4VXRhTWhVaUdKOXEza0hObEVPbHZ4NkJ3bHdwOGI1RVRJa3VabEVRSXVqRWF5bUEySzFpTmV4N1IwLVo2UGphbHdLNjBNZDhlbVB2NjRIM2doUDB0OFoyWWk2Zm1QVEVWTUhKTnRQZ0t6VVZwQzdEbnVjV1JUTExYRklLV1o5cVJvSk9rNFJwM0NxN0NvaG1BT1otWjNaMlY4b3dEQ1g3S2k5VFpOV3NzdkptQkHSAYcCQVVfeXFMUDdNeUlBWlpHZldDNUxvbmZpR2NBRmRqZHYtd09fNHZoREdDSVdUWTBLZmRWMWN3Z3FUX3pyeWJwRkVZb1UtZ0VsV0lhZlBOcXo0Tlk4c0JVTlRuQzE3MG5jYzh2VXdKVFJVbHByMlh0ZHlsbjM5Y3QyZnlhTXVoNW5zcjFPQUd2enNrX2xDaHJOd2FabGNvNmxyMmRpeDE0cUR5dlFtdW05dHZ2RkpQaTlZNGdFSG8wNFRjUVVIVWtycFdEVkFuMnV1RHhMTjVyNGVOTWFULURfY1lJWXZsX3BidmhnejRnT2F6YmVaREFKRVJfRHF0OS1yNW5IZzFLcUNacjF3UDg?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T07:45:00+00:00",
+   "age_hours": 20.1,
+   "snippet": "Middle East conflict may end, but energy crisis will drag on: IEA chief explains The Times of India",
+   "matched": [
+    "iea"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "fb9a98b1bb5e",
+   "title": "伊朗麻烦来了！存放在外海的1.35亿桶浮仓原油全部耗尽，Kpler确认已经没有存货可以供给，对华原油出口直接暴露在美国封锁之下 - 搜狐网",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTZoRWJGY09jclFXU2FaTE9KLUoxel83VEpicEIwZjU4cG1XVzB5b2xfVG56T3hnVmlaVFN5Mk5oOE1faHZXQ0xqcWtab3V5LUV4MFBZaE9EaGVVWlhWMC1pTERoU1Z4RkVRZUxvc0FGbVdGdTE3VzczZTZnLWZjcGM1blZkTktZSHFPRg?oc=5",
+   "source": "gnews_zh",
+   "lang": "zh",
+   "published_utc": "2026-10-26T07:32:03+00:00",
+   "age_hours": 20.3,
+   "snippet": "伊朗麻烦来了！存放在外海的1.35亿桶浮仓原油全部耗尽，Kpler确认已经没有存货可以供给，对华原油出口直接暴露在美国封锁之下 搜狐网",
+   "matched": [
+    "原油"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "d788c3c78d33",
+   "title": "Singapore to store Saudi Arabian oil in caverns",
+   "link": "https://www.ft.com/content/1baa5eb0-d6e3-4989-beb0-1b29879ff606?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T06:57:54+00:00",
+   "age_hours": 20.9,
+   "snippet": "Agreement with Saudi Aramco aims to secure energy supplies for south-east Asia amid Middle East war disruption",
+   "matched": [
+    "oil",
+    "saudi",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "16782e023e44",
+   "title": "IEA 'ready to act again' if necessary following oil stock release: Birol - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0NHTm9PNlpfUFJvNlZDMU41Mk15THFiYkVPeE1JVkxkZld2UU1yb1hnQy10SENyVzJGS0cwSE9KZndjYUFiRkx5MmFqdko4NVpFUlZjQmJWSGdfUmhMYVc2TVU1Ulg0WnZiSGhKZ1lwUHZQdF84b3FUcnFSQ3lIMnRqWWlpZVRXTFgwWlc2R19iSTNraDFrdDhyQkRuNTdQVnNHaXZkUC1Xb0h3?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T06:16:34+00:00",
+   "age_hours": 21.6,
+   "snippet": "IEA 'ready to act again' if necessary following oil stock release: Birol CNBC",
+   "matched": [
+    "iea",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "db3540b12998",
+   "title": "Gold Risks Deeper Losses as Iran War Fuels Energy Inflation Fears",
+   "link": "https://www.investing.com/analysis/gold-risks-deeper-losses-as-iran-war-fuels-energy-inflation-fears-200690219",
+   "source": "investing_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T06:14:00+00:00",
+   "age_hours": 21.6,
+   "snippet": "",
+   "matched": [
+    "inflation",
+    "iran",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "6b632009a32f",
+   "title": "Oil Prices Rise Despite Middle East Export Recovery",
+   "link": "https://www.investing.com/analysis/oil-prices-rise-despite-middle-east-export-recovery-200690217",
+   "source": "investing_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T06:01:00+00:00",
+   "age_hours": 21.9,
+   "snippet": "",
+   "matched": [
+    "export",
+    "oil"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "e412e63f8d16",
+   "title": "IEA chief says energy markets won’t return to pre-Iran war levels - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejMxNDgtc3dxYWxYLV9GclVReFY5WG9Uc3lHVGpRRVBneENub2N2Mm5uRnY0NENHeWt6cERxNlZSb0cyOXdWOE9XTEJxazRRb0Q3M19idnpOZjBYdHk3cUJQcjBsWmFEdWlqR0ZRWlpjLW5WTjUtNG80bk4xYWdwZnR6NF9ZUjhrdHhvQVZUbUdkaXdjYjBXTFI5VFJzQ2tMZmdXdmtRMW9HRDJtUWJQSzhzdkItcEswSzFPZg?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T05:50:51+00:00",
+   "age_hours": 22.0,
+   "snippet": "IEA chief says energy markets won’t return to pre-Iran war levels Investing.com",
+   "matched": [
+    "iea",
+    "iran",
+    "war"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "1c074ab5f175",
+   "title": "Germany Launches Strategic Oil Reserve Sale Under G7 Deal - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3ctQlIxNjQzUUM2V2ZRdi1nT3FpMVJHZTZKa2t3WUhDc3RUV2ZqLUJFRGhBVl80ZzNoNjhQekgwU01DbFMxYkF2SUxnVzRoTUNrenJCTVhHTDVaOEM2NVFpa3h4TXJtVWwxLXI2dWVDakViRm5lcmVOSjV4bzVvNUtWbDdlVW1GbF9wWFF6QzFaS3VTVEs4ZWZWMndLT0NjOUZVbmVUX3RIcEJlalRR?oc=5",
+   "source": "gnews_supply",
+   "lang": "en",
+   "published_utc": "2026-10-26T05:40:14+00:00",
+   "age_hours": 22.2,
+   "snippet": "Germany Launches Strategic Oil Reserve Sale Under G7 Deal marketscreener.com",
+   "matched": [
+    "oil",
+    "reserve"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "63b09d5fc996",
+   "title": "Oil ticks lower as Saudi defense minister meets with Iran's president in Tehran to de-escalate - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlb3RFQnktc2pYOXZaNjR1cFFxcDVpV2poRDN6X0tJNGhGX2NCX05kSlVtaGNialZPc1E3R3g2LXZuWmpidDRobThNdzROYUFWQkFFUVBnUW9SajI4WEs0UmtiZjhPdWVvUzRlQWtWRmvSAXZBVV95cUxOY0FTdGxTWkFDWFllVFg2SDZiQVVTRWxYY1NXTW5uSmJWVEh5OGEtSjRBajhfLWtlUzRUclBnSUFPTWFPcmI0Yl9NZ3dUY1gzWk90RTY0SDQydDlfbXVGU21UVVU1dmxFb3FyQzR0d2xJUkd1NUhR?oc=5",
+   "source": "gnews_brent",
+   "lang": "en",
+   "published_utc": "2026-10-26T05:18:01+00:00",
+   "age_hours": 22.6,
+   "snippet": "Oil ticks lower as Saudi defense minister meets with Iran's president in Tehran to de-escalate CNBC",
+   "matched": [
+    "iran",
+    "oil",
+    "saudi"
+   ],
+   "is_new": false
+  },
+  {
+   "id": "dd881945b528",
+   "title": "EU weighs mirroring Trump in securing critical minerals",
+   "link": "https://www.ft.com/content/cfb2e934-0000-42e6-93a4-4dffa56f11a8?syn-25a6b1a6=1",
+   "source": "ft_commodities",
+   "lang": "en",
+   "published_utc": "2026-10-26T05:00:30+00:00",
+   "age_hours": 22.9,
+   "snippet": "Lawmakers propose Brussels take equity stakes in raw material projects modelled on US and Japan",
+   "matched": [
+    "trump"
+   ],
+   "is_new": false
+  }
+ ]
+}
