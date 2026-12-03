@@ -1,0 +1,17 @@
+flowchart LR
+  P["预测价"]
+  Q["目标仓位"]
+  P --> M1["MAE / RMSE<br/>价格维 20%"]
+  P -. "±1% 派生" .-> M2["Accuracy / Macro-F1<br/>Weighted-F1 / MCC<br/>方向维 20%"]
+  Q --> M3["累计收益 / 回撤<br/>盈利日 / 连亏<br/>策略维 40%"]
+  P --> S{"同号？"}
+  Q --> S
+  S --> W["正常交易占比 W<br/>+ 有效提交<br/>合规维 20%"]
+  classDef price fill:#cde2fb,stroke:#2a78d6,color:#0b0b0b
+  classDef pos fill:#fde3d6,stroke:#eb6834,color:#0b0b0b
+  classDef w fill:#d7f0e4,stroke:#1baf7a,color:#0b0b0b
+  classDef metric fill:#ffffff,stroke:#898781,color:#52514e
+  class P price
+  class Q pos
+  class W w
+  class M1,M2,M3 metric

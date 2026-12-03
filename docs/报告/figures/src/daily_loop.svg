@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.850394pt" height="424.8pt" viewBox="0 0 396.850394 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-15T13:18:36.255116</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8 
+L 396.850394 424.8 
+L 396.850394 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.546646 396.842383 
+L 100.478551 396.842383 
+Q 103.683118 396.842383 103.683118 393.296577 
+L 103.683118 53.149532 
+Q 103.683118 49.603726 100.478551 49.603726 
+L 47.546646 49.603726 
+Q 44.342079 49.603726 44.342079 53.149532 
+L 44.342079 393.296577 
+Q 44.342079 396.842383 47.546646 396.842383 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 113.523024 396.842383 
+L 166.454929 396.842383 
+Q 169.659496 396.842383 169.659496 393.296577 
+L 169.659496 53.149532 
+Q 169.659496 49.603726 166.454929 49.603726 
+L 113.523024 49.603726 
+Q 110.318457 49.603726 110.318457 53.149532 
+L 110.318457 393.296577 
+Q 110.318457 396.842383 113.523024 396.842383 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #ffffff; stroke: #d9e0e6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 179.499402 396.842383 
+L 232.431307 396.842383 
+Q 235.635874 396.842383 235.635874 393.296577 
+L 235.635874 53.149532 
+Q 235.635874 49.603726 232.431307 49.603726 
+L 179.499402 49.603726 
+Q 176.294835 49.603726 176.294835 53.149532 
+L 176.294835 393.296577 
+Q 176.294835 396.842383 179.499402 396.842383 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 245.47578 396.842383 
+L 298.407685 396.842383 
+Q 301.612252 396.842383 301.612252 393.296577 
+L 301.612252 53.149532 
+Q 301.612252 49.603726 298.407685 49.603726 
+L 245.47578 49.603726 
+Q 242.271213 49.603726 242.271213 53.149532 
+L 242.271213 393.296577 
+Q 242.271213 396.842383 245.47578 396.842383 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #ffffff; stroke: #d9e0e6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 311.452157 396.842383 
+L 364.384063 396.842383 
+Q 367.58863 396.842383 367.58863 393.296577 
+L 367.58863 53.149532 
+Q 367.58863 49.603726 364.384063 49.603726 
+L 311.452157 49.603726 
+Q 308.247591 49.603726 308.247591 53.149532 
+L 308.247591 393.296577 
+Q 308.247591 396.842383 311.452157 396.842383 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 44.228976 396.758952 
+L 44.228976 49.687157 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #d9e0e6; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 43.663465 44.26416 
+L 104.361732 44.26416 
+L 104.361732 8.806104 
+L 43.663465 8.806104 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #285f8f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 109.639843 44.26416 
+L 170.33811 44.26416 
+L 170.33811 8.806104 
+L 109.639843 8.806104 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #173b5e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 175.61622 44.26416 
+L 236.314488 44.26416 
+L 236.314488 8.806104 
+L 175.61622 8.806104 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #285f8f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 241.592598 44.26416 
+L 302.290866 44.26416 
+L 302.290866 8.806104 
+L 241.592598 8.806104 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #285f8f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 307.568976 44.26416 
+L 368.267244 44.26416 
+L 368.267244 8.806104 
+L 307.568976 8.806104 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #173b5e"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 42.909449 81.807984 
+L 44.228976 81.807984 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 42.909449 111.008736 
+L 44.228976 111.008736 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 42.909449 140.209488 
+L 44.228976 140.209488 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 42.909449 181.924848 
+L 44.228976 181.924848 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 42.909449 211.1256 
+L 44.228976 211.1256 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 42.909449 248.669424 
+L 44.228976 248.669424 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 42.909449 282.041712 
+L 44.228976 282.041712 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 42.909449 315.414 
+L 44.228976 315.414 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 42.909449 348.786288 
+L 44.228976 348.786288 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 42.909449 382.158576 
+L 44.228976 382.158576 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="74.012598" y="25.221972" transform="rotate(-0 74.012598 25.221972)">数据源</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #c7dceb" x="74.012598" y="38.31263" transform="rotate(-0 74.012598 38.31263)">PIT 输入</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="139.988976" y="24.477939" transform="rotate(-0 139.988976 24.477939)">daily.py</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #c7dceb" x="139.988976" y="38.318209" transform="rotate(-0 139.988976 38.318209)">两圈决策</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="205.965354" y="24.477939" transform="rotate(-0 205.965354 24.477939)">Event</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #c7dceb" x="205.965354" y="38.28713" transform="rotate(-0 205.965354 38.28713)">Agent · 登记</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="271.941732" y="25.295362" transform="rotate(-0 271.941732 25.295362)">人工提交</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #c7dceb" x="271.941732" y="38.292709" transform="rotate(-0 271.941732 38.292709)">截至 12:00</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="337.91811" y="25.301081" transform="rotate(-0 337.91811 25.301081)">官方表</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.2px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #c7dceb" x="337.91811" y="38.32299" transform="rotate(-0 337.91811 38.32299)">结算与评分</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="21.231496" y="72.321594" transform="rotate(-0 21.231496 72.321594)">北京时间</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="84.473511" transform="rotate(-0 42.155433 84.473511)">08:00</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 75.514624 81.807984 
+Q 107.002144 81.807984 136.644908 81.807984 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #5486ad; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 132.444908 79.707984 
+L 136.644908 81.807984 
+L 132.444908 83.907984 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #5486ad; stroke: #5486ad; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 139.988976 111.008736 
+L 190.131024 111.008736 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke-dasharray: 6.6,4.95; stroke-dashoffset: 0; stroke: #8eafca; stroke-width: 1.65"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 190.131024 111.008736 
+Q 197.29629 111.008736 202.616801 111.008736 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 198.416801 108.908736 
+L 202.616801 111.008736 
+L 198.416801 113.108736 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #8eafca; stroke: #8eafca; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 205.965354 140.209488 
+L 155.823307 140.209488 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke-dasharray: 6.6,4.95; stroke-dashoffset: 0; stroke: #8eafca; stroke-width: 1.65"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 155.823307 140.209488 
+Q 148.65804 140.209488 143.33753 140.209488 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #8eafca; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 147.53753 142.309488 
+L 143.33753 140.209488 
+L 147.53753 138.109488 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #8eafca; stroke: #8eafca; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="184.590375" transform="rotate(-0 42.155433 184.590375)">10:00</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 141.491002 181.924848 
+Q 205.965941 181.924848 268.596124 181.924848 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #5486ad; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 264.396124 179.824848 
+L 268.596124 181.924848 
+L 264.396124 184.024848 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #5486ad; stroke: #5486ad; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="213.791127" transform="rotate(-0 42.155433 213.791127)">10:30</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="251.334951" transform="rotate(-0 42.155433 251.334951)">11:40</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 141.491002 248.669424 
+Q 205.965941 248.669424 268.596124 248.669424 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #285f8f; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 264.396124 246.569424 
+L 268.596124 248.669424 
+L 264.396124 250.769424 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #285f8f; stroke: #285f8f; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="284.707239" transform="rotate(-0 42.155433 284.707239)">12:00</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 270.439707 282.041712 
+Q 205.964768 282.041712 143.334585 282.041712 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #285f8f; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 147.534585 284.141712 
+L 143.334585 282.041712 
+L 147.534585 279.941712 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #285f8f; stroke: #285f8f; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="318.079527" transform="rotate(-0 42.155433 318.079527)">15:08</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 336.417091 315.414 
+Q 238.953846 315.414 143.335357 315.414 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 147.535357 317.514 
+L 143.335357 315.414 
+L 147.535357 313.314 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #173b5e; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 337.91811 348.786288 
+L 155.823307 348.786288 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke-dasharray: 6.6,4.95; stroke-dashoffset: 0; stroke: #173b5e; stroke-width: 1.65"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 155.823307 348.786288 
+Q 148.65804 348.786288 143.33753 348.786288 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 147.53753 350.886288 
+L 143.33753 348.786288 
+L 147.53753 346.686288 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #173b5e; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.3px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="42.155433" y="385.400763" transform="rotate(-0 42.155433 385.400763)">次日</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 337.91811 382.158576 
+L 155.823307 382.158576 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke-dasharray: 6.6,4.95; stroke-dashoffset: 0; stroke: #173b5e; stroke-width: 1.65"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 155.823307 382.158576 
+Q 148.65804 382.158576 143.33753 382.158576 
+" clip-path="url(#p88543f2b4b)" style="fill: none; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 147.53753 384.258576 
+L 143.33753 382.158576 
+L 147.53753 380.058576 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #173b5e; stroke: #173b5e; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="45.171496" y="412.819919" transform="rotate(-0 45.171496 412.819919)">注：12:00 后只追加、不回写；漏交按“报锚 + 空仓”处理。</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 247.473921 222.972762 
+L 296.409543 222.972762 
+Q 298.483087 222.972762 298.483087 220.678417 
+L 298.483087 201.572783 
+Q 298.483087 199.278438 296.409543 199.278438 
+L 247.473921 199.278438 
+Q 245.400378 199.278438 245.400378 201.572783 
+L 245.400378 220.678417 
+Q 245.400378 222.972762 247.473921 222.972762 
+z
+" clip-path="url(#p88543f2b4b)" style="fill: #c7dceb; stroke: #8eafca; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <g id="patch_22">
+     <path d="M 70.432662 78.422103 
+L 143.568912 78.422103 
+Q 146.648912 78.422103 146.648912 75.342103 
+L 146.648912 63.742474 
+Q 146.648912 60.662474 143.568912 60.662474 
+L 70.432662 60.662474 
+Q 67.352662 60.662474 67.352662 63.742474 
+L 67.352662 75.342103 
+Q 67.352662 78.422103 70.432662 78.422103 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="107.000787" y="73.027162" transform="rotate(-0 107.000787 73.027162)">PIT 日线 / 新闻</text>
+   </g>
+   <g id="text_21">
+    <g id="patch_23">
+     <path d="M 136.921228 107.622855 
+L 209.033103 107.622855 
+Q 212.113103 107.622855 212.113103 104.542855 
+L 212.113103 92.943226 
+Q 212.113103 89.863226 209.033103 89.863226 
+L 136.921228 89.863226 
+Q 133.841228 89.863226 133.841228 92.943226 
+L 133.841228 104.542855 
+Q 133.841228 107.622855 136.921228 107.622855 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="172.977165" y="102.227914" transform="rotate(-0 172.977165 102.227914)">新闻 → 事件卡</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_24">
+     <path d="M 128.977165 136.823607 
+L 216.977165 136.823607 
+Q 220.057165 136.823607 220.057165 133.743607 
+L 220.057165 122.178353 
+Q 220.057165 119.098353 216.977165 119.098353 
+L 128.977165 119.098353 
+Q 125.897165 119.098353 125.897165 122.178353 
+L 125.897165 133.743607 
+Q 125.897165 136.823607 128.977165 136.823607 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="172.977165" y="131.428666" transform="rotate(-0 172.977165 131.428666)">只登记，不改数值</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_25">
+     <path d="M 183.350901 178.538967 
+L 228.579807 178.538967 
+Q 231.659807 178.538967 231.659807 175.458967 
+L 231.659807 163.904026 
+Q 231.659807 160.824026 228.579807 160.824026 
+L 183.350901 160.824026 
+Q 180.270901 160.824026 180.270901 163.904026 
+L 180.270901 175.458967 
+Q 180.270901 178.538967 183.350901 178.538967 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="205.965354" y="173.144026" transform="rotate(-0 205.965354 173.144026)">圈 1 卡面</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.4px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(256.341732 209.160467)">主提交</text>
+    <text style="font-size: 10.4px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(246.521045 221.005295)">照抄 · 登记</text>
+   </g>
+   <g id="text_25">
+    <g id="patch_26">
+     <path d="M 183.350901 245.283543 
+L 228.579807 245.283543 
+Q 231.659807 245.283543 231.659807 242.203543 
+L 231.659807 230.603914 
+Q 231.659807 227.523914 228.579807 227.523914 
+L 183.350901 227.523914 
+Q 180.270901 227.523914 180.270901 230.603914 
+L 180.270901 242.203543 
+Q 180.270901 245.283543 183.350901 245.283543 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="205.965354" y="239.888602" transform="rotate(-0 205.965354 239.888602)">圈 2 复核</text>
+   </g>
+   <g id="text_26">
+    <g id="patch_27">
+     <path d="M 183.965354 278.655831 
+L 227.965354 278.655831 
+Q 231.045354 278.655831 231.045354 275.575831 
+L 231.045354 263.921202 
+Q 231.045354 260.841202 227.965354 260.841202 
+L 183.965354 260.841202 
+Q 180.885354 260.841202 180.885354 263.921202 
+L 180.885354 275.575831 
+Q 180.885354 278.655831 183.965354 278.655831 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="205.965354" y="273.26089" transform="rotate(-0 205.965354 273.26089)">提交登记</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_28">
+     <path d="M 200.453543 312.028119 
+L 277.453543 312.028119 
+Q 280.533543 312.028119 280.533543 308.948119 
+L 280.533543 297.327865 
+Q 280.533543 294.247865 277.453543 294.247865 
+L 200.453543 294.247865 
+Q 197.373543 294.247865 197.373543 297.327865 
+L 197.373543 308.948119 
+Q 197.373543 312.028119 200.453543 312.028119 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="238.953543" y="306.633178" transform="rotate(-0 238.953543 306.633178)">官方结算表落地</text>
+   </g>
+   <g id="text_28">
+    <g id="patch_29">
+     <path d="M 205.953543 345.400407 
+L 271.953543 345.400407 
+Q 275.033543 345.400407 275.033543 342.320407 
+L 275.033543 330.755153 
+Q 275.033543 327.675153 271.953543 327.675153 
+L 205.953543 327.675153 
+Q 202.873543 327.675153 202.873543 330.755153 
+L 202.873543 342.320407 
+Q 202.873543 345.400407 205.953543 345.400407 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="238.953543" y="340.005466" transform="rotate(-0 238.953543 340.005466)">影子评分回灌</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_30">
+     <path d="M 205.953543 378.772695 
+L 271.953543 378.772695 
+Q 275.033543 378.772695 275.033543 375.692695 
+L 275.033543 364.127441 
+Q 275.033543 361.047441 271.953543 361.047441 
+L 205.953543 361.047441 
+Q 202.873543 361.047441 202.873543 364.127441 
+L 202.873543 375.692695 
+Q 202.873543 378.772695 205.953543 378.772695 
+z
+" style="fill: #ffffff; opacity: 0.97"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="238.953543" y="373.377754" transform="rotate(-0 238.953543 373.377754)">次日锚点回灌</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p88543f2b4b">
+   <rect x="9.92126" y="2.5488" width="377.007874" height="417.1536"/>
+  </clipPath>
+ </defs>
+</svg>

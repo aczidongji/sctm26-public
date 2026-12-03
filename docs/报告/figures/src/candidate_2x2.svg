@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.850394pt" height="313.2pt" viewBox="0 0 396.850394 313.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T19:09:44.225303</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 313.2 
+L 396.850394 313.2 
+L 396.850394 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 214.299213 161.298 
+L 390.897638 161.298 
+L 390.897638 43.848 
+L 214.299213 43.848 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.700787 161.298 
+L 214.299213 161.298 
+L 214.299213 43.848 
+L 37.700787 43.848 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 214.299213 278.748 
+L 390.897638 278.748 
+L 390.897638 161.298 
+L 214.299213 161.298 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.700787 278.748 
+L 214.299213 278.748 
+L 214.299213 161.298 
+L 37.700787 161.298 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 214.299213 278.748 
+L 214.299213 43.848 
+" clip-path="url(#p2117a4ddc3)" style="fill: none; stroke: #8eafca; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 37.700787 161.298 
+L 390.897638 161.298 
+" clip-path="url(#p2117a4ddc3)" style="fill: none; stroke: #8eafca; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 227.190898 109.03275 
+L 370.942016 109.03275 
+Q 374.120787 109.03275 374.120787 106.91865 
+L 374.120787 74.73735 
+Q 374.120787 72.62325 370.942016 72.62325 
+L 227.190898 72.62325 
+Q 224.012126 72.62325 224.012126 74.73735 
+L 224.012126 106.91865 
+Q 224.012126 109.03275 227.190898 109.03275 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #c7dceb; stroke: #285f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 227.190898 147.79125 
+L 370.942016 147.79125 
+Q 374.120787 147.79125 374.120787 145.67715 
+L 374.120787 120.54285 
+Q 374.120787 118.42875 370.942016 118.42875 
+L 227.190898 118.42875 
+Q 224.012126 118.42875 224.012126 120.54285 
+L 224.012126 145.67715 
+Q 224.012126 147.79125 227.190898 147.79125 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #c7dceb; stroke: #285f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 54.124441 123.12675 
+L 197.875559 123.12675 
+Q 201.054331 123.12675 201.054331 121.01265 
+L 201.054331 84.13335 
+Q 201.054331 82.01925 197.875559 82.01925 
+L 54.124441 82.01925 
+Q 50.945669 82.01925 50.945669 84.13335 
+L 50.945669 121.01265 
+Q 50.945669 123.12675 54.124441 123.12675 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8; stroke: #5486ad; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 227.190898 205.34175 
+L 370.942016 205.34175 
+Q 374.120787 205.34175 374.120787 203.22765 
+L 374.120787 180.44235 
+Q 374.120787 178.32825 370.942016 178.32825 
+L 227.190898 178.32825 
+Q 224.012126 178.32825 224.012126 180.44235 
+L 224.012126 203.22765 
+Q 224.012126 205.34175 227.190898 205.34175 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8; stroke: #65717d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 227.190898 231.18075 
+L 370.942016 231.18075 
+Q 374.120787 231.18075 374.120787 229.06665 
+L 374.120787 210.97935 
+Q 374.120787 208.86525 370.942016 208.86525 
+L 227.190898 208.86525 
+Q 224.012126 208.86525 224.012126 210.97935 
+L 224.012126 229.06665 
+Q 224.012126 231.18075 227.190898 231.18075 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8; stroke: #65717d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 227.190898 254.67075 
+L 370.942016 254.67075 
+Q 374.120787 254.67075 374.120787 252.55665 
+L 374.120787 234.46935 
+Q 374.120787 232.35525 370.942016 232.35525 
+L 227.190898 232.35525 
+Q 224.012126 232.35525 224.012126 234.46935 
+L 224.012126 252.55665 
+Q 224.012126 254.67075 227.190898 254.67075 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8; stroke: #65717d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 54.124441 227.65725 
+L 197.875559 227.65725 
+Q 201.054331 227.65725 201.054331 225.54315 
+L 201.054331 205.10685 
+Q 201.054331 202.99275 197.875559 202.99275 
+L 54.124441 202.99275 
+Q 50.945669 202.99275 50.945669 205.10685 
+L 50.945669 225.54315 
+Q 50.945669 227.65725 54.124441 227.65725 
+z
+" clip-path="url(#p2117a4ddc3)" style="fill: #eaf2f8; stroke: #65717d; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #285f8f" transform="translate(371.301732 59.171616)">做</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #285f8f" transform="translate(336.304389 68.920708)">值高 · 可证</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #5486ad" transform="translate(48.296693 59.149116)">先攒证据</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #5486ad" transform="translate(48.296693 68.920708)">值高 · 不可证</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(353.301732 260.528651)">已证死</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(336.304389 270.246103)">值低 · 可证</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(48.296693 260.53287)">噪声</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(48.296693 270.246103)">值低 · 不可证</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="299.066457" y="87.377038" transform="rotate(-0 299.066457 87.377038)">① 卡面纪律</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="299.066457" y="101.2725" transform="rotate(-0 299.066457 101.2725)">52–144 名 · 零成本 · 已见效</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="299.066457" y="130.972498" transform="rotate(-0 299.066457 130.972498)">② 最新官方表</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="299.066457" y="142.135959" transform="rotate(-0 299.066457 142.135959)">5 分钟 · 让账可测</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="126" y="98.32632" transform="rotate(-0 126 98.32632)">④ 仓位规模</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(89.235 109.000508)">样本内 1.62→1.90</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(99.244687 118.958692)">逐季 2/9 为负</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="299.066457" y="190.071099" transform="rotate(-0 299.066457 190.071099)">③ 价格折价</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="299.066457" y="200.418581" transform="rotate(-0 299.066457 200.418581)">最好 +4.6% vs 需 +32%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="299.066457" y="219.149739" transform="rotate(-0 299.066457 219.149739)">⑥ 参数层</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="299.066457" y="227.467997" transform="rotate(-0 299.066457 227.467997)">0 / t=+0.82</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="299.066457" y="242.594739" transform="rotate(-0 299.066457 242.594739)">⑦ 跨周末报锚</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="299.066457" y="250.506591" transform="rotate(-0 299.066457 250.506591)">0.003 分 · p=0.0003</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="126" y="213.983919" transform="rotate(-0 126 213.983919)">⑤ 三分类类别</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="126" y="222.231516" transform="rotate(-0 126 222.231516)">+1.9pp &lt; 2SE 3.9pp</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="214.299213" y="302.894437" transform="rotate(-0 214.299213 302.894437)">可证性（配对样本 / 显著性 / 确定性）→</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(15.881705 227.298937) rotate(-90)">实测值多少（名次 / 分 / 收益）→</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="4.762205" y="16.953697" transform="rotate(-0 4.762205 16.953697)">还剩什么可改：按「值多少 × 能证明多少」排一次</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="4.762205" y="32.658697" transform="rotate(-0 4.762205 32.658697)">10/14 口径（§11.6）；纵轴是量级判断、横轴是证据强度，不是同一单位，只做排序</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="4.762205" y="308.24376" transform="rotate(-0 4.762205 308.24376)">蓝 = 现在做；金 = 先攒证据；灰 = 已证死 / 忽略</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2117a4ddc3">
+   <rect x="37.700787" y="43.848" width="353.19685" height="234.9"/>
+  </clipPath>
+ </defs>
+</svg>

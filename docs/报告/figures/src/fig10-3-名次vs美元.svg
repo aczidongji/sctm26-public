@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.850394pt" height="219.6pt" viewBox="0 0 396.850394 219.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T19:09:54.474917</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 219.6 
+L 396.850394 219.6 
+L 396.850394 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 35.716535 166.896 
+L 211.897638 166.896 
+L 211.897638 43.92 
+L 35.716535 43.92 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m28ea80d845" d="M 0 0 
+L 0 3.5 
+" style="stroke: #65717d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m28ea80d845" x="50.398294" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(42.765169 181.848476)">n=1</text>
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(41.398294 191.90413)">首日</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m28ea80d845" x="87.10269" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="87.10269" y="181.894882" transform="rotate(-0 87.10269 181.894882)">n=2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m28ea80d845" x="123.807087" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(116.173962 181.850585)">n=3</text>
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(112.547243 191.682646)">10/15</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m28ea80d845" x="160.511483" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(152.878358 181.848476)">n=4</text>
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(149.251639 191.682646)">10/16</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m28ea80d845" x="197.215879" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(189.582754 181.804179)">n=5</text>
+      <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #65717d" transform="translate(185.956036 191.682646)">10/18</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="123.807087" y="201.935902" transform="rotate(-0 123.807087 201.935902)">按第 n 份官方表量</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 35.716535 166.896 
+L 211.897638 166.896 
+" clip-path="url(#pf99d98450e)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="mc3d7596260" d="M 0 0 
+L -3.5 0 
+" style="stroke: #65717d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc3d7596260" x="35.716535" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="28.716535" y="170.536137" transform="rotate(-0 28.716535 170.536137)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 35.716535 130.296 
+L 211.897638 130.296 
+" clip-path="url(#pf99d98450e)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mc3d7596260" x="35.716535" y="130.296" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="28.716535" y="133.936137" transform="rotate(-0 28.716535 133.936137)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 35.716535 93.696 
+L 211.897638 93.696 
+" clip-path="url(#pf99d98450e)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc3d7596260" x="35.716535" y="93.696" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="28.716535" y="97.336137" transform="rotate(-0 28.716535 97.336137)">100</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 35.716535 57.096 
+L 211.897638 57.096 
+" clip-path="url(#pf99d98450e)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc3d7596260" x="35.716535" y="57.096" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="28.716535" y="60.736137" transform="rotate(-0 28.716535 60.736137)">150</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="5.824006" y="105.408" transform="rotate(-90 5.824006 105.408)">名次损失（名）</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 35.716535 166.896 
+L 35.716535 43.92 
+" style="fill: none; stroke: #d9e0e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 35.716535 166.896 
+L 211.897638 166.896 
+" style="fill: none; stroke: #d9e0e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 40.304585 166.896 
+L 60.492003 166.896 
+L 60.492003 128.832 
+L 40.304585 128.832 
+z
+" clip-path="url(#pf99d98450e)" style="fill: #173b5e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 77.008981 166.896 
+L 97.196399 166.896 
+L 97.196399 101.748 
+L 77.008981 101.748 
+z
+" clip-path="url(#pf99d98450e)" style="fill: #173b5e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 113.713378 166.896 
+L 133.900796 166.896 
+L 133.900796 61.488 
+L 113.713378 61.488 
+z
+" clip-path="url(#pf99d98450e)" style="fill: #173b5e"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 150.417774 166.896 
+L 170.605192 166.896 
+L 170.605192 110.532 
+L 150.417774 110.532 
+z
+" clip-path="url(#pf99d98450e)" style="fill: #173b5e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 187.12217 166.896 
+L 207.309588 166.896 
+L 207.309588 118.584 
+L 187.12217 118.584 
+z
+" clip-path="url(#pf99d98450e)" style="fill: #173b5e"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="50.398294" y="122.937957" transform="rotate(-0 50.398294 122.937957)">52 名</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="87.10269" y="95.853957" transform="rotate(-0 87.10269 95.853957)">89 名</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="123.807087" y="55.593957" transform="rotate(-0 123.807087 55.593957)">144 名</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="160.511483" y="104.637957" transform="rotate(-0 160.511483 104.637957)">77 名</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="197.215879" y="112.689957" transform="rotate(-0 197.215879 112.689957)">66 名</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="35.716535" y="36.92" transform="rotate(-0 35.716535 36.92)">① 名次代价：52→89→144→77→66，不单调</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 249.952756 166.896 
+L 390.897638 166.896 
+L 390.897638 43.92 
+L 249.952756 43.92 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m28ea80d845" x="261.698163" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m28ea80d845" x="291.06168" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m28ea80d845" x="320.425197" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m28ea80d845" x="349.788714" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m28ea80d845" x="379.152231" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_19">
+      <path d="M 249.952756 166.896 
+L 390.897638 166.896 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="166.896" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="170.536137" transform="rotate(-0 242.952756 170.536137)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_21">
+      <path d="M 249.952756 144.936 
+L 390.897638 144.936 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="144.936" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="148.576137" transform="rotate(-0 242.952756 148.576137)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <path d="M 249.952756 122.976 
+L 390.897638 122.976 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="122.976" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="126.616137" transform="rotate(-0 242.952756 126.616137)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_25">
+      <path d="M 249.952756 101.016 
+L 390.897638 101.016 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="101.016" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="104.656137" transform="rotate(-0 242.952756 104.656137)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_27">
+      <path d="M 249.952756 79.056 
+L 390.897638 79.056 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="79.056" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="82.696137" transform="rotate(-0 242.952756 82.696137)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_29">
+      <path d="M 249.952756 57.096 
+L 390.897638 57.096 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.7; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mc3d7596260" x="249.952756" y="57.096" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="242.952756" y="60.736137" transform="rotate(-0 242.952756 60.736137)">1.0</text>
+     </g>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="222.843039" y="105.408" transform="rotate(-90 222.843039 105.408)">多错的美元（美元）</text>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 249.952756 166.896 
+L 249.952756 43.92 
+" style="fill: none; stroke: #d9e0e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 249.952756 166.896 
+L 390.897638 166.896 
+" style="fill: none; stroke: #d9e0e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 261.698163 72.468 
+L 291.06168 72.468 
+L 320.425197 72.468 
+L 349.788714 72.468 
+L 379.152231 72.468 
+" clip-path="url(#p93cc70fa75)" style="fill: none; stroke: #285f8f; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="mccf2367c29" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #285f8f"/>
+    </defs>
+    <g clip-path="url(#p93cc70fa75)">
+     <use xlink:href="#mccf2367c29" x="261.698163" y="72.468" style="fill: #285f8f; stroke: #285f8f"/>
+     <use xlink:href="#mccf2367c29" x="291.06168" y="72.468" style="fill: #285f8f; stroke: #285f8f"/>
+     <use xlink:href="#mccf2367c29" x="320.425197" y="72.468" style="fill: #285f8f; stroke: #285f8f"/>
+     <use xlink:href="#mccf2367c29" x="349.788714" y="72.468" style="fill: #285f8f; stroke: #285f8f"/>
+     <use xlink:href="#mccf2367c29" x="379.152231" y="72.468" style="fill: #285f8f; stroke: #285f8f"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #285f8f" x="320.425197" y="60.573957" transform="rotate(-0 320.425197 60.573957)">0.86 美元（同一笔，不随表变）</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="249.952756" y="36.92" transform="rotate(-0 249.952756 36.92)">② 美元代价：恒为 0.86</text>
+   </g>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="4.762205" y="12.746619" transform="rotate(-0 4.762205 12.746619)">同一个 0.86 美元，五个名次价签：名次是相对量，美元才是稳定量</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="4.762205" y="23.73576" transform="rotate(-0 4.762205 23.73576)">10/12 手改 104.14→103.28；名次随分母/并列簇/别人表现变，美元误差不会。</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="4.762205" y="214.78776" transform="rotate(-0 4.762205 214.78776)">⇒ 写名次必须同时写美元侧；n=4/5 的名次回落是并列簇变大，不是改口变小。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf99d98450e">
+   <rect x="35.716535" y="43.92" width="176.181102" height="122.976"/>
+  </clipPath>
+  <clipPath id="p93cc70fa75">
+   <rect x="249.952756" y="43.92" width="140.944882" height="122.976"/>
+  </clipPath>
+ </defs>
+</svg>

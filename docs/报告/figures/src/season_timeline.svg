@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.850394pt" height="381.6pt" viewBox="0 0 396.850394 381.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T19:09:38.901876</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 381.6 
+L 396.850394 381.6 
+L 396.850394 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 115.905512 124.166769 
+L 387.748031 124.166769 
+L 387.748031 26.712 
+L 115.905512 26.712 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 159.75108 124.166769 
+L 159.75108 26.712 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m3a0fe0e0a9" d="M 0 0 
+L 0 3 
+" style="stroke: #65717d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="159.75108" y="124.166769" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="159.75108" y="137.947043" transform="rotate(-0 159.75108 137.947043)">10/14</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 221.134874 124.166769 
+L 221.134874 26.712 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="221.134874" y="124.166769" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="221.134874" y="137.947043" transform="rotate(-0 221.134874 137.947043)">10/21</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 282.518669 124.166769 
+L 282.518669 26.712 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="282.518669" y="124.166769" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="282.518669" y="137.947043" transform="rotate(-0 282.518669 137.947043)">10/28</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 343.902464 124.166769 
+L 343.902464 26.712 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="343.902464" y="124.166769" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="343.902464" y="137.947043" transform="rotate(-0 343.902464 137.947043)">11/04</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="40.733965" transform="rotate(-0 112.405512 40.733965)">通知窗口</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="56.715079" transform="rotate(-0 112.405512 56.715079)">官方记分窗口</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="72.675684" transform="rotate(-0 112.405512 72.675684)">Dec26 合约</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="88.651876" transform="rotate(-0 112.405512 88.651876)">Jan27 合约</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 115.905512 100.202482 
+L 387.748031 100.202482 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #8eafca; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 115.905512 124.166769 
+L 387.748031 124.166769 
+" style="fill: none; stroke: #8eafca; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 135.360878 29.907238 
+L 368.292666 29.907238 
+Q 370.209804 29.907238 370.209804 31.824377 
+L 370.209804 40.771053 
+Q 370.209804 42.688192 368.292666 42.688192 
+L 135.360878 42.688192 
+Q 133.443739 42.688192 133.443739 40.771053 
+L 133.443739 31.824377 
+Q 133.443739 29.907238 135.360878 29.907238 
+z
+" clip-path="url(#pe2a5b12893)" style="fill: #eaf2f8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 144.129991 45.88343 
+L 359.523552 45.88343 
+Q 361.440691 45.88343 361.440691 47.800569 
+L 361.440691 56.747245 
+Q 361.440691 58.664383 359.523552 58.664383 
+L 144.129991 58.664383 
+Q 142.212852 58.664383 142.212852 56.747245 
+L 142.212852 47.800569 
+Q 142.212852 45.88343 144.129991 45.88343 
+z
+" clip-path="url(#pe2a5b12893)" style="fill: #285f8f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 144.129991 61.859622 
+L 298.139757 61.859622 
+Q 300.056896 61.859622 300.056896 63.77676 
+L 300.056896 72.723436 
+Q 300.056896 74.640575 298.139757 74.640575 
+L 144.129991 74.640575 
+Q 142.212852 74.640575 142.212852 72.723436 
+L 142.212852 63.77676 
+Q 142.212852 61.859622 144.129991 61.859622 
+z
+" clip-path="url(#pe2a5b12893)" style="fill: #c7dceb"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 328.281375 77.835813 
+L 368.292666 77.835813 
+Q 370.209804 77.835813 370.209804 79.752952 
+L 370.209804 88.699628 
+Q 370.209804 90.616767 368.292666 90.616767 
+L 328.281375 90.616767 
+Q 326.364237 90.616767 326.364237 88.699628 
+L 326.364237 79.752952 
+Q 326.364237 77.835813 328.281375 77.835813 
+z
+" clip-path="url(#pe2a5b12893)" style="fill: #c7dceb"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="142.212852" y="117.480012" transform="rotate(-0 142.212852 117.480012)">首个提交日</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="282.518669" y="117.398762" transform="rotate(-0 282.518669 117.398762)">公式公布</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="361.440691" y="117.439387" transform="rotate(-0 361.440691 117.439387)">第 20 日</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="251.826772" y="38.885606" transform="rotate(-0 251.826772 38.885606)">10/11–11/07</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="251.826772" y="55.501348" transform="rotate(-0 251.826772 55.501348)">20 个记分日（20/20 已结算）</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #285f8f" x="221.134874" y="70.837989" transform="rotate(-0 221.134874 70.837989)">10/12–10/30</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #173b5e" x="348.287021" y="86.814181" transform="rotate(-0 348.287021 86.814181)">11/02–07</text>
+   </g>
+   <g id="line2d_14">
+    <path d="M 142.212852 100.202482 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #1f77b4; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m9e0fff1d7c" d="M 0 4.75 
+C 1.259715 4.75 2.468004 4.24951 3.358757 3.358757 
+C 4.24951 2.468004 4.75 1.259715 4.75 0 
+C 4.75 -1.259715 4.24951 -2.468004 3.358757 -3.358757 
+C 2.468004 -4.24951 1.259715 -4.75 0 -4.75 
+C -1.259715 -4.75 -2.468004 -4.24951 -3.358757 -3.358757 
+C -4.24951 -2.468004 -4.75 -1.259715 -4.75 0 
+C -4.75 1.259715 -4.24951 2.468004 -3.358757 3.358757 
+C -2.468004 4.24951 -1.259715 4.75 0 4.75 
+z
+" style="stroke: #285f8f; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#pe2a5b12893)">
+     <use xlink:href="#m9e0fff1d7c" x="142.212852" y="100.202482" style="fill: #ffffff; stroke: #285f8f; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 282.518669 100.202482 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m6d43ad683b" d="M -0 6.717514 
+L 6.717514 0 
+L 0 -6.717514 
+L -6.717514 -0 
+z
+" style="stroke: #173b5e; stroke-width: 1.7; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pe2a5b12893)">
+     <use xlink:href="#m6d43ad683b" x="282.518669" y="100.202482" style="fill: #173b5e; stroke: #173b5e; stroke-width: 1.7; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 361.440691 100.202482 
+" clip-path="url(#pe2a5b12893)" style="fill: none; stroke: #2ca02c; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m2a022ba23a" d="M 0 4.75 
+C 1.259715 4.75 2.468004 4.24951 3.358757 3.358757 
+C 4.24951 2.468004 4.75 1.259715 4.75 0 
+C 4.75 -1.259715 4.24951 -2.468004 3.358757 -3.358757 
+C 2.468004 -4.24951 1.259715 -4.75 0 -4.75 
+C -1.259715 -4.75 -2.468004 -4.24951 -3.358757 -3.358757 
+C -4.24951 -2.468004 -4.75 -1.259715 -4.75 0 
+C -4.75 1.259715 -4.24951 2.468004 -3.358757 3.358757 
+C -2.468004 4.24951 -1.259715 4.75 0 4.75 
+z
+" style="stroke: #285f8f; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#pe2a5b12893)">
+     <use xlink:href="#m2a022ba23a" x="361.440691" y="100.202482" style="fill: #285f8f; stroke: #285f8f; stroke-width: 1.7"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 115.905512 343.44 
+L 387.748031 343.44 
+L 387.748031 187.512369 
+L 115.905512 187.512369 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_17">
+      <path d="M 139.543992 343.44 
+L 139.543992 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="139.543992" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="139.543992" y="357.220273" transform="rotate(-0 139.543992 357.220273)">06:00</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_19">
+      <path d="M 186.820952 343.44 
+L 186.820952 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="186.820952" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="186.820952" y="357.220273" transform="rotate(-0 186.820952 357.220273)">08:00</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_21">
+      <path d="M 234.097912 343.44 
+L 234.097912 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="234.097912" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="234.097912" y="357.220273" transform="rotate(-0 234.097912 357.220273)">10:00</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_23">
+      <path d="M 281.374872 343.44 
+L 281.374872 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="281.374872" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="281.374872" y="357.220273" transform="rotate(-0 281.374872 357.220273)">12:00</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_25">
+      <path d="M 328.651832 343.44 
+L 328.651832 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="328.651832" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="328.651832" y="357.220273" transform="rotate(-0 328.651832 357.220273)">14:00</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_27">
+      <path d="M 375.928792 343.44 
+L 375.928792 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d9e0e6; stroke-opacity: 0.55; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m3a0fe0e0a9" x="375.928792" y="343.44" style="fill: #65717d; stroke: #65717d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #65717d" x="375.928792" y="357.220273" transform="rotate(-0 375.928792 357.220273)">16:00</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_29"/>
+     <g id="text_22">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="201.604291" transform="rotate(-0 112.405512 201.604291)">锚点落定 06:00</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_30"/>
+     <g id="text_23">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="217.699813" transform="rotate(-0 112.405512 217.699813)">全量抓取 09:00</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_31"/>
+     <g id="text_24">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="233.717404" transform="rotate(-0 112.405512 233.717404)">出卡 10:00</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_32"/>
+     <g id="text_25">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="249.844918" transform="rotate(-0 112.405512 249.844918)">亚洲电子盘 08:00–11:59</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_33"/>
+     <g id="text_26">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="265.915009" transform="rotate(-0 112.405512 265.915009)">主提交 10:30–11:00</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_34"/>
+     <g id="text_27">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="281.958031" transform="rotate(-0 112.405512 281.958031)">兜底 11:40</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_35"/>
+     <g id="text_28">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="298.012536" transform="rotate(-0 112.405512 298.012536)">截止 12:00</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_36"/>
+     <g id="text_29">
+      <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: end; fill: #65717d" x="112.405512" y="314.123644" transform="rotate(-0 112.405512 314.123644)">官方表落地 15:08</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 188.798169 238.791662 
+L 278.215731 238.791662 
+Q 280.192948 238.791662 280.192948 240.768879 
+L 280.192948 249.995956 
+Q 280.192948 251.973173 278.215731 251.973173 
+L 188.798169 251.973173 
+Q 186.820952 251.973173 186.820952 249.995956 
+L 186.820952 240.768879 
+Q 186.820952 238.791662 188.798169 238.791662 
+z
+" clip-path="url(#p14c6dec195)" style="fill: #c7dceb"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 247.797924 255.188176 
+L 255.85562 255.188176 
+Q 257.736392 255.188176 257.736392 257.068948 
+L 257.736392 265.845914 
+Q 257.736392 267.726687 255.85562 267.726687 
+L 247.797924 267.726687 
+Q 245.917152 267.726687 245.917152 265.845914 
+L 245.917152 257.068948 
+Q 245.917152 255.188176 247.797924 255.188176 
+z
+" clip-path="url(#p14c6dec195)" style="fill: #8eafca"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 115.905512 343.44 
+L 387.748031 343.44 
+" style="fill: none; stroke: #8eafca; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 281.374872 343.44 
+L 281.374872 187.512369 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #173b5e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="284.211489" y="198.796497" transform="rotate(-0 284.211489 198.796497)">12:00 截止</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: middle; fill: #285f8f" x="234.097912" y="248.099703" transform="rotate(-0 234.097912 248.099703)">08:00–11:59</text>
+   </g>
+   <g id="line2d_38">
+    <path d="M 139.543992 197.157377 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #1f77b4; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m74d453de48" d="M 0 4.75 
+C 1.259715 4.75 2.468004 4.24951 3.358757 3.358757 
+C 4.24951 2.468004 4.75 1.259715 4.75 0 
+C 4.75 -1.259715 4.24951 -2.468004 3.358757 -3.358757 
+C 2.468004 -4.24951 1.259715 -4.75 0 -4.75 
+C -1.259715 -4.75 -2.468004 -4.24951 -3.358757 -3.358757 
+C -4.24951 -2.468004 -4.75 -1.259715 -4.75 0 
+C -4.75 1.259715 -4.24951 2.468004 -3.358757 3.358757 
+C -2.468004 4.24951 -1.259715 4.75 0 4.75 
+z
+" style="stroke: #8eafca; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m74d453de48" x="139.543992" y="197.157377" style="fill: #ffffff; stroke: #8eafca; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_39">
+    <path d="M 210.459432 213.232391 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.8; stroke-linecap: square"/>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m74d453de48" x="210.459432" y="213.232391" style="fill: #ffffff; stroke: #8eafca; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_40">
+    <path d="M 234.097912 229.307404 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #2ca02c; stroke-width: 1.8; stroke-linecap: square"/>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m9e0fff1d7c" x="234.097912" y="229.307404" style="fill: #ffffff; stroke: #285f8f; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_41">
+    <path d="M 273.503258 277.532445 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #d62728; stroke-width: 1.8; stroke-linecap: square"/>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m74d453de48" x="273.503258" y="277.532445" style="fill: #ffffff; stroke: #8eafca; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_42">
+    <path d="M 281.374872 293.607458 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #9467bd; stroke-width: 1.8; stroke-linecap: square"/>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m6d43ad683b" x="281.374872" y="293.607458" style="fill: #173b5e; stroke: #173b5e; stroke-width: 1.7; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_43">
+    <path d="M 355.434229 309.682472 
+" clip-path="url(#p14c6dec195)" style="fill: none; stroke: #8c564b; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m24c4409b16" d="M 0 4.75 
+C 1.259715 4.75 2.468004 4.24951 3.358757 3.358757 
+C 4.24951 2.468004 4.75 1.259715 4.75 0 
+C 4.75 -1.259715 4.24951 -2.468004 3.358757 -3.358757 
+C 2.468004 -4.24951 1.259715 -4.75 0 -4.75 
+C -1.259715 -4.75 -2.468004 -4.24951 -3.358757 -3.358757 
+C -4.24951 -2.468004 -4.75 -1.259715 -4.75 0 
+C -4.75 1.259715 -4.24951 2.468004 -3.358757 3.358757 
+C -2.468004 4.24951 -1.259715 4.75 0 4.75 
+z
+" style="stroke: #5486ad; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#p14c6dec195)">
+     <use xlink:href="#m24c4409b16" x="355.434229" y="309.682472" style="fill: #ffffff; stroke: #5486ad; stroke-width: 1.7"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 9.4px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #65717d" x="8.755906" y="374.279377" transform="rotate(-0 8.755906 374.279377)">全部为北京时间；电子盘 08:00–11:59 = UTC 00–03，12:00 = 04:00 UTC</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 10.8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="8.755906" y="19.859948" transform="rotate(-0 8.755906 19.859948)">上：赛季日历——通知窗口 11/07，官方口径 20 个记分日（10/12–11/06）</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 10.8px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="8.755906" y="180.660318" transform="rotate(-0 8.755906 180.660318)">下：每个交易日的时钟——目标日 = 提交日，12:00 前交完</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe2a5b12893">
+   <rect x="115.905512" y="26.712" width="271.84252" height="97.454769"/>
+  </clipPath>
+  <clipPath id="p14c6dec195">
+   <rect x="115.905512" y="187.512369" width="271.84252" height="155.927631"/>
+  </clipPath>
+ </defs>
+</svg>

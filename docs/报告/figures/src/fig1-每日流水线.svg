@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.850394pt" height="403.2pt" viewBox="0 0 396.850394 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T19:09:49.075186</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 396.850394 403.2 
+L 396.850394 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 128.033858 123.49259 
+Q 128.033858 128.00315 128.033858 131.395675 
+" style="fill: none; stroke: #65717d; stroke-linecap: round"/>
+    <path d="M 130.133858 127.195675 
+L 128.033858 131.395675 
+L 125.933858 127.195675 
+z
+" style="fill: #65717d; stroke: #65717d; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 128.033858 184.582671 
+Q 128.033858 188.592082 128.033858 191.483459 
+" style="fill: none; stroke: #65717d; stroke-linecap: round"/>
+    <path d="M 130.133858 187.283459 
+L 128.033858 191.483459 
+L 125.933858 187.283459 
+z
+" style="fill: #65717d; stroke: #65717d; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 128.033858 230.652745 
+Q 128.033858 235.163305 128.033858 238.55583 
+" style="fill: none; stroke: #173b5e; stroke-linecap: round"/>
+    <path d="M 130.133858 234.35583 
+L 128.033858 238.55583 
+L 125.933858 234.35583 
+z
+" style="fill: #173b5e; stroke: #173b5e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 188.468725 211.627974 
+Q 218.764142 211.627974 247.941526 211.627974 
+" style="fill: none; stroke: #173b5e; stroke-linecap: round"/>
+    <path d="M 243.741526 209.527974 
+L 247.941526 211.627974 
+L 243.741526 213.727974 
+z
+" style="fill: #173b5e; stroke: #173b5e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 281.813386 226.246893 
+Q 281.813386 229.25444 281.813386 231.143954 
+" style="fill: none; stroke: #173b5e; stroke-linecap: round"/>
+    <path d="M 283.913386 226.943954 
+L 281.813386 231.143954 
+L 279.713386 226.943954 
+z
+" style="fill: #173b5e; stroke: #173b5e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 281.813386 259.296287 
+Q 281.813386 262.303834 281.813386 264.193347 
+" style="fill: none; stroke: #5486ad; stroke-linecap: round"/>
+    <path d="M 283.913386 259.993347 
+L 281.813386 264.193347 
+L 279.713386 259.993347 
+z
+" style="fill: #5486ad; stroke: #5486ad; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 281.813386 292.34568 
+Q 281.813386 295.353227 281.813386 297.242741 
+" style="fill: none; stroke: #8eafca; stroke-linecap: round"/>
+    <path d="M 283.913386 293.042741 
+L 281.813386 297.242741 
+L 279.713386 293.042741 
+z
+" style="fill: #8eafca; stroke: #8eafca; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_9">
+     <path d="M 76.97714 127.003077 
+L 179.090577 127.003077 
+Q 183.140577 127.003077 183.140577 122.953077 
+L 183.140577 73.9646 
+Q 183.140577 69.9146 179.090577 69.9146 
+L 76.97714 69.9146 
+Q 72.92714 69.9146 72.92714 73.9646 
+L 72.92714 122.953077 
+Q 72.92714 127.003077 76.97714 127.003077 
+z
+" style="fill: #eaf2f8; stroke: #285f8f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(92.78339 83.50816)">① 数据层（PIT）</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(76.97714 95.760201)">Yahoo BZ=F 日线 → 锚 P</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(82.020655 108.047398)">电子盘 UTC00–03 → a</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(79.026046 120.227017)">影子层：EIA / 新闻 / ICE</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_10">
+     <path d="M 70.892296 188.09438 
+L 185.175421 188.09438 
+Q 189.225421 188.09438 189.225421 184.04438 
+L 189.225421 135.055904 
+Q 189.225421 131.005904 185.175421 131.005904 
+L 70.892296 131.005904 
+Q 66.842296 131.005904 66.842296 135.055904 
+L 66.842296 184.04438 
+Q 66.842296 188.09438 70.892296 188.09438 
+z
+" style="fill: #eaf2f8; stroke: #285f8f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(97.110421 144.052432)">② daily.py 出卡</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(83.393155 156.284082)">价 = 锚 × (1 + ku/kd·a)</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(70.892296 168.52417)">仓 = cap · tanh(0.5s) → 地板</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(81.781593 180.815586)">w_fix：价与仓强制同号</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_11">
+     <path d="M 72.309093 227.925093 
+L 183.758624 227.925093 
+Q 187.808624 227.925093 187.808624 223.875093 
+L 187.808624 199.380855 
+Q 187.808624 195.330855 183.758624 195.330855 
+L 72.309093 195.330855 
+Q 68.259093 195.330855 68.259093 199.380855 
+L 68.259093 223.875093 
+Q 68.259093 227.925093 72.309093 227.925093 
+z
+" style="fill: #eaf2f8; stroke: #5486ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(99.783702 208.924415)">③ 卡面三个数</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(72.309093 221.171534)">预测价 ｜ ±1% 标签 ｜ 仓位</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_12">
+     <path d="M 67.433624 300.376598 
+L 188.634093 300.376598 
+Q 192.684093 300.376598 192.684093 296.326598 
+L 192.684093 235.091002 
+Q 192.684093 231.041002 188.634093 231.041002 
+L 67.433624 231.041002 
+Q 63.383624 231.041002 63.383624 235.091002 
+L 63.383624 296.326598 
+Q 63.383624 300.376598 67.433624 300.376598 
+z
+" style="fill: #ffffff; stroke: #d9e0e6; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(67.433624 244.634562)">当日实例（11-06 11:48 北京）</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(72.956671 256.881681)">锚 P = 98.29 ｜ a = +2.35%</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(95.642999 269.102081)">预测价 = 100.60</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(88.898624 281.375919)">标签 涨 ｜ 仓 +40%</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(70.197608 293.623038)">实交 100.60 ｜ 与卡面一致 ✓</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_13">
+     <path d="M 249.06323 227.925093 
+L 314.563542 227.925093 
+Q 318.613542 227.925093 318.613542 223.875093 
+L 318.613542 199.380855 
+Q 318.613542 195.330855 314.563542 195.330855 
+L 249.06323 195.330855 
+Q 245.01323 195.330855 245.01323 199.380855 
+L 245.01323 223.875093 
+Q 245.01323 227.925093 249.06323 227.925093 
+z
+" style="fill: #eaf2f8; stroke: #173b5e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(249.06323 208.924415)">④ 人工抄进网页</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(250.313386 221.049893)">只许抄，不许改</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_14">
+     <path d="M 245.55323 260.974487 
+L 318.073542 260.974487 
+Q 322.123542 260.974487 322.123542 256.924487 
+L 322.123542 232.430249 
+Q 322.123542 228.380249 318.073542 228.380249 
+L 245.55323 228.380249 
+Q 241.50323 228.380249 241.50323 232.430249 
+L 241.50323 256.924487 
+Q 241.50323 260.974487 245.55323 260.974487 
+z
+" style="fill: #eaf2f8; stroke: #173b5e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(245.55323 241.982949)">⑤ 12:00 北京截止</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(249.684792 254.252568)">漏交 = 按躺平计</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_15">
+     <path d="M 228.046823 294.02388 
+L 335.579948 294.02388 
+Q 339.629948 294.02388 339.629948 289.97388 
+L 339.629948 265.479642 
+Q 339.629948 261.429642 335.579948 261.429642 
+L 228.046823 261.429642 
+Q 223.996823 261.429642 223.996823 265.479642 
+L 223.996823 289.97388 
+Q 223.996823 294.02388 228.046823 294.02388 
+z
+" style="fill: #eaf2f8; stroke: #5486ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(241.05323 275.023202)">⑥ 15:08 官方结算表</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(228.046823 286.714852)">parse_settlement 逐日核对</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_16">
+     <path d="M 242.060808 327.073274 
+L 321.565964 327.073274 
+Q 325.615964 327.073274 325.615964 323.023274 
+L 325.615964 298.529036 
+Q 325.615964 294.479036 321.565964 294.479036 
+L 242.060808 294.479036 
+Q 238.010808 294.479036 238.010808 298.529036 
+L 238.010808 323.023274 
+Q 238.010808 327.073274 242.060808 327.073274 
+z
+" style="fill: #eaf2f8; stroke: #8eafca; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(258.06323 308.072595)">⑦ 影子台账</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; fill: #173b5e" transform="translate(242.060808 320.301433)">8 个候选档同日记账</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'Liberation Sans', 'Noto Sans CJK SC', 'STIXGeneral', 'DejaVu Sans'; text-anchor: start; fill: #173b5e" x="52.68189" y="350.705295" transform="rotate(-0 52.68189 350.705295)">红色两处 = 初赛至今唯一真正失控的环节：10/12 手改 103.28、10/15 交旧卡 105.37；10/16 起实交 = 卡面。</text>
+   </g>
+  </g>
+ </g>
+</svg>
