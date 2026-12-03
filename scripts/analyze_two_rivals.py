@@ -79,11 +79,11 @@ def main(write_csv=True):
        max(T[k]["metric_val"][TY]["最大回撤"] for k in off) - min(T[k]["metric_val"][TY]["最大回撤"] for k in off) < 1e-9)
     ck("F4从未两连亏", all(T[k]["metric_val"][TY]["最大连续亏损天数"] == 1 for k in off))
     blk = {t: {b: block_score(last, t, b) for b in BLOCKS} for t in (*TARGETS, OUR_ID)}
-    ck("三块得分与复赛文档咬合（黄14.10/38.05/36.13 谭19.52/39.61/37.99）",
+    ck("三块得分与复赛文档咬合（F6 14.10/38.05/36.13 F4 19.52/39.61/37.99）",
        abs(blk[HB]["方向"] - 14.10) < 0.005 and abs(blk[HB]["价格+盈利"] - 38.05) < 0.005
        and abs(blk[TY]["方向"] - 19.52) < 0.005 and abs(blk[TY]["价格+盈利"] - 39.61) < 0.005)
     gap = {t: sum((last["z"][t][m] - last["z"][OUR_ID][m]) * W[m] for m in W) for t in TARGETS}
-    ck("对我方总分差：黄 −6.5704 / 谭 +2.2624", abs(gap[HB] + 6.5704) < 1e-3 and abs(gap[TY] - 2.2624) < 1e-3,
+    ck("对我方总分差：F6 −6.5704 / F4 +2.2624", abs(gap[HB] + 6.5704) < 1e-3 and abs(gap[TY] - 2.2624) < 1e-3,
        "%+.4f / %+.4f" % (gap[HB], gap[TY]))
 
     print("== 核验 ==")
@@ -118,7 +118,7 @@ def main(write_csv=True):
     for t in TARGETS:
         v, m, x, y = delta[t][0]
         print("  %s: %s 名%d→%d %+.3f" % (cap(t), m, x, y, v))
-    print("\n== 对我方分差合计 ==  黄 %+.4f  谭 %+.4f" % (gap[HB], gap[TY]))
+    print("\n== 对我方分差合计 ==  F6 %+.4f  F4 %+.4f" % (gap[HB], gap[TY]))
 
     if not write_csv:
         print("\n== 未重写 CSV，改为校验盘上现有 3 张 ==")
